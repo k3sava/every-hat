@@ -9,7 +9,7 @@
 html { scroll-padding-top: calc(var(--bar) + 64px); -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 18px/1.52 var(--sans); overflow-x: clip; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; padding: 0; } ul, ol { list-style: none; }
-h1, h2, .next b, .strips b { font-stretch: 75%; font-weight: 800; line-height: .92; letter-spacing: -.012em; text-wrap: balance; }
+h1, h2, .next b { font-stretch: 75%; font-weight: 800; line-height: .92; letter-spacing: -.012em; text-wrap: balance; }
 h1 { font-size: clamp(48px, 7.6vw, 118px); } h2 { font-size: clamp(34px, 4.4vw, 64px); }
 h3 { font-size: 23px; line-height: 1.12; font-stretch: 84%; font-weight: 700; text-wrap: balance; }
 p { text-wrap: pretty; } .lede { font-size: clamp(19px, 1.65vw, 23px); line-height: 1.42; max-width: 56ch; }
@@ -75,11 +75,6 @@ main { padding-bottom: 0; } #page > .band:last-child { padding-bottom: clamp(64p
 .but { margin-top: 8px; color: var(--soft); }
 
 /* the years */
-.strips > div { display: grid; grid-template-columns: 62px minmax(0, 1fr); align-items: end; margin-bottom: 14px; }
-.strips b { font-size: 26px; line-height: 1; font-variant-numeric: tabular-nums; }
-.strips canvas { width: 100%; height: clamp(54px, 6.5vw, 88px); touch-action: pan-y; cursor: pointer; }
-#tip { min-height: 4.5em; margin: 18px 0 0 62px; max-width: var(--measure); color: var(--soft); }
-#tip b { display: block; font-size: 28px; font-weight: 800; color: var(--ink); cursor: pointer; }
 
 /* a hat's own page & colour frontispieces */
 .face { position: relative; background: var(--g); color: #141414; padding: 0 var(--side); display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .95fr); gap: 36px; align-items: end; min-height: clamp(360px, 48svh, 520px); }
@@ -238,14 +233,6 @@ blockquote { font: italic 400 clamp(22px, 2.15vw, 29px)/1.36 var(--said); max-wi
 .top { padding: clamp(36px, 5.5vw, 76px) var(--side) 0; }
 .top .lede { max-width: 56ch; margin-top: 18px; } .top .lede + .lede { margin-top: .75em; }
 .ep .who { font-size: 20px; margin-top: 10px; font-weight: 600; max-width: 54ch; } .ep h1 { margin-top: 4px; }
-.eps header { display: flex; align-items: center; gap: 16px; } .eps .find { flex: 0 1 420px; } .eps header p { margin: 0; }
-#eplist a { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) 74px 88px; gap: 0 24px; align-items: baseline; min-height: 48px; padding: 14px 8px 12px; border-top: 1px solid var(--rule); border-radius: var(--r); text-decoration: none; }
-#eplist li:first-child a { border-top: 1.5px solid var(--ink); }
-#eplist b { font-size: 21px; font-stretch: 80%; font-weight: 800; line-height: 1.08; }
-#eplist span { line-height: 1.4; font-size: 16.5px; color: var(--soft); max-width: var(--measure); }
-#eplist a:hover { background: var(--wash); } #eplist a:hover span { color: var(--ink); }
-#eplist i { display: flex; gap: 4px; } #eplist u { width: 14px; height: 14px; border-radius: var(--r); }
-#eplist time { font-size: 15.5px; color: var(--soft); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: clamp(44px, 6.5vw, 88px) var(--side); }
 .pair a { min-height: 76px; padding: 16px 20px; border: 1.5px solid var(--ink); border-radius: var(--r); text-decoration: none; transition: background-color .15s; }
@@ -337,8 +324,6 @@ dialog h2 { font-size: 32px; }
   .any .hat { grid-column: 1; grid-row: auto; order: -1; height: 168px; min-height: 0; margin-bottom: 8px; }
   .moves li { grid-template-columns: 80px minmax(0, 1fr); gap: 14px; padding: 20px 0; }
   .moves .hat { width: 80px; height: 60px; } .moves h3 { font-size: 24px; }
-  .strips > div { grid-template-columns: minmax(0, 1fr); margin-bottom: 18px; }
-  .strips b { font-size: 20px; } #tip { margin-left: 0; min-height: 6.5em; }
 
   .face { gap: 0; min-height: 0; } .face .words { padding: 24px 0 6px; }
   .portrait { height: 290px; min-height: 0; } .front .portrait { height: 250px; }
@@ -365,7 +350,6 @@ dialog h2 { font-size: 32px; }
   .pills:not([data-filter]) { flex-wrap: nowrap; overflow-x: auto; margin: 0 -18px; padding: 3px 18px; scrollbar-width: none; }
   .pills button { flex: none; } .pills .find { flex: 1 1 100%; }
   .find.big { height: 60px; padding: 0 16px; margin: 18px 0 14px; } .find.big svg { width: 24px; height: 24px; }
-  #eplist a { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; } #eplist span { grid-column: 1 / -1; grid-row: 2; } #eplist i { display: none; }
   .pair { grid-template-columns: minmax(0, 1fr); gap: 8px; } .pair a:last-child { text-align: left; } .pair i { display: none; }
   .next { grid-template-columns: minmax(0, 1fr) 128px; column-gap: 12px; } .next .hat { height: 96px; width: 128px; }
   #foot { padding-bottom: 24px; }
@@ -411,3 +395,35 @@ dialog h2 { font-size: 32px; }
 .rules .do { margin: 0 0 10px; font-size: 1.050em; } .rules .why { color: var(--soft); }
 [data-brief] #holds .why, [data-brief] #use .why { display: none; } [data-brief] #holds li { padding: 18px 0 20px; } [data-brief] #holds .do { margin: 0; }
 @media (max-width: 1000px) { #foot p { flex-basis: 100%; } }
+
+/* The month map: a stack for every month, each one a button */
+.map { --c: 30px; display: grid; gap: 8px; max-width: 760px; } .yr { display: grid; grid-template-columns: 50px repeat(12, minmax(0, 1fr)); gap: 0 3px; align-items: end; }
+.yr > b { align-self: end; font-size: 20px; font-weight: 800; font-stretch: 78%; line-height: 1; padding-bottom: 5px; font-variant-numeric: tabular-nums; }
+.yr > a, .yr > span { display: flex; flex-direction: column-reverse; gap: 2px; height: 78px; padding: 3px 3px 4px; border-radius: 5px; border-bottom: 1.5px solid var(--ink); border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.yr > span { border-color: var(--rule); } .yr i { flex: none; height: 5px; border-radius: 2px; background: var(--g); box-shadow: inset 0 0 0 1px color-mix(in srgb, #141414 22%, transparent); }
+.yr i.off { background: var(--rule); box-shadow: none; opacity: .6; } .yr > a:hover { background: var(--wash); } .yr > a[aria-current] { background: var(--ink); } .yr > a:active { background: var(--rule); }
+.mons > span { height: auto; border: 0; padding: 0; align-items: center; font-size: 14px; color: var(--soft); } .months .map { max-width: 940px; } .months .yr > a, .months .yr:not(.mons) > span { height: 84px; } .months .yr i { height: 6px; } .months .yr > a { height: 90px; }
+/* The episodes page */
+.eps { padding-top: clamp(18px, 2.4vw, 30px); } .eps .find.big { max-width: 760px; margin: 0 0 16px; } #ephats button { border-color: transparent; background: var(--g); color: #141414; font-weight: 600; } #ephats button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+.shelf { display: grid; grid-template-columns: minmax(0, 430px) minmax(0, 1fr); gap: clamp(32px, 5vw, 76px); margin-top: 30px; align-items: start; } .side { position: sticky; top: calc(var(--bar) + 20px); } .key { margin-top: 12px; font-size: 15.5px; color: var(--soft); }
+#nep { display: flex; flex-wrap: wrap; align-items: center; gap: 0; min-height: 44px; margin: 0 0 6px; white-space: pre-wrap; } #nep button { margin-left: auto; min-height: 44px; padding: 2px 14px 0; border: 1.5px solid var(--ink); border-radius: var(--r); background: none; font-size: 16.5px; font-weight: 500; }
+#eplist li, .eps-more li { border-top: 1px solid var(--rule); } #eplist li:first-child, .eps-more li:first-child { border-top: 1.5px solid var(--ink); } #eplist .none { padding: 20px 0; color: var(--soft); }
+#eplist a, .eps-more a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 16px; padding: 16px 0 17px; text-decoration: none; } #eplist b, .eps-more b { font-size: 25px; font-stretch: 78%; font-weight: 800; line-height: 1.05; }
+#eplist time, .eps-more time { font-size: 15.5px; color: var(--soft); white-space: nowrap; padding-top: 3px; } #eplist em, .eps-more em { grid-column: 1 / -1; font-style: normal; font-size: 16px; line-height: 1.35; color: var(--soft); } #eplist span, .eps-more span { grid-column: 1 / -1; line-height: 1.42; max-width: var(--measure); margin-top: 3px; }
+#eplist i, .eps-more i { grid-column: 1 / -1; display: flex; align-items: center; gap: 9px; font-style: normal; font-size: 15.5px; color: var(--soft); margin-top: 6px; } #eplist u, .eps-more u, .part u { flex: none; background: var(--g); color: #141414; text-decoration: none; font-size: 14.5px; font-weight: 600; line-height: 1; padding: 7px 9px 5px; border-radius: 6px; }
+#eplist a:hover b, .eps-more a:hover b { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; } .eps-more { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 36px; } .eps-more li { border-top: 1.5px solid var(--ink) !important; }
+/* One episode: every lesson is a line that opens */
+.parts > header { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 8px !important; } .parts > .note { margin-bottom: 20px; }
+.part { border-top: 1px solid var(--rule); scroll-margin-top: calc(var(--bar) + 8px); } .part:first-of-type { border-top: 1.5px solid var(--ink); } .part:last-of-type { border-bottom: 1px solid var(--rule); }
+.part summary { display: grid; grid-template-columns: 78px minmax(0, 1fr) auto 24px; gap: 4px 18px; align-items: center; min-height: 64px; padding: 14px 0; cursor: pointer; list-style: none; border-radius: var(--r); } .part summary::-webkit-details-marker { display: none; }
+.part summary time { font-size: 17px; color: var(--soft); font-variant-numeric: tabular-nums; padding-top: 2px; } .part h3 { font-size: clamp(21px, 2vw, 27px); font-stretch: 80%; font-weight: 800; line-height: 1.1; } .part summary:hover h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; }
+.part summary::after { content: ''; width: 11px; height: 11px; border: solid var(--ink); border-width: 0 2.2px 2.2px 0; transform: translateY(-3px) rotate(45deg); justify-self: center; transition: transform .16s; } .part[open] summary::after { transform: translateY(3px) rotate(225deg); }
+.part .say { max-width: var(--measure); margin: 0 0 22px 96px; line-height: 1.52; } .part blockquote { font-size: 20px; margin-top: 16px; } .part .by { display: flex; flex-wrap: wrap; align-items: center; gap: 0 6px; margin: 12px 0 0 -10px; } .part .keep { margin-left: 0; } .part .own { display: inline-flex; align-items: center; min-height: 44px; padding: 2px 10px 0; font-size: 15.5px; color: var(--soft); }
+.also .worn span { padding-top: 2px; }
+@media (max-width: 1080px) { .shelf { grid-template-columns: minmax(0, 1fr); gap: 28px; } .side { position: static; } .eps-more { grid-template-columns: minmax(0, 1fr); } .eps-more li + li { border-top: 1px solid var(--rule) !important; } }
+@media (max-width: 760px) {
+  .yr { grid-template-columns: 42px repeat(12, minmax(0, 1fr)); gap: 0 2px; } .yr > b { font-size: 17px; } .yr > a, .yr > span, .months .yr > a, .months .yr:not(.mons) > span { height: 72px; padding: 3px 2px 3px; } .mons > span { height: auto !important; font-size: 13px; } .yr i, .months .yr i { height: 5px; gap: 1.5px; } .yr > a { gap: 1.5px; } .map { gap: 6px; }
+  .eps .find.big { margin: 0 0 12px; } .shelf { margin-top: 18px; gap: 22px; } .side .key { margin-top: 8px; } #eplist b, .eps-more b { font-size: 23px; } #eplist span, .eps-more span { font-size: 16.5px; }
+  #page .ep .portrait { height: 150px; min-height: 0; margin-top: 4px; } #page .ep .words { padding-bottom: 0; } .parts { padding-top: 30px; }
+  .part summary { grid-template-columns: minmax(0, 1fr) 24px; gap: 7px 12px; padding: 15px 0 14px; } .part h3 { grid-column: 1; grid-row: 1; font-size: 21px; } .part summary::after { grid-column: 2; grid-row: 1; } .part summary time { grid-column: 1; grid-row: 2; font-size: 15.5px; line-height: 26px; padding: 0; } .part summary u { grid-column: 1; grid-row: 2; justify-self: start; margin-left: 66px; } .part .say { margin: 0 0 18px; }
+}

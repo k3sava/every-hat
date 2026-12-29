@@ -1,7 +1,7 @@
 /* The stage: one person, a pile of hats, and a little gravity.
    Each hat leans on the one below it, so a nudge travels up the pile. */
-import HATS, { ops, person } from './hats.js?v=d8eb1099';
-import { paint, Pen } from './pen.js?v=d8eb1099';
+import HATS, { ops, person } from './hats.js?v=8c750bf4';
+import { paint, Pen } from './pen.js?v=8c750bf4';
 
 export const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const LIGHT = { ink: '#141414', paper: '#ffffff', skin: '#ffffff', coat: '#ffffff', shade: '#e9e5dd', gold: '#f6c437', red: '#e0362c', blue: '#2f6fd6', green: '#4fae52', black: '#141414', shine: '#ffffff' };
@@ -153,18 +153,4 @@ export class Stage {
     });
     this.label?.(show < 0 || !this.h[show].on ? null : { id: this.ids[show], x: this.pos[show][0], y: this.pos[show][1] + (HATS[this.ids[show]].top * .4) * s, half: 124 * s });
   }
-}
-
-/** Every episode as one stroke of the pen: across is the time of year, tall is how much it taught. */
-export function strip(cv, eps, year, hot, jobs) {
-  const w = cv.clientWidth, h = cv.clientHeight; if (!w) return []; const d = fit(cv, w, h), x = cv.getContext('2d');
-  x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, cv.width, cv.height); x.setTransform(d, 0, 0, d, 0, 0);
-  const p = new Pen('strip' + year), ink = isDark() ? '#f4f0e6' : '#141414', out = [];
-  const list = eps.map((e, i) => ({ e, i })).filter(o => o.e.d.startsWith(year)).reverse(), lead = Math.max(2.2, Math.min(7, w / 150));
-  const xs = list.map(({ e }) => { const a = new Date(e.d + 'T00:00:00Z'), b = Date.UTC(+year, 0, 1); return 4 + (a - b) / 864e5 / 366 * (w - 8); });
-  for (let k = 1; k < xs.length; k++) if (xs[k] - xs[k - 1] < lead * 1.15) xs[k] = xs[k - 1] + lead * 1.15;
-  const over = xs[xs.length - 1] - (w - 4); if (over > 0) xs.forEach((v, k) => xs[k] = v - over * k / (xs.length - 1));
-  list.forEach(({ e, i }, k) => { const t = (.12 + .88 * Math.min(1, Math.max(0, e.n - 5) / 13)) * (h - 8), on = i === hot; p.line([[xs[k], h - 2], [xs[k] + (p.r() - .5) * 1.6, h - 2 - t / 2], [xs[k], h - 2 - t]], on ? lead * 1.7 : lead, on ? ink : HATS[e.j[0]].felt, { t0: .9, t1: .3, wob: .4 }); out.push([xs[k], i]); });
-  p.line([[0, h - 1], [w / 2, h - 1.6], [w, h - 1]], 1.6, ink, { wob: .3 });
-  paint(x, p.ops, {}); return out;
 }
