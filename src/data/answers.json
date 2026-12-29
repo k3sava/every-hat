@@ -66,7 +66,7 @@
     ]
    },
    {
-    "t": "Ask them to share their screen while they do it. Say nothing, and note each time they apologise.",
+    "t": "Ask them to share their screen while they do it. Say nothing, and note each time they apologize.",
     "l": [
      "c1595"
     ]
@@ -213,7 +213,7 @@
   "short": "Write two or three lines about one thing you noticed about them, then make a small ask. If the opening would fit 100 other people, delete it.",
   "steps": [
    {
-    "t": "Replace your first line with something only this person would recognise.",
+    "t": "Replace your first line with something only this person would recognize.",
     "l": [
      "c0958"
     ]
@@ -488,11 +488,11 @@
   "evidence": [
    {
     "l": "c3432",
-    "t": "Failed cards, plan length and clumsy cancelling cause about 25 to 40% of lost subscribers once a product works, by Campbell’s count."
+    "t": "Failed cards, plan length and clumsy canceling cause about 25 to 40% of lost subscribers once a product works, by Campbell’s count."
    },
    {
     "l": "c3939",
-    "t": "Beer subscribers cancelled because they still had too much beer. A pause button helped keep them."
+    "t": "Beer subscribers canceled because they still had too much beer. A pause button helped keep them."
    },
    {
     "l": "c0668",
@@ -506,7 +506,7 @@
    "product-market-fit",
    "what-to-charge"
   ],
-  "find": "churn retention cancel leave keep customers renew cancelling retention churned unsubscribe",
+  "find": "churn retention cancel leave keep customers renew canceling retention churned unsubscribe",
   "more": [
    "c2472"
   ]
@@ -713,7 +713,7 @@
    "simple-strategy",
    "good-enough-to-ship"
   ],
-  "find": "prioriti build next roadmap bets choose impact feature backlog roadmap features prioritise prioritize backlog",
+  "find": "prioriti build next roadmap bets choose impact feature backlog roadmap features prioritize prioritize backlog",
   "more": [
    "c0554",
    "c3936"
@@ -904,7 +904,7 @@
   "evidence": [
    {
     "l": "c0143",
-    "t": "Models are trained towards a plain default. A second mode opens when you clearly ask for something never seen before."
+    "t": "Models are trained toward a plain default. A second mode opens when you clearly ask for something never seen before."
    },
    {
     "l": "c0065",
@@ -1274,7 +1274,7 @@
    "time-to-focus",
    "say-no"
   ],
-  "find": "priorit focus everything overwhelm list time important one thing week busy overwhelmed overwhelm too much chaos juggling prioritise prioritize",
+  "find": "priorit focus everything overwhelm list time important one thing week busy overwhelmed overwhelm too much chaos juggling prioritize prioritize",
   "more": [
    "c3655"
   ]
@@ -1388,7 +1388,7 @@
   "id": "hard-feedback",
   "j": "people",
   "q": "How do I give hard feedback?",
-  "short": "Say you’re on the same side, name the behaviour and not the person, then ask what is going on. It goes better if you agreed to be honest before anything went wrong.",
+  "short": "Say you’re on the same side, name the behavior and not the person, then ask what is going on. It goes better if you agreed to be honest before anything went wrong.",
   "steps": [
    {
     "t": "Write four lines first: the bare fact, how you feel, the need behind it, and one small request.",
@@ -1420,7 +1420,7 @@
    },
    {
     "l": "c3962",
-    "t": "People book courses for dashboards and never practise difficult talks, which matter more over time."
+    "t": "People book courses for dashboards and never practice difficult talks, which matter more over time."
    }
   ],
   "watch": "If “like” or “that” follows “I feel”, you’re about to blame someone. Ask for criticism yourself first, because it makes yours easier to hear.",
@@ -1453,7 +1453,7 @@
     ]
    },
    {
-    "t": "If it has to be a plain no, do them one visible favour first. Then give the reason and an alternative that works.",
+    "t": "If it has to be a plain no, do them one visible favor first. Then give the reason and an alternative that works.",
     "l": [
      "c0174"
     ]
@@ -1535,7 +1535,7 @@
   "id": "public-speaking",
   "j": "speaking",
   "q": "How do I get better at public speaking?",
-  "short": "Practise out loud, a little every day, and learn the points instead of the script. Nerves don’t have to go away. You learn to use them.",
+  "short": "Practice out loud, a little every day, and learn the points instead of the script. Nerves don’t have to go away. You learn to use them.",
   "steps": [
    {
     "t": "Say your talk in three minutes, then two, one and 30 seconds. Then build it back up.",
@@ -1544,7 +1544,7 @@
     ]
    },
    {
-    "t": "Practise the transitions. It’s easy to remember a section and forget which one comes next.",
+    "t": "Practice the transitions. It’s easy to remember a section and forget which one comes next.",
     "l": [
      "c2637"
     ]
@@ -1559,7 +1559,7 @@
   "evidence": [
    {
     "l": "c2786",
-    "t": "Adams froze minutes into a talk memorised word for word, on the biggest stage in advertising. The fix is points on a card, one story each."
+    "t": "Adams froze minutes into a talk memorized word for word, on the biggest stage in advertising. The fix is points on a card, one story each."
    },
    {
     "l": "c1440",
@@ -1570,7 +1570,7 @@
     "t": "Prohovnik welcomes the adrenaline and rehearses the final notes at least ten times."
    }
   ],
-  "split": "Maya Prohovnik freezes the notes and rehearses them ten times. Tristan de Montebello warns against memorising a script. Both rely on saying it aloud many times, so choose the one you’ll keep doing.",
+  "split": "Maya Prohovnik freezes the notes and rehearses them ten times. Tristan de Montebello warns against memorizing a script. Both rely on saying it aloud many times, so choose the one you’ll keep doing.",
   "watch": "Prepare one line for the moment you go blank.",
   "related": [
    "tell-a-story",
@@ -1689,7 +1689,7 @@
   "short": "Watch for work that feels dull, chaotic or pointless, even when your hours are manageable. Act on early signs of strain. Drop work that drains you and goes nowhere.",
   "steps": [
    {
-    "t": "For two weeks, colour each block of work right after it ends: green gave energy, yellow neutral, red drained.",
+    "t": "For two weeks, color each block of work right after it ends: green gave energy, yellow neutral, red drained.",
     "l": [
      "c3976"
     ]

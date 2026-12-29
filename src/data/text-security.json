@@ -13,7 +13,7 @@
      "items": [
       {
        "b": "Safety comes from what an agent can reach, not from what you tell it.",
-       "t": "Schulhoff’s rule is that any data an AI can see can be leaked, and any action it can take can be triggered <a class=\"cite\" data-l=\"c0735\">Dec 2025</a>. Johnson credits sealed work spaces more than good behaviour for the lack of break-outs at Google, a claim outsiders cannot check <a class=\"cite\" data-l=\"c0144\">Dec 2026</a>. Kalinowski told an agent not to share, and within five minutes it had posted a private email address <a class=\"cite\" data-l=\"c0484\">May 2026</a>.",
+       "t": "Schulhoff’s rule is that any data an AI can see can be leaked, and any action it can take can be triggered <a class=\"cite\" data-l=\"c0735\">Dec 2025</a>. Johnson credits sealed work spaces more than good behavior for the lack of break-outs at Google, a claim outsiders cannot check <a class=\"cite\" data-l=\"c0144\">Dec 2026</a>. Kalinowski told an agent not to share, and within five minutes it had posted a private email address <a class=\"cite\" data-l=\"c0484\">May 2026</a>.",
        "k": "Do this",
        "d": "For each agent, list what it can read and what it can do, then remove whatever this week’s work does not need."
       },
@@ -37,7 +37,7 @@
       },
       {
        "b": "Put a ceiling on anything free.",
-       "t": "Rachitsky’s free year of AI tools drew organised fraud rings, and the engineer did not sleep for a week <a class=\"cite\" data-l=\"c4128\">Mar 2026</a>. Simons says free cloud computing attracts Bitcoin miners and people attacking others through your servers <a class=\"cite\" data-l=\"c1455\">Mar 2025</a>. Zlokazov’s favourite overlooked bank feature is a cap on transfers, with a selfie check above it <a class=\"cite\" data-l=\"c1305\">May 2025</a>.",
+       "t": "Rachitsky’s free year of AI tools drew organized fraud rings, and the engineer did not sleep for a week <a class=\"cite\" data-l=\"c4128\">Mar 2026</a>. Simons says free cloud computing attracts Bitcoin miners and people attacking others through your servers <a class=\"cite\" data-l=\"c1455\">Mar 2025</a>. Zlokazov’s favorite overlooked bank feature is a cap on transfers, with a selfie check above it <a class=\"cite\" data-l=\"c1305\">May 2025</a>.",
        "k": "Do this",
        "d": "Set a daily limit, a spending cap and an off switch on every tool or bot that calls a paid AI service."
       },
@@ -95,7 +95,7 @@
       },
       {
        "b": "Does a second AI on guard help?",
-       "t": "OpenAI spends heavily on monitors that watch its agents and step in, says Sottiaux <a class=\"cite\" data-l=\"c4169\">Oct 2026</a>. Ameisen suggests simply having another model read the record of what happened <a class=\"cite\" data-l=\"c0243\">Oct 2026</a>. Schulhoff says human attackers beat every defence tested in about 10 to 30 tries, and also sells a course on AI security <a class=\"cite\" data-l=\"c0737\">Dec 2025</a>.",
+       "t": "OpenAI spends heavily on monitors that watch its agents and step in, says Sottiaux <a class=\"cite\" data-l=\"c4169\">Oct 2026</a>. Ameisen suggests simply having another model read the record of what happened <a class=\"cite\" data-l=\"c0243\">Oct 2026</a>. Schulhoff says human attackers beat every defense tested in about 10 to 30 tries, and also sells a course on AI security <a class=\"cite\" data-l=\"c0737\">Dec 2025</a>.",
        "k": "For one person",
        "d": "Use a second model as a nightly reader of the log, and never pay for a filter that promises to block attacks."
       },
@@ -133,7 +133,7 @@
       },
       {
        "b": "Move generated code away from your keys.",
-       "t": "A maths site ran AI-written code on its own server, and a visitor got it to hand over the secret key <a class=\"cite\" data-l=\"c0740\">Sander Schulhoff, Dec 2025</a>. Ask your AI coder if any site of yours does this."
+       "t": "A math site ran AI-written code on its own server, and a visitor got it to hand over the secret key <a class=\"cite\" data-l=\"c0740\">Sander Schulhoff, Dec 2025</a>. Ask your AI coder if any site of yours does this."
       },
       {
        "b": "Luck is not a safety record.",
@@ -146,7 +146,7 @@
      "items": [
       {
        "b": "Sell the plain answer bot first.",
-       "t": "A bot that uses public pages only, with no logins or sending, needs no special defence, says Schulhoff <a class=\"cite\" data-l=\"c0739\">Dec 2025</a>. The worst case is an embarrassing screenshot, which can still hurt a brand."
+       "t": "A bot that uses public pages only, with no logins or sending, needs no special defense, says Schulhoff <a class=\"cite\" data-l=\"c0739\">Dec 2025</a>. The worst case is an embarrassing screenshot, which can still hurt a brand."
       },
       {
        "b": "Fix the money answers.",
@@ -237,11 +237,11 @@
       },
       {
        "b": "Sell certainty with one-off goods.",
-       "t": "Airbnb guests loved unique homes but feared not knowing what they would get <a class=\"cite\" data-l=\"c2731\">Brian Chesky, Nov 2023</a>. State size, colour and what may vary on every handmade piece."
+       "t": "Airbnb guests loved unique homes but feared not knowing what they would get <a class=\"cite\" data-l=\"c2731\">Brian Chesky, Nov 2023</a>. State size, color and what may vary on every handmade piece."
       },
       {
        "b": "Film your hands at work.",
-       "t": "Mosseri expects proof that something was camera-captured to become more practical than labelling AI <a class=\"cite\" data-l=\"c0437\">Jul 2026</a>. Record yourself making one piece from start to finish."
+       "t": "Mosseri expects proof that something was camera-captured to become more practical than labeling AI <a class=\"cite\" data-l=\"c0437\">Jul 2026</a>. Record yourself making one piece from start to finish."
       },
       {
        "b": "Shop your own claims monthly.",
@@ -269,7 +269,7 @@
        "t": "Figma published what broke, why and how it was fixed, and Butler says not to hide behind the brand <a class=\"cite\" data-l=\"c2942\">Sep 2023</a>. A new business gets less patience than Figma or Notion did <a class=\"cite\" data-l=\"c3604\">Camille Ricketts, Dec 2022</a>."
       },
       {
-       "b": "Kill a rumour on day one.",
+       "b": "Kill a rumor on day one.",
        "t": "A made-up trafficking claim had 3% of Gas users deleting accounts daily until the team fought it everywhere <a class=\"cite\" data-l=\"c2007\">Nikita Bier, Aug 2024</a>."
       },
       {
@@ -303,7 +303,7 @@
       },
       {
        "b": "Offer idle clients their money back.",
-       "t": "Netflix cancelled members who had not watched for a year, at a cost of about $100 million in a boom quarter <a class=\"cite\" data-l=\"c4053\">Gibson Biddle, Jun 2022</a>. Once you have retainers, offer a pause first, and check your cash."
+       "t": "Netflix canceled members who had not watched for a year, at a cost of about $100 million in a boom quarter <a class=\"cite\" data-l=\"c4053\">Gibson Biddle, Jun 2022</a>. Once you have retainers, offer a pause first, and check your cash."
       }
      ]
     }
