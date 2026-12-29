@@ -54,7 +54,7 @@
        "d": "Make one large change, note today’s numbers, and check again on days 1, 7 and 28."
       },
       {
-       "b": "Use numbers to find the problem and people to explain it.",
+       "b": "Numbers show where people stop. Conversations tell you why.",
        "t": "Julie Zhuo says data shows where people stop and never what to make instead <a class=\"cite\" data-l=\"c0965\">Sep 2025</a>. Maggie Crowley would take ten conversations over any dashboard when the question is why <a class=\"cite\" data-l=\"c2751\">Nov 2023</a>. At Facebook, one watched user overturned a plan to treat hidden posts as bad posts <a class=\"cite\" data-l=\"c2579\">Judd Antin, Jan 2024</a>.",
        "k": "Do this",
        "d": "Take your most puzzling number, and watch five people use that page before you change it."
@@ -150,7 +150,7 @@
      "items": [
       {
        "b": "Split what you want to do from what is needed.",
-       "t": "Maor Shlomo wanted to code when the business needed marketing, and asked this daily <a class=\"cite\" data-l=\"c1156\">Jul 2025</a>."
+       "t": "Maor Shlomo checked that distinction daily when they wanted to code but the business needed marketing <a class=\"cite\" data-l=\"c1156\">Jul 2025</a>."
       },
       {
        "b": "Plan on a calendar, since a list never runs out of room.",
@@ -282,7 +282,7 @@
       },
       {
        "b": "Test the tracking by clicking.",
-       "t": "Albert Cheng’s team spent three months with its return measure set up backwards <a class=\"cite\" data-l=\"c0934\">Oct 2025</a>. Do each key action once and see that it lands."
+       "t": "Albert Cheng’s team spent three months with its return measure set up backward <a class=\"cite\" data-l=\"c0934\">Oct 2025</a>. Do each key action once and see that it lands."
       },
       {
        "b": "Ask who never made it into the data.",
