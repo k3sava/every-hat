@@ -31,7 +31,7 @@ export function lesson(c, E, { job = true } = {}) {
 <p class="do"><b>Do this</b> ${esc(c.d)}</p>
 ${c.l ? `<p class="but"><b>Watch out</b> ${esc(c.l)}</p>` : ''}
 <p class="by"><span><a href="${to('e-' + e.s)}">${esc(e.g)}</a>, ${day(e.d)}, at ${clock(c.a)}</span>${job ? ` <a class="tag" style="--g:${J.ground}" href="${to(c.j)}">${J.short}</a>` : ''}${c.w !== 'now' && c.w !== 'job' ? ` <span class="need">${STAGES[c.w]}</span>` : ''}
-<button class="keep" data-keep="${c.id}" aria-pressed="false">${icon.under}<span>Keep</span></button><button class="copy" data-copy="${c.id}">${icon.link}<span>Copy link</span></button></p></div></article>`;
+<span class="actions"><button class="keep" data-keep="${c.id}" aria-pressed="false">${icon.under}<span>Keep</span></button><button class="copy" data-copy="${c.id}">${icon.link}<span>Copy link</span></button></span></p></div></article>`;
 }
 
 const wall = (cls = '') => `<ul class="wall ${cls}">${JOBS.map(j => `<li><a href="${to(j.id)}" data-job="${j.id}" style="--g:${j.ground}">${hat(j.id, true)}<b>${j.name}</b><span>${j.line}</span></a></li>`).join('')}</ul>`;
