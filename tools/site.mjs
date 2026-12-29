@@ -23,6 +23,10 @@ const Q = A.map(a => ({ id: a.id, j: a.j, q: a.q, short: a.short, l: used(a), ..
 
 /* ---- the people, and what connects one lesson to another ---- */
 const shows = D('shows'), P = people(E, by), who = Object.fromEntries(P.map(p => [p.n, p])), like = alike(all, E), { held, fought } = claims(Object.fromEntries(JOBS.map(j => [j.id, D('text-' + j.id)])), args);
+/* What the free models wrote and checked (tools/deepen/run.py). Each is left out until its file exists. */
+const made = f => { try { return JSON.parse(fs.readFileSync(new URL(`deepen/out/${f}.json`, import.meta.url), 'utf8')); } catch { return {}; } };
+const stories = made('stories'), about = made('about'), links = made('links');
+for (const p of P) { p.about = about[p.n] || ''; p.links = [...new Set(p.eps.flatMap(i => Object.entries(links[E[i].s] || {}).filter(([n]) => n.includes(p.n) || p.n.includes(n)).flatMap(x => x[1])))].filter(u => u.startsWith('https://')); }
 const behind = e => names(e.g).map(n => who[n]).filter(Boolean);
 for (const p of P) { const n = {}; p.L.forEach(c => n[c.j] = (n[c.j] || 0) + 1); p.hats = Object.keys(n).sort((a, b) => n[b] - n[a]); }
 /** Who else keeps coming up as close to this person's lessons. */
@@ -70,7 +74,7 @@ put('start', V.start({ text: D('text-fourteen') }), 'Short on time? These fourte
 put('about', V.about({ meta, Q }), 'What every hat is, how AI read the transcripts and wrote the lessons, and how far to trust them.', { crumb: [['about', 'About']] });
 put('search', V.search({ meta }), 'Search 4,173 lessons.', { list: false }); put('kept', V.kept(), 'The lessons you kept.', { list: false });
 E.forEach((e, i) => put('e-' + e.s, V.episode({ e, E, L: by[i] || [], Q: citing(Q, (by[i] || []).map(c => c.id)), who: behind(e) }), `${e.g}, ${e.w}. ${e.b}`, { ld: article('e-' + e.s, { citation: source([i]) }), crumb: [['episodes', 'Episodes'], ['e-' + e.s, e.g]] }));
-for (const c of all) { const j = JOB[c.j], run = by[c.e], at = run.indexOf(c), on = listed(c); put('l-' + c.id, V.one({ c, E, who: behind(E[c.e]), run: run.slice(Math.max(0, at - 3), at + 4), like: like[c.id], held: held[c.id], fought: fought[c.id], shows, Q: citing(Q, [c.id]) }), `${c.i} From ${E[c.e].g} on Lenny’s Podcast.`, { list: on, ...(on ? { ld: article('l-' + c.id, { citation: source([c.e]) }), crumb: [[j.id, j.name], ['l-' + c.id, c.t]] } : {}) }); }
+for (const c of all) { const j = JOB[c.j], run = by[c.e], at = run.indexOf(c), on = listed(c); put('l-' + c.id, V.one({ c, story: stories[c.id] || '', E, who: behind(E[c.e]), run: run.slice(Math.max(0, at - 3), at + 4), like: like[c.id], held: held[c.id], fought: fought[c.id], shows, Q: citing(Q, [c.id]) }), `${c.i} From ${E[c.e].g} on Lenny’s Podcast.`, { list: on, ...(on ? { ld: article('l-' + c.id, { citation: source([c.e]) }), crumb: [[j.id, j.name], ['l-' + c.id, c.t]] } : {}) }); }
 put('guests', V.guests({ P }), `${P.length} founders, product leaders and writers from Lenny’s Podcast, each with everything they taught in one place.`, { ld: shelf('guests', P.map(p => ['g-' + p.k, p.n])), crumb: [['guests', 'People']] });
 for (const p of P) { const ids = p.L.map(c => c.id), args_ = [...new Map(ids.flatMap(id => fought[id] || []).map(h => [h.r.b, h])).values()]; put('g-' + p.k, V.guest({ p, E, Q: citing(Q, ids), fought: args_, near: beside(p), shows }), `Everything ${p.n} taught on Lenny’s Podcast, ${p.L.length} lessons in plain words. ${p.n} is ${p.w}.`, { ld: article('g-' + p.k, { about: { '@type': 'Person', name: p.n }, citation: source(p.eps) }), crumb: [['guests', 'People'], ['g-' + p.k, p.n]] }); }
 put('404', V.lost(), 'That page isn’t here.', { list: false }); fs.copyFileSync(path.join(O, '404/index.html'), O + '404.html');
