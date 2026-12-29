@@ -12,61 +12,61 @@
      "h": "",
      "items": [
       {
-       "b": "Plan before any code is written.",
+       "b": "Most coding jobs go better with a plan.",
        "t": "Boris Cherny opens about 80 percent of tasks by telling the AI not to write code yet <a class=\"cite\" data-l=\"c0612\">Feb 2026</a>. Lazar Jovanovic spends 80 percent of the time planning <a class=\"cite\" data-l=\"c0124\">Feb 2026</a>. Zevi Arnovitz bans code until the AI has asked its questions, after nasty bugs in payments and databases <a class=\"cite\" data-l=\"c0680\">Jan 2026</a>. For a throwaway project you can skip this.",
        "k": "Do this",
        "d": "Open your next client page by asking for the plan, the open questions and no code. Approve it only when you could explain it to the client."
       },
       {
-       "b": "Say how you will both know it is done.",
+       "b": "A clear finish line gives you and the AI something to check.",
        "t": "Simon Willison says agents work for hours when the goal is clear, the tools are in reach and the task is possible <a class=\"cite\" data-l=\"c0185\">Nov 2026</a>. Scott Wu wants tasks with a quick check, not open problems <a class=\"cite\" data-l=\"c1326\">May 2025</a>. Alexander Embiricos finds that a plan with a check at every step keeps an agent on track for much longer <a class=\"cite\" data-l=\"c0756\">Dec 2025</a>.",
        "k": "Do this",
        "d": "Add one line to every request that says what you will click and what you should then see. If you cannot write it, the job is still yours."
       },
       {
-       "b": "Make the AI check its own work.",
+       "b": "An AI that checks its work saves you review time.",
        "t": "The slow part now is you checking. Willison asks for red/green TDD, which means write a test, watch it fail, then write the code until it passes <a class=\"cite\" data-l=\"c0552\">Apr 2026</a>. Fiona Fung does the same with bugs <a class=\"cite\" data-l=\"c0452\">Jun 2026</a>. One engineer Embiricos describes kept asking Codex why it could not verify its work, and had it fix that <a class=\"cite\" data-l=\"c0755\">Dec 2025</a>.",
        "k": "Do this",
        "d": "On your next bug, watch the test fail before the fix and pass after it."
       },
       {
-       "b": "Keep a small test set for every AI helper.",
+       "b": "A small test set shows whether an AI helper still works.",
        "t": "Tulsee Doshi says start with five prompts, run by hand <a class=\"cite\" data-l=\"c0222\">Nov 2026</a>. Cat Wu says ten great cases are enough to show the goal <a class=\"cite\" data-l=\"c0519\">Apr 2026</a>. Kevin Weil describes a team that wrote superb answers before building the tool <a class=\"cite\" data-l=\"c1384\">Apr 2025</a>. Dianne Penn turned a vague complaint into 30 to 40 failures that could be rerun <a class=\"cite\" data-l=\"c0404\">Jul 2026</a>.",
        "k": "Do this",
        "d": "Put ten real client requests in a sheet with the answer you would be proud of. Rerun all ten after every change to the prompt or model."
       },
       {
-       "b": "Show examples and facts, not longer instructions.",
+       "b": "A few good examples can do more than longer instructions.",
        "t": "Sander Schulhoff got almost nothing on a medical task until worked examples with reasons went in. Schulhoff puts the gain at about 70 percent <a class=\"cite\" data-l=\"c1204\">Jun 2025</a>. LinkedIn’s helpers failed with every document open to them, and improved with a few chosen ones <a class=\"cite\" data-l=\"c0777\">Tomer Cohen, Dec 2025</a>. Scott Wu says the work left is teaching odd local details <a class=\"cite\" data-l=\"c1333\">May 2025</a>.",
        "k": "Do this",
        "d": "Put your ten best pages in one folder, with a line each on why they work. Point your page builder only there."
       },
       {
-       "b": "Fix the instructions, not only the output.",
+       "b": "Better instructions can keep the same mistake from coming back.",
        "t": "When an agent fails, it usually lacks something you know, says Sherwin Wu <a class=\"cite\" data-l=\"c0633\">Feb 2026</a>. Bret Taylor looks for the cause of each bad result, so it does not return <a class=\"cite\" data-l=\"c1106\">Jul 2025</a>. Max Schoening treats every step you take by hand as a bug in the setup <a class=\"cite\" data-l=\"c4139\">May 2026</a>. Jovanovic has the AI write down what you should have asked <a class=\"cite\" data-l=\"c0126\">Feb 2026</a>.",
        "k": "Do this",
        "d": "Keep one rules file per project. After each mistake, add one line with the rule and the reason."
       },
       {
-       "b": "When it is stuck, stop arguing and change something.",
+       "b": "When an agent gets stuck, a fresh start can help.",
        "t": "Ben Mann’s success rate is much higher starting over than pushing on <a class=\"cite\" data-l=\"c1123\">Jul 2025</a>. Guillermo Rauch asks for a different approach, then tries a different company’s AI <a class=\"cite\" data-l=\"c1373\">Apr 2025</a>. Chip Huyen watched AI rewrite code when the real cause was the pricing plan of a hosting service <a class=\"cite\" data-l=\"c0880\">Oct 2025</a>.",
        "k": "Do this",
        "d": "After two failed fixes, check permissions and plan limits. Then restart with the original request and a line on what failed."
       },
       {
-       "b": "Have a second AI review what you cannot read.",
+       "b": "A second AI can catch mistakes in code you can’t read.",
        "t": "Arnovitz has rival models review the same change, and the main one must fix each point or explain why it is wrong <a class=\"cite\" data-l=\"c0681\">Jan 2026</a>. Taylor’s sums say two checks at 90 percent reach about 99, if they do not miss the same things <a class=\"cite\" data-l=\"c1107\">Jul 2025</a>. They often do.",
        "k": "Do this",
        "d": "Before each release, ask a fresh session only for bugs, security holes and broken promises. For payments or customer data, also pay a person to look."
       },
       {
-       "b": "Finish two automations before you start a third.",
-       "t": "Cat Wu says one that works 95 percent of the time saves nothing, because you still check everything <a class=\"cite\" data-l=\"c0515\">Apr 2026</a>. Noam Segal found that people who went deep on a few jobs felt energised, while those doing everything burned out most <a class=\"cite\" data-l=\"c0427\">Jul 2026</a>. Aishwarya Naresh Reganti and Kiriti Badam let a helper suggest first, then answer, then act <a class=\"cite\" data-l=\"c0690\">Jan 2026</a>.",
+       "b": "Two automations you trust are easier to manage than three you still check.",
+       "t": "Cat Wu says one that works 95 percent of the time saves nothing, because you still check everything <a class=\"cite\" data-l=\"c0515\">Apr 2026</a>. Noam Segal found that people who went deep on a few jobs felt energized, while those doing everything burned out most <a class=\"cite\" data-l=\"c0427\">Jul 2026</a>. Aishwarya Naresh Reganti and Kiriti Badam let a helper suggest first, then answer, then act <a class=\"cite\" data-l=\"c0690\">Jan 2026</a>.",
        "k": "Do this",
        "d": "List every agent you run and the minutes a week you spend checking it. Keep the best two and pause the rest for a month."
       },
       {
-       "b": "Retry old failures on each new model, and delete old workarounds.",
+       "b": "A new model can solve old problems and make old workarounds unnecessary.",
        "t": "Eric Simons shelved Bolt because the AI code was broken, then a better model made it the company <a class=\"cite\" data-l=\"c1450\">Mar 2025</a>. Willison shipped six releases in a day from parked problems <a class=\"cite\" data-l=\"c0192\">Nov 2026</a>. Anthropic also cuts reminders the new model no longer needs <a class=\"cite\" data-l=\"c0518\">Cat Wu, Apr 2026</a>. This helps only ideas AI could not do, not ideas nobody wanted <a class=\"cite\" data-l=\"c0063\">Andrew Ambrosino, Jun 2026</a>.",
        "k": "Do this",
        "d": "Keep a list called blocked by AI, with the exact prompt. Give it one evening per major release."
@@ -82,25 +82,25 @@
      "h": "",
      "items": [
       {
-       "b": "A goal, or a structure you set first:",
+       "b": "Some builds need only a goal. Others need a plan for how the parts fit.",
        "t": "Boris Cherny says strict steps usually do worse than a goal and tools <a class=\"cite\" data-l=\"c0611\">Feb 2026</a>. Tony Fadell says settle the parts yourself, or you hit trouble by version five <a class=\"cite\" data-l=\"c0466\">Jun 2026</a>.",
        "k": "For one person",
        "d": "Give a goal for quick experiments and single pages. Fix the parts first for anything you will still run next year, because it has to survive changes. Keep fixed approvals for anything that spends, sends or deletes."
       },
       {
-       "b": "One agent or several:",
+       "b": "Separate jobs can suit separate agents.",
        "t": "Claire Vo runs nine narrow ones because a do-everything agent forgets <a class=\"cite\" data-l=\"c0564\">Mar 2026</a>. Tibo Sottiaux keeps building teams of agents, then sees one better model do the whole job <a class=\"cite\" data-l=\"c4168\">Oct 2026</a>.",
        "k": "For one person",
        "d": "Run one standing helper each for sales, support and admin, since their facts differ, but do not chain helpers together inside one job."
       },
       {
-       "b": "Must you understand the code:",
+       "b": "Knowing how an app fits together helps when it breaks.",
        "t": "Jovanovic never reads code, only what the agent says about it <a class=\"cite\" data-l=\"c0128\">Feb 2026</a>. Marc Andreessen says you can only judge AI code as deeply as you understand it <a class=\"cite\" data-l=\"c0659\">Jan 2026</a>.",
        "k": "For one person",
        "d": "Learn how your apps are put together and how to find a fault, because vague complaints are what keep builders stuck <a class=\"cite\" data-l=\"c1460\">Anton Osika, Mar 2025</a>."
       },
       {
-       "b": "Who writes the instructions:",
+       "b": "Your voice and limits are the parts of a prompt you know best.",
        "t": "Mona Sarantakos wants the text that sets the voice written by hand <a class=\"cite\" data-l=\"c0008\">Nov 2026</a>. Mike Krieger says Claude writes prompts for Claude very well, though that praises Anthropic’s own tool <a class=\"cite\" data-l=\"c1249\">Jun 2025</a>.",
        "k": "For one person",
        "d": "Write the voice and the limits yourself and let AI arrange the rest, because only you know what you would never say."
@@ -120,31 +120,31 @@
      "h": "Before you open the coding tool",
      "items": [
       {
-       "b": "Ask what is impossible today.",
+       "b": "A feature can be out of reach until access changes.",
        "t": "Jovanovic lost at least a week on an image feature before access existed. A week later it took 30 seconds <a class=\"cite\" data-l=\"c0127\">Feb 2026</a>."
       },
       {
-       "b": "Count the moving parts.",
+       "b": "Ten moving parts may be too many for one build.",
        "t": "Ryan Singer’s test is fewer than ten <a class=\"cite\" data-l=\"c1406\">Mar 2025</a>. If you need more, split the project. If you cannot list them, sketch."
       },
       {
-       "b": "Write the headline and key screen by hand.",
+       "b": "A handwritten headline and a key screen give the prototype a direction.",
        "t": "Teams that jumped straight to AI prototypes got believable, bland products <a class=\"cite\" data-l=\"c1147\">Jake Knapp and John Zeratsky, Jul 2025</a>. Tell the AI not to change those parts."
       },
       {
-       "b": "Set out the visitor’s steps in a row.",
+       "b": "Mapping the visitor’s steps in order can reveal a gap.",
        "t": "A friend of Jeff Patton’s, who had already built several apps with AI, found forgotten steps this way <a class=\"cite\" data-l=\"c0157\">Dec 2026</a>."
       },
       {
-       "b": "Talk, do not type.",
+       "b": "A rough voice note can become a brief.",
        "t": "Record a messy five-minute voice note on what you have and what annoys you <a class=\"cite\" data-l=\"c0567\">Claire Vo, Mar 2026</a>. The AI can tidy it into a brief."
       },
       {
-       "b": "Make two lists.",
+       "b": "Two lists separate fixed requirements from room to experiment.",
        "t": "One says what must be exactly so, and the other says where the AI may surprise you <a class=\"cite\" data-l=\"c1452\">Eric Simons, Mar 2025</a>."
       },
       {
-       "b": "Fix your standard kit.",
+       "b": "The tools you already have can be enough.",
        "t": "Will Larson’s boring rule is to use only the tools you already have <a class=\"cite\" data-l=\"c2565\">Jan 2024</a>."
       }
      ]
@@ -153,27 +153,27 @@
      "h": "When you make a game or a small tool",
      "items": [
       {
-       "b": "Use the short recipe.",
+       "b": "A browser game can start with a short brief.",
        "t": "Ask for HTML and Three.js, the common library for 3D in a browser, and say it must work on phones <a class=\"cite\" data-l=\"c0187\">Simon Willison, Nov 2026</a>."
       },
       {
-       "b": "Tell it the game is not fun.",
+       "b": "Feedback on what feels dull gives the AI something to test.",
        "t": "Willison did, and left Claude running for 12 hours. It played 1,000 battles against itself and came back with something worth playing <a class=\"cite\" data-l=\"c0186\">Nov 2026</a>. It burned through expensive settings."
       },
       {
-       "b": "Build a tool to make the thing.",
+       "b": "Sometimes the tool is temporary and its output is worth keeping.",
        "t": "A designer had AI build a small animation editor, made one animation, and kept only the result <a class=\"cite\" data-l=\"c0758\">Alexander Embiricos, Dec 2025</a>."
       },
       {
-       "b": "Keep every small tool where AI can reuse it.",
+       "b": "Small tools are easier to reuse when the AI can find them.",
        "t": "Willison has 193 tiny tools and asks the AI to combine old ones <a class=\"cite\" data-l=\"c0557\">Apr 2026</a>. Put yours in one folder with a one-line note each."
       },
       {
-       "b": "Order five, bin four.",
+       "b": "Five briefs give you a choice of results.",
        "t": "Write five short, exact briefs before bed and keep the best result <a class=\"cite\" data-l=\"c0864\">Dhanji R. Prasanna, Oct 2025</a>. By Dhanji Prasanna’s own estimate, about 60 percent of well-described wishes work."
       },
       {
-       "b": "Lay out every combination.",
+       "b": "A table of combinations makes unusual pairings easier to spot.",
        "t": "Dylan Field picks random traits, then asks for a table of every mix to find the strange good one <a class=\"cite\" data-l=\"c0904\">Oct 2025</a>."
       }
      ]
@@ -182,31 +182,31 @@
      "h": "Once people depend on it",
      "items": [
       {
-       "b": "Ask the rebrand question.",
-       "t": "Have AI change the main colour on one page. If it edits many pieces one by one, the build is shallow <a class=\"cite\" data-l=\"c0066\">Andrew Ambrosino, Jun 2026</a>."
+       "b": "One color change can show how a site fits together.",
+       "t": "Have AI change the main color on one page. If it edits many pieces one by one, the build is shallow <a class=\"cite\" data-l=\"c0066\">Andrew Ambrosino, Jun 2026</a>."
       },
       {
-       "b": "Publish one change at a time.",
+       "b": "A single change is easier to undo.",
        "t": "Nicole Forsgren’s research found speed and stability rise together, because small changes are easy to undo <a class=\"cite\" data-l=\"c3024\">Jul 2023</a>. Never bundle a redesign with a bug fix."
       },
       {
-       "b": "Practise going back.",
+       "b": "A test copy gives you a place to practice recovery.",
        "t": "The best teams recover from a break in under an hour <a class=\"cite\" data-l=\"c3025\">Nicole Forsgren, Jul 2023</a>. Break a test copy on purpose and time yourself."
       },
       {
-       "b": "Make checks for what must always be true.",
+       "b": "A plain sentence about what must work can become a test.",
        "t": "Write five plain sentences, such as the order button opening WhatsApp with the item name. AI turns them into tests <a class=\"cite\" data-l=\"c3224\">David Singleton, May 2023</a>."
       },
       {
-       "b": "Buy the risky parts.",
+       "b": "Logins and payments are risky parts to build yourself.",
        "t": "Howie Liu, whose company sells such parts, says apps made entirely by AI bring data leaks as they grow <a class=\"cite\" data-l=\"c1020\">Aug 2025</a>. Use an established service for logins, payments and orders."
       },
       {
-       "b": "Run a deletion session.",
+       "b": "Unused code is easier to remove on a test copy.",
        "t": "Shopify nearly always finds over a million lines to remove <a class=\"cite\" data-l=\"c1653\">Farhan Thawar, Dec 2024</a>. Clear unused pages and scripts on a copy, click through, then publish."
       },
       {
-       "b": "Replace a live site one part at a time.",
+       "b": "A live site is easier to replace one part at a time.",
        "t": "Maggie Crowley’s six-month rewrite was unfinished after two and a half years <a class=\"cite\" data-l=\"c2750\">Nov 2023</a>. AI makes small rebuilds cheaper now. Still list what the old site quietly does, such as forms and redirects <a class=\"cite\" data-l=\"c1942\">Camille Fournier, Sep 2024</a>."
       }
      ]
@@ -215,31 +215,31 @@
      "h": "When you hand work to an agent",
      "items": [
       {
-       "b": "Give it two lists of limits.",
+       "b": "An agent needs to know which decisions require permission.",
        "t": "One holds small choices it should just make. The other holds things it must never do without asking, such as deleting or renaming <a class=\"cite\" data-l=\"c0140\">Melvin Johnson, Dec 2026</a>."
       },
       {
-       "b": "Make it ask one question first.",
+       "b": "One question can catch a bad guess before a long job.",
        "t": "Ten minutes on the wrong thing is worse than a quick check <a class=\"cite\" data-l=\"c1529\">Karina Nguyen, Feb 2025</a>. Have it name its biggest guess before any long job."
       },
       {
-       "b": "See ten rows before the full job.",
+       "b": "Ten rows can show whether the agent understood the job.",
        "t": "Wes Kao checks a first sample and what the helper understood, then lets it carry on <a class=\"cite\" data-l=\"c1400\">Apr 2025</a>."
       },
       {
-       "b": "Hunt for lines that disagree.",
+       "b": "Conflicting instructions can explain why a helper refuses.",
        "t": "Claude 3 was taught that it has no body and also taught to set alarms, so it refused <a class=\"cite\" data-l=\"c1525\">Karina Nguyen, Feb 2025</a>. When a helper refuses, find the two lines that clash."
       },
       {
-       "b": "Put background first and the task last.",
+       "b": "The task is easier to follow when it comes after the background.",
        "t": "A long block at the end can make the model forget what you asked <a class=\"cite\" data-l=\"c1208\">Sander Schulhoff, Jun 2025</a>."
       },
       {
-       "b": "Read the steps, not only the answer.",
+       "b": "A right answer can hide a long string of mistakes.",
        "t": "An AI can fail 50 times, then land on the right number by luck <a class=\"cite\" data-l=\"c0772\">Edwin Chen, Dec 2025</a>."
       },
       {
-       "b": "Test it in a messy fake inbox.",
+       "b": "A messy test inbox shows how an agent handles trouble.",
        "t": "Add clashing requests, a missing file and a rude message <a class=\"cite\" data-l=\"c0771\">Edwin Chen, Dec 2025</a>. Note where it breaks before a client does."
       }
      ]
@@ -248,35 +248,35 @@
      "h": "When a client is buying an AI agent from you",
      "items": [
       {
-       "b": "Aim at work done badly today.",
+       "b": "AI has more room to help where people already struggle.",
        "t": "If people get a job right 10 or 20 percent of the time, an AI at 60 percent is a gift <a class=\"cite\" data-l=\"c0921\">Jason Droege, Oct 2025</a>. Leave their near-perfect process alone."
       },
       {
-       "b": "Start with the follow-up nobody sends.",
+       "b": "A missed follow-up is work an agent can pick up.",
        "t": "Marc Benioff sees agents filling skipped steps, not only replacing people <a class=\"cite\" data-l=\"c1645\">Dec 2024</a>."
       },
       {
-       "b": "Name one job.",
+       "b": "One clear job makes a tool easier to understand.",
        "t": "Take off the words about everything else it can do <a class=\"cite\" data-l=\"c1295\">Aparna Chennapragada, May 2025</a>. People struggle with tools that do anything <a class=\"cite\" data-l=\"c1062\">Brian Balfour, Aug 2025</a>."
       },
       {
-       "b": "Replace the chat box with a form.",
+       "b": "A short form shows the client what to enter.",
        "t": "Use three fields, one button and a finished example <a class=\"cite\" data-l=\"c0473\">Benedict Evans, May 2026</a>."
       },
       {
-       "b": "Show where each claim came from.",
+       "b": "Clients need a way to check the claims in a slide deck.",
        "t": "You can run code to test it, but a slide deck can look right and be wrong <a class=\"cite\" data-l=\"c0350\">Tara Seshan, Aug 2026</a>. Add sources, dates and what you checked by hand."
       },
       {
-       "b": "Match the design to the hit rate.",
+       "b": "The right number of results depends on how often the AI is right.",
        "t": "If the AI is right one time in five, show five results and an easy way out <a class=\"cite\" data-l=\"c3173\">Gustav Söderström, May 2023</a>."
       },
       {
-       "b": "Work side by side for the first week.",
+       "b": "Working side by side helps a client decide what to hand over.",
        "t": "Codex took off once it sat next to people on their own computer <a class=\"cite\" data-l=\"c0760\">Alexander Embiricos, Dec 2025</a>. The client watches, then approves drafts, then hands over."
       },
       {
-       "b": "Save every edit the client makes.",
+       "b": "With permission, a paying client’s edits can help improve the tool.",
        "t": "Peter Deng says the corrections only you collect are the lasting edge <a class=\"cite\" data-l=\"c1200\">Jun 2025</a>. This needs a paying client, and their permission."
       }
      ]
@@ -285,31 +285,31 @@
      "h": "When you choose what to build next",
      "items": [
       {
-       "b": "Demo with a prompt.",
+       "b": "A live prompt on a prospect’s page can demonstrate the idea.",
        "t": "Karina Nguyen won people over with one prompt and a rough page <a class=\"cite\" data-l=\"c1526\">Feb 2025</a>. Run it live on a prospect’s own page before you build."
       },
       {
-       "b": "Do the middle by hand.",
+       "b": "A manual step can work if clients know about it.",
        "t": "Anchor’s one-tap publishing hid interns submitting shows one by one <a class=\"cite\" data-l=\"c2869\">Maya Prohovnik, Sep 2023</a>. Do it for five clients, and never claim it is automatic."
       },
       {
-       "b": "Keep some tools for yourself.",
+       "b": "A tool just for you can get by with less polish.",
        "t": "Dharmesh Shah builds software for one user, which needs little polish and can be switched off <a class=\"cite\" data-l=\"c2359\">Apr 2024</a>. Mark each of yours just me or for others."
       },
       {
-       "b": "Replace one subscription you barely use.",
+       "b": "A small app may replace a subscription you barely use.",
        "t": "Varun Mohan says staff-built apps avoided over half a million dollars of software <a class=\"cite\" data-l=\"c1363\">Apr 2025</a>. Mohan sells such a tool, and leaves out the upkeep."
       },
       {
-       "b": "Avoid the dashboard in between.",
+       "b": "A tool used rarely may work better without a dashboard.",
        "t": "Patrick Campbell’s data shows the lowest losses in daily tools and in tools that work without a login <a class=\"cite\" data-l=\"c3434\">Feb 2023</a>. Send the result by email or WhatsApp."
       },
       {
-       "b": "Do not trust your guess.",
+       "b": "Usage can surprise the person who built the feature.",
        "t": "Rahul Vohra expected little from an AI writing feature that users now run 37 times a week <a class=\"cite\" data-l=\"c1436\">Mar 2025</a>. Ship rough versions and count uses."
       },
       {
-       "b": "Solve one real business’s problem.",
+       "b": "Solving one business’s problem gives the next client proof.",
        "t": "One teacher pairs students with small firms that need tools <a class=\"cite\" data-l=\"c3856\">Ryan J. Salva, Sep 2022</a>. Write yours up as proof for your next client."
       }
      ]
@@ -318,23 +318,23 @@
      "h": "When you judge the result",
      "items": [
       {
-       "b": "Use pass or fail, never a score.",
+       "b": "A pass or fail tells you more about what to fix than a score.",
        "t": "Nobody can act on 3.7 <a class=\"cite\" data-l=\"c0955\">Hamel Husain &amp; Shreya Shankar, Sep 2025</a>. Write five yes or no questions a page must pass before a client sees it."
       },
       {
-       "b": "Read the real conversations.",
+       "b": "Real customer chats show where a conversation first went wrong.",
        "t": "Note the first thing that went wrong in each, and stop when nothing new appears <a class=\"cite\" data-l=\"c0952\">Hamel Husain &amp; Shreya Shankar, Sep 2025</a>. Start with 50 customer chats."
       },
       {
-       "b": "Ask for a roast.",
+       "b": "Asking for blunt criticism can get past a polite review.",
        "t": "Krieger found that asking for improvements gets politeness <a class=\"cite\" data-l=\"c1248\">Jun 2025</a>."
       },
       {
-       "b": "Compare two versions with the names hidden.",
+       "b": "A blind comparison shows which version people prefer.",
        "t": "Gong ranks outputs head to head, because without a score version two is a guess <a class=\"cite\" data-l=\"c1625\">Eilon Reshef, Jan 2025</a>."
       },
       {
-       "b": "Write your view first.",
+       "b": "Writing your view first gives the AI something to challenge.",
        "t": "Marty Cagan used to say start with ChatGPT, then saw people polish a wrong first answer <a class=\"cite\" data-l=\"c2416\">Mar 2024</a>. Write ten rough lines, then let AI attack them."
       }
      ]
