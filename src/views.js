@@ -61,7 +61,7 @@ ${Q.length ? `<section class="band asks"><h2>Questions founders ask</h2>${qlist(
 <section class="band" id="hats"><h2>Or pick the hat you’re wearing</h2>${wall()}</section>
 <section class="any" id="any">${pick ? any(pick, E) : ''}</section>
 <section class="band moves"><header><h2>If you only do ten things</h2><p>${start.lede[0].t}</p></header><ol>${start.parts[0].groups[0].items.map((r, i) => `<li>${hat(MOVES[i])}<div>${row(r)}</div></li>`).join('')}</ol></section>
-<section class="band years"><header><h2>${meta.episodes} episodes, one stroke each</h2><p>Taller means more lessons here. The colour is the hat it fits best.</p></header>${years(E)}</section>` }),
+<section class="band years"><header><h2>${meta.episodes} episodes, one stroke each</h2><p>Taller means more lessons here. The color is the hat it fits best.</p></header>${years(E)}</section>` }),
 
   job: ({ id, text, meta, Q = [], L, E }) => { const j = JOB[id], mine = Q.filter(q => q.j === id), i = JOBS.indexOf(j), next = JOBS[(i + 1) % JOBS.length], P = text.parts, holds = P[0], argue = P[1], use = P[2], q = P[3];
     return { title: j.title, on: 'hats', ground: j.ground, html: `
