@@ -1,9 +1,11 @@
 // The finished website: one real HTML file for every page, readable with scripts off.
+// node tools/site.mjs                      builds for the address in the ADDRESS file
 // node tools/site.mjs [base] [origin] [answers.json, to try a different set]
 import fs from 'fs'; import path from 'path'; import { createHash } from 'crypto';
 import { shell } from '../src/shell.js'; import { V, cfg, citing, day, clock } from '../src/views.js'; import { JOBS, JOB } from '../src/topics.js';
 
-const base = process.argv[2] || '/', origin = process.argv[3] || 'https://example.org', trial = process.argv[4], today = new Date().toISOString().slice(0, 10), SITE = 'every hat';
+const home = new URL(fs.readFileSync(new URL('../ADDRESS', import.meta.url), 'utf8').trim());
+const base = process.argv[2] || home.pathname, origin = process.argv[3] || home.origin, trial = process.argv[4], today = new Date().toISOString().slice(0, 10), SITE = 'every hat';
 const S = new URL('../src/', import.meta.url).pathname, O = new URL('../dist/', import.meta.url).pathname, DATES = new URL('dates.json', import.meta.url).pathname;
 const D = f => JSON.parse(fs.readFileSync(S + 'data/' + f + '.json', 'utf8')), url = n => base + (n ? n.replace(/^([elq])-/, '$1/') + '/' : ''), full = n => origin + url(n);
 cfg.to = url;
@@ -13,7 +15,7 @@ const E = D('episodes'), meta = D('meta'), start = D('text-start'), picks = D('p
 const L = Object.fromEntries(JOBS.map(j => [j.id, D('lessons-' + j.id)])), all = Object.values(L).flat(), byId = Object.fromEntries(all.map(c => [c.id, c])), by = {};
 all.forEach(c => (by[c.e] ||= []).push(c)); Object.values(by).forEach(a => a.sort((x, y) => x.a - y.a));
 const from = trial || S + 'data/answers.json', A = fs.existsSync(from) ? JSON.parse(fs.readFileSync(from, 'utf8')) : [];
-const used = a => [...new Set([...(a.steps || []).flatMap(s => s.l || []), ...(a.evidence || []).map(x => x.l), ...(a.more || [])])];
+const used = a => [...new Set([...(a.steps || []).flatMap(s => s.l || []), ...(a.evidence || []).map(x => x.l), ...(a.asks || []).flatMap(x => x.l), ...(a.more || [])])];
 A.forEach(a => { if (!JOB[a.j]) throw Error(`${a.id}: no such hat ${a.j}`); used(a).forEach(id => { if (!byId[id]) throw Error(`${a.id}: no such lesson ${id}`); }); });
 A.sort((a, b) => JOBS.indexOf(JOB[a.j]) - JOBS.indexOf(JOB[b.j]));
 const Q = A.map(a => ({ id: a.id, j: a.j, q: a.q, short: a.short, l: used(a), ...(a.find ? { k: a.find } : {}) }));
@@ -76,7 +78,8 @@ fs.writeFileSync(O + 'robots.txt', `User-agent: *\nAllow: /\nSitemap: ${full('')
 const said = id => { const c = byId[id], e = E[c.e]; return `${e.g}, ${day(e.d)}, at ${clock(c.a)} (${full('l-' + id)})`; };
 const intro = `Lessons from ${meta.episodes} episodes of Lenny’s Podcast (June 2022 to December 2026), for a founder who does every job alone. Written with AI from the transcripts, with every quotation matched to its transcript. Made by a listener, not connected with Lenny Rachitsky. “Do this” lines are suggestions, not the guests’ words.`;
 fs.writeFileSync(O + 'llms.txt', `# ${SITE}\n\n> ${intro}\n\n${Q.length ? `- [All the answers as plain text](${full('')}answers.txt)\n\n## Questions, answered\n\n${Q.map(q => `- [${q.q}](${full('q-' + q.id)}): ${q.short}`).join('\n')}\n\n` : ''}## The fifteen jobs\n\n${JOBS.map(j => `- [${j.title}](${full(j.id)}): ${plain(D('text-' + j.id).lede[0].t)}`).join('\n')}\n\n## Also here\n\n- [Where the guests disagree](${full('arguments')})\n- [Every episode, with its lessons in order](${full('episodes')})\n- [Fourteen episodes to start with](${full('start')})\n- [How it was made, and how far to trust it](${full('about')})\n`);
-if (Q.length) fs.writeFileSync(O + 'answers.txt', `${SITE}: ${Q.length} questions founders ask, answered\n${full('questions')}\n\n${intro}\n\n${A.map(a => [`${'='.repeat(60)}\n${a.q}\n${full('q-' + a.id)}`, a.short, a.steps?.length && 'Do this\n' + a.steps.map((s, i) => `${i + 1}. ${s.t}`).join('\n'), a.evidence?.length && 'Who says so\n' + a.evidence.map(x => `- ${x.t}\n  ${said(x.l)}`).join('\n'), a.split && 'Where guests disagree\n' + a.split, a.watch && 'Watch out\n' + a.watch].filter(Boolean).join('\n\n')).join('\n\n')}\n`);
+if (Q.length) fs.writeFileSync(O + 'answers.txt', `${SITE}: ${Q.length} questions founders ask, answered\n${full('questions')}\n\n${intro}\n\n${A.map(a => [`${'='.repeat(60)}\n${a.q}\n${full('q-' + a.id)}`, a.short, a.steps?.length && 'Do this\n' + a.steps.map((s, i) => `${i + 1}. ${s.t}`).join('\n'), a.evidence?.length && 'Who says so\n' + a.evidence.map(x => `- ${x.t}\n  ${said(x.l)}`).join('\n'), a.split && 'Where guests disagree\n' + a.split, a.watch && 'Watch out\n' + a.watch, ...(a.asks || []).map(x => x.q + '\n' + x.a)].filter(Boolean).join('\n\n')).join('\n\n')}\n`);
 fs.writeFileSync(O + '.nojekyll', '');
+if (!home.hostname.endsWith('.github.io')) fs.writeFileSync(O + 'CNAME', home.hostname + '\n');
 for (const k in seen) { const twice = Object.values(seen[k]).filter(x => x.length > 1); if (twice.length) console.log(`same ${k} on:`, twice.slice(0, 8).map(x => x.join(' = ')).join('; '), `(${twice.length})`); }
 console.log(urls.length, 'pages listed,', all.filter(c => !listed(c)).length, 'lessons left out of search,', Q.length, 'questions');

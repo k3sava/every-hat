@@ -2,8 +2,10 @@
  {
   "id": "idea-worth-building",
   "j": "demand",
-  "q": "How do I know if my idea is worth building?",
-  "short": "Try to sell it before you build it. If a few strangers hand over money, a login or a file for a rough version, build. If they only say nice things, don’t.",
+  "q": "How do I validate a business idea before I build it?",
+  "title": "How to validate a business idea before you build it",
+  "short": "To validate a business idea, try to sell it before you build it. If a few strangers hand over money, a login or a file for a rough version, build it. If they only say nice things, don’t.",
+  "hs": "How to validate an idea in three steps",
   "steps": [
    {
     "t": "Put the promise and price on one page. Show it to five likely buyers and ask for a pre-order.",
@@ -25,6 +27,7 @@
     ]
    }
   ],
+  "he": "What happened when founders tested first",
   "evidence": [
    {
     "l": "c2766",
@@ -39,14 +42,33 @@
     "t": "Wealthfront heard strong yeses to its prototypes of automatic money management. After launch it helped existing customers save more, but few people came for it."
    }
   ],
+  "hd": "Where guests disagree on testing an idea",
   "split": "Eric Ries and Tara Seshan test the promise first, with a brochure or a pitch. Elena Verna builds a rough version first, because an idea that sounds brilliant often loses its magic once you can see it. If it takes an hour to build, build it. If it takes a month, sell it first.",
   "watch": "Compliments aren’t demand. Count deposits, logins and files handed over. If people buy your thing for its look or feel, let them touch it or try it first.",
+  "asks": [
+   {
+    "q": "How many people should I ask before I build?",
+    "a": "Ask at least 20 strangers who might have the problem, and more if you can. Uri Levine says about 20 talks are usually enough, because people who truly have the problem interrupt and correct your description of it. Gustaf Alströmer says 25 to 50, which means contacting far more. The ones who agree to talk often become your first customers.",
+    "l": [
+     "c2187",
+     "c3398"
+    ]
+   },
+   {
+    "q": "What counts as proof that people will pay?",
+    "a": "The best proof that people will pay is a payment, even a refundable one. Jeff Weinstein suggests naming a price with a full refund, because a promise to pay costs nothing and a real charge brings out the real objections. Before money changes hands, Todd Jackson looks for actions, such as a buyer who asks to meet again or wants to show a colleague. Jackson treats polite interest as a no.",
+    "l": [
+     "c2115",
+     "c2336"
+    ]
+   }
+  ],
   "related": [
    "customer-interview-questions",
    "product-market-fit",
    "first-customers"
   ],
-  "find": "idea worth validat demand build before prototype waitlist problem pay test validate validation startup idea",
+  "find": "idea worth validat demand build before prototype waitlist problem pay test validate validation startup how to a business",
   "more": [
    "c0341",
    "c0750"
@@ -55,8 +77,10 @@
  {
   "id": "customer-interview-questions",
   "j": "demand",
-  "q": "What should I ask in a customer interview?",
-  "short": "Ask about the last time they did the thing, then keep asking what happened next. Skip “would you use this?”, because people are polite and bad at guessing.",
+  "q": "What are the best customer interview questions?",
+  "title": "Customer interview questions that get honest answers",
+  "short": "The best customer interview questions ask about the last time someone did the thing, then what happened next. Skip “would you use this?”, because people are polite and bad at guessing.",
+  "hs": "How to run a customer interview, step by step",
   "steps": [
    {
     "t": "Open with “tell me about the last time you…”, then ask only “what happened next?” for as long as they’ll talk.",
@@ -78,6 +102,7 @@
     ]
    }
   ],
+  "he": "Why past stories beat opinions in interviews",
   "evidence": [
    {
     "l": "c4018",
@@ -93,12 +118,31 @@
    }
   ],
   "watch": "Listen to what they ask you, too. Raaz Herzberg heard “interesting, tell me more” about the wrong idea. With the right one, people asked the price and when they could start.",
+  "asks": [
+   {
+    "q": "How many customer interviews are enough?",
+    "a": "About seven to 14 customer interviews are enough if everyone is the same kind of customer. Shaun Clowes cites a rule of thumb that you stop hearing new things in that range, and calls two interviews guessing. Jag Duggal says Nubank has its product people phone ten, and by the fifth call you can usually predict the rest. If you serve different kinds of customer, each kind needs its own set.",
+    "l": [
+     "c1631",
+     "c2241"
+    ]
+   },
+   {
+    "q": "Which customer interview questions should I avoid?",
+    "a": "Avoid questions that hint at the answer, questions too broad to act on, and questions about what people will do someday. Judd Antin’s example of a broad one is how hosts feel about payments, which is interesting but leads nowhere. Promises mislead too. Bob Moesta tells of Basecamp customers who said they’d leave without a certain kind of project chart. They stayed.",
+    "l": [
+     "c1631",
+     "c2578",
+     "c2968"
+    ]
+   }
+  ],
   "related": [
    "idea-worth-building",
    "explain-what-you-do",
    "product-market-fit"
   ],
-  "find": "interview ask customer question last time past story listen talk users ",
+  "find": "interview ask customer question last time past story listen talk users questions",
   "more": [
    "c1723"
   ]
@@ -106,8 +150,10 @@
  {
   "id": "product-market-fit",
   "j": "demand",
-  "q": "How do I know if I have product-market fit?",
-  "short": "Ask recent users how they’d feel if they could no longer use it. Around 40% saying “very disappointed” is a good early sign. People coming back is the real proof.",
+  "q": "What is product-market fit, and how do I know I have it?",
+  "title": "Product-market fit: what it is and how to know you have it",
+  "short": "Product-market fit means enough people want what you made that they’d miss it if it vanished. Ask recent users how they’d feel without it. Around 40% saying they’d be very disappointed is a good early sign, and people coming back is the real proof.",
+  "hs": "How to check for product-market fit",
   "steps": [
    {
     "t": "Send that one question to everyone who used it at least twice in the last two weeks. Aim for 30 replies.",
@@ -129,6 +175,7 @@
     ]
    }
   ],
+  "he": "What product-market fit looked like in practice",
   "evidence": [
    {
     "l": "c1975",
@@ -143,14 +190,34 @@
     "t": "Weinstein’s start-up went down for up to 20 minutes and hardly anyone wrote in. A year later that looked like the warning it was."
    }
   ],
+  "hd": "Where guests disagree on weak product-market fit",
   "split": "Matt MacInnis says no amount of marketing makes people want something. Krithika Shankarraman says plenty of interest with few sales can mean you’re explaining it badly. Rewrite the explanation once before you give up on the product.",
   "watch": "With ten replies, treat the score as a hint. The question also tells you little about one-off purchases.",
+  "asks": [
+   {
+    "q": "How do I measure product-market fit?",
+    "a": "Measure product-market fit by counting who comes back, not who signs up. Kayvon Beykpour says Periscope took off in one country after another while people quietly stopped returning, and the app was shut. If you also run the survey, Rahul Vohra looks past the fans to the somewhat disappointed people who like the same main benefit, and fixes what holds them back. Ask it the same way each time, or you can’t compare the numbers.",
+    "l": [
+     "c2278",
+     "c1429"
+    ]
+   },
+   {
+    "q": "How long does it take to find product-market fit?",
+    "a": "It often takes years, and guests give no fixed number. Figma started in August 2012 and earned its first money in summer 2017, though Dylan Field’s own advice is to ship sooner. The founders of dbt used their tool on client jobs for almost two years first, says Julia Schottenstein. Matt MacInnis would reset by about year four, but that is meant for startups with investors.",
+    "l": [
+     "c0900",
+     "c3069",
+     "c0725"
+    ]
+   }
+  ],
   "related": [
    "customers-leaving",
    "idea-worth-building",
    "explain-what-you-do"
   ],
-  "find": "product-market fit market pull disappointed retention signs pmf",
+  "find": "product-market fit market pull disappointed retention signs pmf product",
   "more": [
    "c0724",
    "c1267"
@@ -159,8 +226,10 @@
  {
   "id": "first-customers",
   "j": "selling",
-  "q": "How do I get my first ten customers?",
-  "short": "Get your first ten customers by hand. Write to people you chose one by one, do the work for them yourself, and expect most messages to get no answer.",
+  "q": "How do I get my first customers or clients?",
+  "title": "How to get your first ten customers or clients",
+  "short": "To get your first customers or clients, reach out by hand. Write to people you chose one by one, do the work for them yourself, and expect most messages to get no answer.",
+  "hs": "How to get your first ten customers",
   "steps": [
    {
     "t": "Write down ten buyers’ names, the message you’ll send and the price before you build more.",
@@ -181,6 +250,7 @@
     ]
    }
   ],
+  "he": "What finding early customers really takes",
   "evidence": [
    {
     "l": "c0018",
@@ -196,12 +266,30 @@
    }
   ],
   "watch": "Your first customers can pull you off course. Before you say yes to a request, ask whether ten future customers would pay for it too.",
+  "asks": [
+   {
+    "q": "Where do first customers usually come from?",
+    "a": "First customers often come from people one step away from you. Calendly’s first ten users worked at an education company that happened to use the same development firm, says Annie Pearl. Dylan Field asked designers whose work had inspired Figma for feedback, and they became users. Field does say designers are unusually good at giving feedback. Try asking your suppliers which of their other clients has the problem you solve.",
+    "l": [
+     "c3410",
+     "c2135"
+    ]
+   },
+   {
+    "q": "Should I give my first customers a discount or work for free?",
+    "a": "Charge your first customers something, even for a small trial, and put the full price in writing beside any discount. Rob Snyder has yet to see free pilots help, because unpaid advisers enjoy giving opinions while people with real work to finish want it done. Jen Abel warns that a big client who paid $9,000 last year will ask what changed when you want $90,000. Abel does use short free trials, though.",
+    "l": [
+     "c0042",
+     "c0841"
+    ]
+   }
+  ],
   "related": [
    "cold-email",
    "what-to-charge",
    "prospect-went-quiet"
   ],
-  "find": "first ten customers early network friends outbound hand founder-led sell clients client lead leads find get",
+  "find": "first ten customers early network friends outbound hand founder-led sell clients client lead leads find get how to",
   "more": [
    "c2438"
   ]
@@ -210,7 +298,9 @@
   "id": "cold-email",
   "j": "selling",
   "q": "How do I write a cold email that gets a reply?",
-  "short": "Write two or three lines about one thing you noticed about them, then make a small ask. If the opening would fit 100 other people, delete it.",
+  "title": "How to write a cold email that gets a reply",
+  "short": "To write a cold email that gets a reply, open with one thing you noticed about that person and end with a small ask. Two or three lines will do. If the opening would fit 100 other people, delete it.",
+  "hs": "How to write a cold email, step by step",
   "steps": [
    {
     "t": "Replace your first line with something only this person would recognize.",
@@ -231,6 +321,7 @@
     ]
    }
   ],
+  "he": "Cold emails that worked, and one that didn’t",
   "evidence": [
    {
     "l": "c0958",
@@ -245,14 +336,33 @@
     "t": "Mansuri emailed Facebook’s Sheryl Sandberg nine pages comparing Facebook with its rivals. A reply came within hours, then a large deal."
    }
   ],
+  "hd": "Where guests disagree on the opening line",
   "split": "Rob Snyder opens with an odd true fact about the sender. Hector Serrano opens by praising the other person’s work. Neither starts with the pitch.",
   "watch": "Look for someone who can introduce you first. Even good cold emails often go unanswered. Once someone has ignored you, it’s easier to do it again.",
+  "asks": [
+   {
+    "q": "How long should a cold email be?",
+    "a": "Keep a cold email to about three sentences, and under 80 words. Emilie Gerber’s best pitches to writers use one sentence each for what you’re offering, why it matters and why this person. When a pitch runs longer, it’s usually weaker. Jules Walter keeps the ask just as small, with one question the reader can answer in two minutes instead of a request for a call.",
+    "l": [
+     "c2392",
+     "c3553"
+    ]
+   },
+   {
+    "q": "What reply rate should I expect from cold email?",
+    "a": "Expect most cold emails to get no reply. Hector Serrano gets roughly two to four good results from every 100 messages, and that is offering paid work to hand-picked creators, so selling is harder. People who once wrote to you are far warmer. Jason Lemkin’s company went back to inquiries it had ignored, and 70% replied. That is Lemkin’s own figure, from a well-known brand, and it counts replies, not sales.",
+    "l": [
+     "c0018",
+     "c0714"
+    ]
+   }
+  ],
   "related": [
    "first-customers",
    "prospect-went-quiet",
    "explain-what-you-do"
   ],
-  "find": "cold email reply outreach message subject linkedin outbound nobody replies reply ignore ignored emails dm",
+  "find": "cold email reply outreach message subject linkedin outbound nobody replies ignore ignored emails dm how to write a",
   "more": [
    "c0033",
    "c0019",
@@ -262,8 +372,10 @@
  {
   "id": "prospect-went-quiet",
   "j": "selling",
-  "q": "What do I do when a prospect goes quiet?",
-  "short": "Give them an easy way to say no. Quote back what they told you mattered, ask if that has changed, and offer a smaller first step.",
+  "q": "How do I follow up when a client or prospect doesn’t reply?",
+  "title": "How to follow up after no response, without nagging",
+  "short": "When a client or prospect doesn’t reply, follow up by giving them an easy way to say no. Quote back what they told you mattered, ask if that has changed, and offer a smaller first step.",
+  "hs": "How to follow up without nagging",
   "steps": [
    {
     "t": "Send this today: “I sense this may not be the right time. Did I misread that?”",
@@ -285,6 +397,7 @@
     ]
    }
   ],
+  "he": "Why buyers stall, and when they return",
   "evidence": [
    {
     "l": "c2208",
@@ -300,12 +413,32 @@
    }
   ],
   "watch": "Don’t add a deadline or a discount to a nervous buyer. They fear being blamed for a mistake, and pressure adds to it.",
+  "asks": [
+   {
+    "q": "How many times should I follow up?",
+    "a": "Follow up about three times, and stop at the first clear no. Sahil Mansuri kept nudging one group text for nine weeks and won the customer, but that long can annoy people. If the timing is wrong, leave it alone and set a reminder for a year from now. Jen Abel guesses that about 25% of lost deals come back a year later.",
+    "l": [
+     "c0540",
+     "c3618",
+     "c0056"
+    ]
+   },
+   {
+    "q": "Why do prospects go quiet?",
+    "a": "Prospects usually go quiet because they’re too polite to say no or too nervous to choose. When a buyer says they’ll email you, Jen Abel reckons it’s a soft no nine times in ten. April Dunford says 40 to 60% of business purchases end with no decision, mostly because the buyer couldn’t choose with confidence. A short, fair guide to their options, including who each one suits, can help them decide.",
+    "l": [
+     "c1708",
+     "c0847",
+     "c2788"
+    ]
+   }
+  ],
   "related": [
    "cold-email",
    "what-to-charge",
    "say-no"
   ],
-  "find": "stall quiet no decision follow deal indecision prospect ghost next step call ghost ghosted ghosting silent silence chasing follow-up followup invoice",
+  "find": "stall quiet no decision follow deal indecision prospect ghost next step call ghosted ghosting silent silence chasing follow-up followup invoice up email after response",
   "more": [
    "c0056"
   ]
@@ -313,8 +446,10 @@
  {
   "id": "which-marketing-channel",
   "j": "marketing",
-  "q": "Which marketing channel should I start with?",
-  "short": "Focus on one channel. Start where your last few customers found you. If you have no customers yet, speak to likely buyers directly. Ads and search can wait.",
+  "q": "Which marketing channel should a small business start with?",
+  "title": "Which marketing channel should you start with?",
+  "short": "A small business should start with one marketing channel, the place where its last few customers found it. If you have no customers yet, speak to likely buyers directly. Ads and search can wait.",
+  "hs": "How to choose your first marketing channel",
   "steps": [
    {
     "t": "Trace your last ten orders and last five leads to their sources. Give this month’s time to the channel that brought in the most.",
@@ -335,6 +470,7 @@
     ]
    }
   ],
+  "he": "What happened when founders picked one channel",
   "evidence": [
    {
     "l": "c1159",
@@ -349,14 +485,34 @@
     "t": "Early companies panic when one channel brings 80% of new users. Timen tells them to push harder there while the total is small."
    }
   ],
+  "hd": "Where guests disagree on early ads",
   "split": "Sri Batchu leaves paid ads until late, because they cost more and need customer knowledge you don’t have yet. Hector Serrano likes small ads early, to learn which message works on strangers, but only once the product is already growing.",
   "watch": "One channel is right while you’re small and risky once you’re big. If over half your visitors come from one place, start an email list you own.",
+  "asks": [
+   {
+    "q": "When should I start paying for ads?",
+    "a": "Start paying for ads once the people who try what you sell go on to use it. Sean Ellis says 95% of LogMeIn’s sign-ups never used it once, so its ads stalled at $10,000 a month. After three months spent fixing only the first use, the same ads grew to $1 million a month. Timothy Davis would then begin with Google Search, where people are already asking. Davis does run ads for a living.",
+    "l": [
+     "c1979",
+     "c2064"
+    ]
+   },
+   {
+    "q": "How long should I try a marketing channel before I drop it?",
+    "a": "Give a marketing channel about a month to show a sign of life, and three months at most. Adam Grenier says most tests show something within a month, and puts a channel away if it isn’t improving after a quarter. Write down what counts as a pass before you start, and make it a fair try. Yuriy Timen keeps meeting companies who gave up on YouTube after an attempt that never had a chance.",
+    "l": [
+     "c3831",
+     "c3864",
+     "c3863"
+    ]
+   }
+  ],
   "related": [
    "first-customers",
    "explain-what-you-do",
    "build-a-community"
   ],
-  "find": "channel one marketing start focus seo ads content small ",
+  "find": "channel one marketing start focus seo ads content small channels",
   "more": [
    "c3095",
    "c0022",
@@ -366,8 +522,10 @@
  {
   "id": "explain-what-you-do",
   "j": "marketing",
-  "q": "How do I explain what my product does?",
-  "short": "Use your customers’ words, not yours. Say it out loud to a friend, write down exactly what you said, and cut until it’s one sentence.",
+  "q": "How do I explain what my business does in one sentence?",
+  "title": "How to explain what your business does in one sentence",
+  "short": "To explain what your business does in one sentence, use your customers’ words, not yours. Say it out loud to a friend, write down exactly what you said, and cut until one sentence is left.",
+  "hs": "How to write your one-sentence pitch",
   "steps": [
    {
     "t": "Ask ten people who know your business: “In one sentence, what do I do?” Compare the answers.",
@@ -388,6 +546,7 @@
     ]
    }
   ],
+  "he": "Why most business descriptions confuse people",
   "evidence": [
    {
     "l": "c3892",
@@ -403,12 +562,30 @@
    }
   ],
   "watch": "Treat the description and the name as separate jobs. David Placek warns that a purely descriptive name blends in with rivals.",
+  "asks": [
+   {
+    "q": "What should an elevator pitch include?",
+    "a": "An elevator pitch should say what kind of thing you offer, who it’s for and what they get. Try this: “It is a kind of [known thing], for [who], so they can [result].” April Dunford’s warning is the Segway, teased as a revolution in human transport. People expected flying cars, and nobody knew whether to compare it to a car or a bicycle.",
+    "l": [
+     "c4087"
+    ]
+   },
+   {
+    "q": "How do I know if my pitch is clear?",
+    "a": "Your pitch is clear when a stranger can repeat it and it would sound wrong on a rival’s website. Meltem Kuran Berkowitz throws away any line that fits another company. Don’t wait for people to tell you they’re lost. Raaz Herzberg sat through two weeks of calls at Wiz, sure that nobody else was confused. After Herzberg admitted it, it turned out smart buyers were confused too.",
+    "l": [
+     "c2961",
+     "c1729",
+     "c1724"
+    ]
+   }
+  ],
   "related": [
    "landing-page",
    "customer-interview-questions",
    "cold-email"
   ],
-  "find": "position explain category competitive alternative message words what you do clear positioning messaging pitch one-liner tagline",
+  "find": "position explain category competitive alternative message words what you do clear positioning messaging pitch one-liner tagline elevator",
   "more": [
    "c1182"
   ]
@@ -416,8 +593,10 @@
  {
   "id": "landing-page",
   "j": "marketing",
-  "q": "How do I write a landing page that works?",
-  "short": "Make the headline and the button make sense on their own, on a phone. Take the words from what customers told you, not from a famous company’s page.",
+  "q": "How do I write a landing page that converts?",
+  "title": "How to write a landing page that converts",
+  "short": "To write a landing page that converts visitors into customers, make the headline and the button make sense on their own, on a phone. Take the words from what customers told you, not from a famous company’s page.",
+  "hs": "How to write a landing page that converts",
   "steps": [
    {
     "t": "Ask five buyers what they get from you. Ask why it matters. Try their second answer as your headline, word for word.",
@@ -438,6 +617,7 @@
     ]
    }
   ],
+  "he": "Landing pages that changed, and what happened",
   "evidence": [
    {
     "l": "c1977",
@@ -453,18 +633,38 @@
    }
   ],
   "watch": "With only a few visitors a day, a split test tells you nothing. Show the page to five people and ask what it says.",
+  "asks": [
+   {
+    "q": "What should a landing page headline say?",
+    "a": "A landing page headline should say one thing, either the main result or the plain offer. For ADT, Timothy Davis squeezed every selling point into one perfect ad. It lost to a bare line saying $0 setup fee, $0 install fee. Grant Lee says Gamma sold only one idea at first, making a slide in seconds, though it had many features. Davis was testing ads, so try both kinds on your own page.",
+    "l": [
+     "c2070",
+     "c0830"
+    ]
+   },
+   {
+    "q": "Why do visitors leave my landing page?",
+    "a": "Visitors mostly leave a landing page because they’re confused, not because of an extra click. Stewart Butterfield says someone who half heard about you is barely interested, so the page must answer what this is and what to do next. Butterfield’s example is the restaurant site with slow photos, music and a phone number you can’t tap. Checkout is different. People there know what they want, so cutting steps does help.",
+    "l": [
+     "c0809",
+     "c0810"
+    ]
+   }
+  ],
   "related": [
    "explain-what-you-do",
    "what-to-charge",
    "which-marketing-channel"
   ],
-  "find": "landing page headline homepage website copy conversion visitor website homepage convert conversions"
+  "find": "landing page headline homepage website copy conversion visitor convert conversions"
  },
  {
   "id": "customers-leaving",
   "j": "growth",
-  "q": "How do I stop customers leaving?",
-  "short": "Find out why the last five left and fix only that. Often it’s something dull, like a failed card or no way to pause, or they were the wrong customers to begin with.",
+  "q": "How do I reduce churn?",
+  "title": "How to reduce churn: find out why customers leave",
+  "short": "To reduce churn, the share of customers who leave, find out why the last five left and fix only that. Often it’s something dull, like a failed card or no way to pause, or they were the wrong customers to begin with.",
+  "hs": "How to reduce churn in three steps",
   "steps": [
    {
     "t": "Ask your last five customers why they left. If they needed a break, put an option to pause for a month beside the cancel button.",
@@ -485,6 +685,7 @@
     ]
    }
   ],
+  "he": "What made customers leave, or stay",
   "evidence": [
    {
     "l": "c3432",
@@ -499,14 +700,34 @@
     "t": "Add 100 customers a month and lose 5% each month, and you can never pass 2,000."
    }
   ],
+  "hd": "Where guests disagree on reducing churn",
   "split": "Patrick Campbell points at the billing, once the product works. Madhavan Ramanujam fixes who you sell to, and says a discount at the exit only buys about six months. Do the billing this week, then look at who you sell to.",
   "watch": "Don’t hide the cancel button. Jason Lemkin says tricks and price rises you haven’t earned undo your growth. And take Campbell’s 25 to 40% with care, because ProfitWell sold products that fix this.",
+  "asks": [
+   {
+    "q": "What is a good churn rate?",
+    "a": "There’s no single good churn rate, but losing 3% to 4% of your customers every month is too much. Jason Lemkin calls that close to unsolvable for a product people sign up to on their own. Patrick Campbell’s data shows the lowest losses in tools people use almost every day, and in tools that do the job without a login. If you sell one-off work, count how many buyers come back instead.",
+    "l": [
+     "c2472",
+     "c3434",
+     "c0668"
+    ]
+   },
+   {
+    "q": "Why do customers cancel?",
+    "a": "Customers often cancel because they were sold something that wasn’t built for them. Brian Balfour says that was behind HubSpot’s weak renewals, so it stopped paying commission on the wrong type of buyer. Don’t rely on a tick-box form to learn the reason. Jason Cohen’s had one clear winner until the list was shuffled, and then every reason came out equal. Ask one open question: “What made you cancel?”",
+    "l": [
+     "c2848",
+     "c0669"
+    ]
+   }
+  ],
   "related": [
    "new-users-stick",
    "product-market-fit",
    "what-to-charge"
   ],
-  "find": "churn retention cancel leave keep customers renew canceling retention churned unsubscribe",
+  "find": "churn retention cancel leave keep customers renew canceling churned unsubscribe how to reduce",
   "more": [
    "c2472"
   ]
@@ -514,8 +735,10 @@
  {
   "id": "new-users-stick",
   "j": "growth",
-  "q": "How do I get new users to stick around?",
-  "short": "Find the first useful result that brought your keenest users back. Help new users reach it in their first few minutes.",
+  "q": "How do I improve user onboarding so new users stay?",
+  "title": "User onboarding: how to get new users to stay",
+  "short": "To improve user onboarding, find the first useful result that brought your keenest users back. Then help new users reach that same result in their first few minutes.",
+  "hs": "How to improve onboarding in three steps",
   "steps": [
    {
     "t": "Join your next ten new users for a five-minute call each. Let them use the product while you note what they try first.",
@@ -536,6 +759,7 @@
     ]
    }
   ],
+  "he": "How Canva, Instagram and Etsy kept newcomers",
   "evidence": [
    {
     "l": "c2197",
@@ -550,14 +774,34 @@
     "t": "Etsy’s faster sign-up opened many shops that never sold. Slowing sellers down got them to a first sale sooner."
    }
   ],
+  "hd": "Where companies disagree on easy onboarding",
   "split": "Canva made the start as easy as possible. Etsy made it slower on purpose. Both aimed at the first real win, so add a step only if it makes that win more likely.",
   "watch": "Ignore dashboards and split tests at this size. With four users, Dalton Caldwell says, they waste your time.",
+  "asks": [
+   {
+    "q": "What is an aha moment?",
+    "a": "An aha moment is when a new user first feels what your product can do for them. Maor Shlomo’s app builder, Base44, used to show a plan for approval first. The results were better, but fewer people reached the wow, so Shlomo cut that step. Rob Snyder looks for the event after which leaving would be odd. For one restaurant tool, it was an alert about an employee who was about to quit.",
+    "l": [
+     "c1162",
+     "c0041"
+    ]
+   },
+   {
+    "q": "How long should onboarding be?",
+    "a": "Keep onboarding as short as the job allows, and add steps only when they help people get value. Scott Belsky says newcomers want a quick win in the first 30 seconds, with nothing to read. But Twilio added four questions at sign-up, and sign-ups rose about 5%. Laura Schaffer thinks nervous newcomers felt they were in the right place. That was one test at one company, so try it on yours.",
+    "l": [
+     "c3184",
+     "c3734",
+     "c3379"
+    ]
+   }
+  ],
   "related": [
    "customers-leaving",
    "word-of-mouth",
    "product-market-fit"
   ],
-  "find": "onboarding activation aha first new users setup habit signup ",
+  "find": "onboarding activation aha first new users setup habit signup user",
   "more": [
    "c2320"
   ]
@@ -565,8 +809,10 @@
  {
   "id": "word-of-mouth",
   "j": "growth",
-  "q": "How do I get customers to tell other people?",
-  "short": "Make one part of it surprising enough to mention, then make your happiest customers happier. A referral reward only speeds up talk that is already happening.",
+  "q": "How do I get more word of mouth and referrals?",
+  "title": "How to get more word of mouth and referrals",
+  "short": "To get more word of mouth and referrals, make one part of what you sell surprising enough to mention. Then make your happiest customers happier. A referral reward only speeds up talk that is already happening.",
+  "hs": "How to get customers talking about you",
   "steps": [
    {
     "t": "Ask your last ten customers how they heard of you and what words were used. Improve the detail they repeat.",
@@ -587,6 +833,7 @@
     ]
    }
   ],
+  "he": "What made people recommend a product",
   "evidence": [
    {
     "l": "c2881",
@@ -601,14 +848,34 @@
     "t": "Nobody praises a product for doing exactly what it promised. Tesla owners talk about the hidden jokes."
    }
   ],
+  "hd": "Where guests disagree on sharing features",
   "split": "Some products spread because they get better as more people join. Yuriy Timen says that is there from day one or not at all. If yours is for one person, skip the invite button. A “give one, get one” offer can still work if people love it.",
   "watch": "People stay silent about help they’re embarrassed to need. Give them a result they’re proud to show.",
+  "asks": [
+   {
+    "q": "Do referral programs work?",
+    "a": "Referral programs work when people already like telling others about you, and when sharing doesn’t cost them anything. Alistair Croll noticed that a prize draw keeps people quiet, because every new entry lowers their odds. Croll split the entrants into two teams and drew the winner from the bigger one, so recruiting others helped. Test yours for cheating too. Jessica Lachs’s team found the holes in theirs by making fake accounts and ordering cupcakes.",
+    "l": [
+     "c1983",
+     "c1774",
+     "c2103"
+    ]
+   },
+   {
+    "q": "How do I ask a customer for a referral?",
+    "a": "Ask one happy customer for one name with the same problem, and give them two lines they can forward. Sahil Mansuri does it in a group text, because introductions by email die quietly and people show up when a mutual contact is watching. Stop at the first clear no. If asking feels awkward, Jeffrey Pfeffer says pride stops most requests from ever being made, though a no leaves you exactly where you were.",
+    "l": [
+     "c3618",
+     "c2180"
+    ]
+   }
+  ],
   "related": [
    "new-users-stick",
    "build-a-community",
    "which-marketing-channel"
   ],
-  "find": "referral word mouth share invite recommend talk viral referrals viral recommend",
+  "find": "referral word mouth share invite recommend talk viral referrals of marketing",
   "more": [
    "c3867",
    "c0948"
@@ -617,8 +884,10 @@
  {
   "id": "what-to-charge",
   "j": "strategy",
-  "q": "How much should I charge?",
-  "short": "Charge for what the result is worth to the buyer, or what they’d spend to get it without you. Your hours and costs are your problem, not theirs.",
+  "q": "How do I price a product or service?",
+  "title": "How to price a product or service",
+  "short": "To price a product or service, start from what the result is worth to the buyer, or what they’d spend to get it without you. Your hours and costs are your problem, not theirs.",
+  "hs": "How to set your price in three steps",
   "steps": [
    {
     "t": "Ask ten prospects which price feels acceptable, which feels expensive and which feels absurd. Look for the number where many switch from acceptable to expensive.",
@@ -639,6 +908,7 @@
     ]
    }
   ],
+  "he": "How other companies set their prices",
   "evidence": [
    {
     "l": "c1044",
@@ -653,14 +923,34 @@
     "t": "What you charge for matters more than the number. When the bill follows the value, Campbell sees about 20 to 25% fewer cancellations."
    }
   ],
+  "hd": "Where guests disagree on testing a price",
   "split": "Madhavan Ramanujam and Julia Schottenstein ask buyers about specific prices. Karri Saarinen let beta users choose their own. That showed people would pay but left the price open.",
   "watch": "Your first price becomes the ceiling. If you give an early discount, write the full price beside it.",
+  "asks": [
+   {
+    "q": "When should I raise my prices?",
+    "a": "Raise your prices when you win too easily. Jen Abel calls winning 25 to 35% of serious sales conversations healthy, so more than that means you’re too cheap. You need a few dozen real deals before that number means anything. Jason Cohen tells of a founder who went from $300 a year to $300 a month and still got one or two sign-ups a week. You can keep existing customers on the old price.",
+    "l": [
+     "c0052",
+     "c0671",
+     "c3483"
+    ]
+   },
+   {
+    "q": "How do I find out what customers will pay?",
+    "a": "Put different prices in front of real buyers and see which ones they accept, because what people say they’d pay is only a guide. Mike Maples, Jr. describes how Chegg tested textbook rental at many prices, not only the $35 it needed. Some students would pay $75 to rent a $100 book, and that changed the whole plan. If the thing isn’t ready to buy yet, tell people so.",
+    "l": [
+     "c2125",
+     "c3535"
+    ]
+   }
+  ],
   "related": [
    "first-customers",
    "customers-leaving",
    "negotiate-salary"
   ],
-  "find": "price pricing charge raise willingness pay tier discount value prices raise rate rates fee fees quote expensive cheap freelance",
+  "find": "price pricing charge raise willingness pay tier discount value prices rate rates fee fees quote expensive cheap freelance how to a product",
   "more": [
    "c3067",
    "c2834",
@@ -670,8 +960,10 @@
  {
   "id": "what-to-build-next",
   "j": "strategy",
-  "q": "How do I decide what to build next?",
-  "short": "Show customers work in progress. Build what several ask for. Halve your list, then halve it again so you can finish what’s left.",
+  "q": "How do I prioritize features and decide what to build next?",
+  "title": "How to prioritize features and decide what to build next",
+  "short": "To prioritize features, show customers work in progress and build only what several of them ask for. Then halve your list, and halve it again, so you can finish what’s left.",
+  "hs": "How to prioritize features in three steps",
   "steps": [
    {
     "t": "Show eight customers rough work for 15 minutes a week. Build only what several of them want.",
@@ -692,6 +984,7 @@
     ]
    }
   ],
+  "he": "How teams decide which features to build",
   "evidence": [
    {
     "l": "c1620",
@@ -706,14 +999,34 @@
     "t": "Feature plans break when technology shifts. The struggles people have last for years."
    }
   ],
+  "hd": "Where guests disagree on building or selling first",
   "split": "Simon Willison builds three versions and picks one, since rough versions are now almost free. Crystal Widjaja sells the feature by hand first and builds nothing. Sell first if you doubt anyone wants it. Build three if you doubt how it should work.",
   "watch": "Customers who help you build may love it and still not pay. Ask for money before you call it finished.",
+  "asks": [
+   {
+    "q": "Should I build what customers ask for?",
+    "a": "Build for the problem behind what customers ask for, not always the exact feature. Evan Spiegel says users begged for a send-to-all button while others said social media felt like pressure, so Snap built Stories instead. Even the most popular request can change nothing. Kristen Berman’s team tested two versions of a much-requested budgeting tool on 10,000 people, and their spending didn’t move.",
+    "l": [
+     "c0508",
+     "c3787"
+    ]
+   },
+   {
+    "q": "What goes on a product roadmap?",
+    "a": "A product roadmap should list the problems you plan to solve, in order, and not a long run of promised dates. Janna Bastow shows customers that list and lets them fix the order before anything is built. Keep it short. Fiona Fung noticed after three months that nobody looked at the team’s six-month plan, and now keeps one month’s priorities on a small sheet. Marty Cagan says only about 20% of roadmap ideas pay off.",
+    "l": [
+     "c3757",
+     "c0451",
+     "c3886"
+    ]
+   }
+  ],
   "related": [
    "idea-worth-building",
    "simple-strategy",
    "good-enough-to-ship"
   ],
-  "find": "prioriti build next roadmap bets choose impact feature backlog roadmap features prioritize prioritize backlog",
+  "find": "prioriti build next roadmap bets choose impact feature backlog features prioritize prioritization",
   "more": [
    "c0554",
    "c3936"
@@ -722,8 +1035,10 @@
  {
   "id": "simple-strategy",
   "j": "strategy",
-  "q": "What should a simple strategy say?",
-  "short": "Use one page to name the problem holding you back. Set out the few things you’ll do about it and the work you’ll turn down. Make a choice someone could reasonably disagree with.",
+  "q": "How do I write a simple business strategy?",
+  "title": "How to write a business strategy on one page",
+  "short": "To write a simple business strategy, use one page to name the problem holding you back. Set out the few things you’ll do about it and the work you’ll turn down. Make a choice someone could reasonably disagree with.",
+  "hs": "How to write a strategy on one page",
   "steps": [
    {
     "t": "Finish this sentence three ways: “We don’t have enough clients because…”. Check which one your last ten leads support.",
@@ -744,6 +1059,7 @@
     ]
    }
   ],
+  "he": "What guests learned from writing strategies",
   "evidence": [
    {
     "l": "c2524",
@@ -758,14 +1074,33 @@
     "t": "Without the reasons, people can follow a tidy plan and still not know why. That happened to Janakiraman at Headspace."
    }
   ],
+  "hd": "Where guests disagree on starting a strategy",
   "split": "Richard Rumelt starts from the problem. Jackie Bavaro starts from a picture of the future and works back. Start from the problem if money is short this year.",
   "watch": "A strategy has to change what a customer does. Roger Martin calls anything else activity.",
+  "asks": [
+   {
+    "q": "What is the difference between a strategy and a plan?",
+    "a": "A strategy says what you’re choosing to do and why, and a plan says what gets done when. Chandra Janakiraman places strategy between your purpose and your to-do list, and wants what you won’t do on the page too. Jackie Bavaro uses the plan as a reality check. Working backward through a timeline usually shows that a five-year dream would take thirty.",
+    "l": [
+     "c1557",
+     "c4058"
+    ]
+   },
+   {
+    "q": "What makes a strategy good or bad?",
+    "a": "A good strategy names one customer, one problem, your fix and why you can do it, while a bad one only states a goal. Jag Duggal describes Nubank’s 2014 plan: a no-fee card for young middle-class city Brazilians who hated card fees, made possible by having no branches. Good choices also support each other, which makes them hard to copy. Roger Martin credits Four Seasons’ low staff turnover to how it hires, trains and pays.",
+    "l": [
+     "c2244",
+     "c2081"
+    ]
+   }
+  ],
   "related": [
    "what-to-build-next",
    "too-much-to-do",
    "numbers-to-track"
   ],
-  "find": "strategy page choices diagnosis write plan simple say no focus ",
+  "find": "strategy page choices diagnosis write plan simple say no focus how to a",
   "more": [
    "c4058",
    "c2076"
@@ -774,8 +1109,10 @@
  {
   "id": "develop-taste",
   "j": "design",
-  "q": "How do I develop good taste?",
-  "short": "Look closely at work you love, rank it, and say why. Taste grows from having opinions you can explain, and it can be learned.",
+  "q": "How do I develop good taste in design?",
+  "title": "How to develop good taste in design",
+  "short": "To develop good taste in design, look closely at work you love, rank it, and say why. Taste grows from having opinions you can explain, and from comparing them with what turns out to be good.",
+  "hs": "How to develop taste in three steps",
   "steps": [
    {
     "t": "Pick one thing you love, such as book covers. Collect 30 examples, rank them, and write blunt reasons for the top five.",
@@ -796,6 +1133,7 @@
     ]
    }
   ],
+  "he": "How designers and leaders learned to see quality",
   "evidence": [
    {
     "l": "c3012",
@@ -810,14 +1148,34 @@
     "t": "Taste shows in the good things you didn’t ship. A museum that hangs its whole collection has no curator."
    }
   ],
+  "hd": "Where guests disagree on what taste is",
   "split": "Alex Komoroske calls taste the gap between your work and what AI would write. Melvin Johnson says words like taste improve nothing until you turn them into checks you can score. Start with the pile you love, then write the checks from it.",
   "watch": "Look outside screens too, or you’ll copy everyone else.",
+  "asks": [
+   {
+    "q": "Can good taste be learned?",
+    "a": "Good taste can be learned, though more people learn to match a good style than to invent one. That’s Dylan Field’s view, and matching is what client design work needs. Seth Godin treats taste as guessing what others will want just before they do, so you can train it by guessing first and checking afterward. Keep making things as well. Julie Zhuo found that years of judging work sharpened the eye but not the hand.",
+    "l": [
+     "c0902",
+     "c1676",
+     "c4112"
+    ]
+   },
+   {
+    "q": "How do I train my eye for design?",
+    "a": "Train your eye by naming the feeling a design gives you, then finding what causes it. Jessica Hische does this with fonts. Write down the first feeling each one gives you and group them, and you’ll see that the calm ones share lighter lines, wider spacing and rounder edges. Then practice spotting faults. Noah Weiss says teams at Slack picked apart another company’s product, naming every confusing moment, before they turned on their own.",
+    "l": [
+     "c1814",
+     "c3045"
+    ]
+   }
+  ],
   "related": [
    "good-enough-to-ship",
    "ai-design-not-generic",
    "skills-that-matter"
   ],
-  "find": "taste learn copy great examples look study ",
+  "find": "taste learn copy great examples look study how to develop",
   "more": [
    "c1890",
    "c0136",
@@ -827,8 +1185,10 @@
  {
   "id": "good-enough-to-ship",
   "j": "design",
-  "q": "When is my work good enough to ship?",
-  "short": "Ship it when it does what you said it would for the person you named. Write down what done means before you start, then stop when every line is true.",
+  "q": "When is a product good enough to launch?",
+  "title": "When is a product good enough to launch?",
+  "short": "A product is good enough to launch when it does what you said it would for the person you named. Write down what done means before you start, then stop when every line is true.",
+  "hs": "How to decide when to launch",
   "steps": [
    {
     "t": "Write five conditions the product must meet. Save new requests for the next version.",
@@ -849,6 +1209,7 @@
     ]
    }
   ],
+  "he": "What happened when companies launched early",
   "evidence": [
    {
     "l": "c1675",
@@ -863,14 +1224,33 @@
     "t": "Linear puts a new feature in the live app almost in the first week, visible only to itself, then to one to ten willing customers."
    }
   ],
+  "hd": "Where guests disagree on good enough",
   "split": "Nabeel S. Qureshi measures work against the best ever made, because without a great example you settle in the middle. Use that to learn, and Seth Godin’s rule to finish: once it meets the spec, you’re done.",
   "watch": "Physical goods are different. Dylan Field says they need quality from day one, because you can’t update them later.",
+  "asks": [
+   {
+    "q": "What should a first version include?",
+    "a": "A first version should include one main feature, properly finished. Dmitry Zlokazov says Revolut cuts the feature list hard but keeps the polish, because when a scrappy version flops you can’t tell if the idea or the product was bad. Gaps elsewhere can be fine. Eric Simons says Bolt launched without a usable phone view, and people complained but kept paying. For a wild new idea, a rougher test may teach you more.",
+    "l": [
+     "c1297",
+     "c1449"
+    ]
+   },
+   {
+    "q": "How do I stop being a perfectionist about my work?",
+    "a": "To stop being a perfectionist, pick the few tasks that deserve your best work and do the rest roughly. Shreyas Doshi was miserable at Google while doing every task equally well, and now sorts them by how much they give back. Notice the fear underneath too. Deb Liu says wanting to be perfect means doubting you can recover, and took every bad review as proof of being a bad person until coaching changed that.",
+    "l": [
+     "c4093",
+     "c2018"
+    ]
+   }
+  ],
   "related": [
    "develop-taste",
    "what-to-build-next",
    "missed-deadlines"
   ],
-  "find": "ship quality good enough polish craft perfect release ",
+  "find": "ship quality good enough polish craft perfect release when to a product",
   "more": [
    "c1318",
    "c2137"
@@ -879,8 +1259,10 @@
  {
   "id": "ai-design-not-generic",
   "j": "design",
-  "q": "How do I stop AI designs looking generic?",
-  "short": "Give it something of your own to start from, and ban the obvious. Left alone, AI heads for the average.",
+  "q": "How do I stop AI designs from looking generic?",
+  "title": "How to stop AI designs from looking generic",
+  "short": "To stop AI designs from looking generic, give the AI something of your own to start from, and ban the obvious choices. Left alone, AI heads for the average.",
+  "hs": "How to get original designs from AI",
   "steps": [
    {
     "t": "List the three designs you see most often on similar pages. Rule them out and ask for four alternatives.",
@@ -901,6 +1283,7 @@
     ]
    }
   ],
+  "he": "Why AI designs drift toward the same look",
   "evidence": [
    {
     "l": "c0143",
@@ -916,12 +1299,31 @@
    }
   ],
   "watch": "Don’t sell polish alone. Andrew Ambrosino expects models to get pretty good at design, and Karri Saarinen says looks earn you a glance but never win on their own.",
+  "asks": [
+   {
+    "q": "Why does everything AI makes look the same?",
+    "a": "Everything AI makes looks the same because it learned from what already exists and hands the same skills to everyone. Jake Knapp and John Zeratsky saw teams jump straight to AI prototypes and get bland products. Karina Nguyen said in early 2025 that few people with taste had taught the models design, though Nguyen’s team was working on that. Dan Shipper says work that looks alike soon loses value, so add something of your own.",
+    "l": [
+     "c1147",
+     "c1531",
+     "c0091"
+    ]
+   },
+   {
+    "q": "Should I design before I build with AI?",
+    "a": "Yes, sketch your design before you build with AI, because the first working version is hard to let go of. Jenny Wen lays out eight to ten rough directions side by side, since coding with AI tempts you to polish the first one. Wen used to work at the design tool Figma and admits to possible bias. Simon Willison gets variety another way, with three working versions and a real person to try them.",
+    "l": [
+     "c0586",
+     "c0554"
+    ]
+   }
+  ],
   "related": [
    "develop-taste",
    "better-ai-results",
    "landing-page"
   ],
-  "find": "ai design generic slop same look reference style slop bland looks same",
+  "find": "ai design generic slop same look reference style bland looks",
   "more": [
    "c2835"
   ]
@@ -929,8 +1331,10 @@
  {
   "id": "build-app-without-coding",
   "j": "building",
-  "q": "Can I build an app with AI if I can’t code?",
-  "short": "Yes, if you plan before it codes and keep it away from the risky parts. Use established services for payments, logins and customer data.",
+  "q": "How do I build an app with AI if I can’t code?",
+  "title": "How to build an app with AI when you can’t code (vibe coding)",
+  "short": "To build an app with AI if you can’t code, plan before it writes any code, and keep it away from the risky parts. Use established services for payments, logins and customer data.",
+  "hs": "How to build an app without coding",
   "steps": [
    {
     "t": "Start with “do not write code yet”. Have it ask you questions and explain the plan until you could explain it to a customer.",
@@ -952,6 +1356,7 @@
     ]
    }
   ],
+  "he": "What happened when people built with AI",
   "evidence": [
    {
     "l": "c0612",
@@ -966,14 +1371,34 @@
     "t": "Lovable hired Lazar Jovanovic, who has no technical training, to build with AI all day. It began part-time, and Lovable sells this very skill."
    }
   ],
+  "hd": "Where guests disagree on planning before building",
   "split": "Lazar Jovanovic plans for 80% of the time. Alistair Croll says to build several rough versions first and document only the one that works. Croll’s way suits a page you can throw away, and planning suits anything people will rely on.",
   "watch": "You can’t judge the code line by line, so test what it does. Pay for a review of anything that holds money or personal data.",
+  "asks": [
+   {
+    "q": "What is vibe coding?",
+    "a": "Vibe coding means building software by telling AI what you want, often without reading the code it writes. Simon Willison says that’s fine if only you suffer from the bugs. Michael Truell says it stops working once the app is too big to change safely, because the AI has quietly made choices you never saw. Truell’s fix is small rounds: ask for a little, review it, then ask again.",
+    "l": [
+     "c0553",
+     "c1340"
+    ]
+   },
+   {
+    "q": "Is an app built with AI safe to put in front of customers?",
+    "a": "An app built with AI is fine when only you use it, and risky once strangers do. Simon Willison says judging that risk is itself an expert skill. Dan Shipper built an app purely by prompting, and after launch it went down every ten minutes while AI fixes caused more faults. Before customers see yours, have the AI look for security holes, then pay a developer to check logins, payments and stored data.",
+    "l": [
+     "c0553",
+     "c0095",
+     "c0196"
+    ]
+   }
+  ],
   "related": [
    "check-ai-work",
    "better-ai-results",
    "ai-agent-access"
   ],
-  "find": "non-technical code vibe coding build app prototype lovable start plan vibe coding no-code nocode",
+  "find": "non-technical code vibe coding build app prototype lovable start plan no-code nocode",
   "more": [
    "c1020",
    "c1776",
@@ -983,8 +1408,10 @@
  {
   "id": "better-ai-results",
   "j": "building",
-  "q": "How do I get better results from AI?",
-  "short": "Show it good examples instead of writing longer instructions, and give it the facts it can’t guess. Then keep a few test requests, so you know if a change helped.",
+  "q": "How do I write better AI prompts?",
+  "title": "How to write better AI prompts, with fewer instructions",
+  "short": "To write better AI prompts, show the AI good examples instead of adding longer instructions, and give it the facts it can’t guess. Then keep a few test requests, so you know if a change helped.",
+  "hs": "How to write better prompts in three steps",
   "steps": [
    {
     "t": "Pair your three best answers with the requests that produced them. Paste the pairs above each new request of that kind.",
@@ -1005,6 +1432,7 @@
     ]
    }
   ],
+  "he": "What made AI answers better, or worse",
   "evidence": [
    {
     "l": "c1385",
@@ -1020,12 +1448,29 @@
    }
   ],
   "watch": "After a bad mistake, fix the instructions as well as the mistake. Keep a new rule only if the error stops.",
+  "asks": [
+   {
+    "q": "Does it help to tell AI to act as an expert?",
+    "a": "No, telling AI to act as an expert doesn’t make its facts more accurate. In 2025 Sander Schulhoff cited a study across a thousand roles that found accuracy differences of 0.01, which is no real effect. A role still helps with style, voice and summaries, so keep it for things like social captions. Schulhoff admits older models may have responded to roles.",
+    "l": [
+     "c1205"
+    ]
+   },
+   {
+    "q": "How do I give AI the right context?",
+    "a": "Give AI context by writing one page about your business, your buyers and your goal, and pasting it above your request. In 2024 Logan Kilpatrick pointed out that a model never says it lacks information, so thin questions get bland answers. Order matters too. Sander Schulhoff puts the background first and the instruction last, because a long block at the end can make the model forget the task.",
+    "l": [
+     "c2485",
+     "c1208"
+    ]
+   }
+  ],
   "related": [
    "check-ai-work",
    "ai-design-not-generic",
    "build-app-without-coding"
   ],
-  "find": "prompt context examples ai results instructions model better claude ",
+  "find": "prompt context examples ai results instructions model better claude how to write prompts",
   "more": [
    "c0682"
   ]
@@ -1033,8 +1478,10 @@
  {
   "id": "check-ai-work",
   "j": "building",
-  "q": "How do I check work that AI made?",
-  "short": "Check the steps the AI took to reach its answer. Test most carefully where mistakes could hurt someone. Have a person make the final check.",
+  "q": "How do I check AI output, and what are AI evals?",
+  "title": "AI evals explained: how to check AI output",
+  "short": "To check AI output, look at the steps it took as well as the answer, and test hardest where mistakes could hurt someone. AI evals are example requests with known good answers that you rerun after every change. A person should make the final check.",
+  "hs": "How to check AI work in three steps",
   "steps": [
    {
     "t": "Write five plain sentences that must always be true, such as “the order button opens checkout with the right item”. Turn them into checks that run before you publish.",
@@ -1055,6 +1502,7 @@
     ]
    }
   ],
+  "he": "How AI teams check what AI makes",
   "evidence": [
    {
     "l": "c0614",
@@ -1069,14 +1517,34 @@
     "t": "In 2023, a study Forsgren cited found that about half of a coder’s time with AI went on reviewing, not writing. Newer agents have changed that split."
    }
   ],
+  "hd": "Where guests disagree on how much to test",
   "split": "Chip Huyen describes the trade-off: test hard where many people use it, where failure hurts or where quality is the pitch, because the same effort could ship something new. Huyen also warns that an app with no clear measure can do something very dumb. Howie Liu plays with a new idea first and writes tests second.",
   "watch": "Check facts, money and personal data yourself.",
+  "asks": [
+   {
+    "q": "How many examples do I need to test an AI feature?",
+    "a": "Five examples are enough to start testing an AI feature, and ten good ones will take you far. Tulsee Doshi begins with five prompts and grows to about 20 hard ones. Cat Wu says ten great cases show the goal, your progress and what’s missing. To find out what to test, Hamel Husain and Shreya Shankar read about 100 real conversations first, and stop when nothing new turns up.",
+    "l": [
+     "c0222",
+     "c0519",
+     "c0952"
+    ]
+   },
+   {
+    "q": "Can one AI check the work of another?",
+    "a": "Yes, one AI can catch many of another’s mistakes, but it can’t replace you. Bret Taylor reckons that if one is right 90% of the time and a second catches 90% of what’s left, you reach about 99%. That assumes they miss different things, and often they don’t. AI also lacks facts only you hold. Shreya Shankar saw an assistant offer a tour that didn’t exist, and would bet that ChatGPT would pass it.",
+    "l": [
+     "c1107",
+     "c0953"
+    ]
+   }
+  ],
   "related": [
    "better-ai-results",
    "build-app-without-coding",
    "prompt-injection"
   ],
-  "find": "eval test check errors ai output review look at ",
+  "find": "eval test check errors ai output review look at evals",
   "more": [
    "c0877",
    "c1017"
@@ -1085,8 +1553,10 @@
  {
   "id": "ai-agent-access",
   "j": "security",
-  "q": "What should I let an AI agent touch?",
-  "short": "Give each AI agent just enough access for one job. An agent that reads private data and messages from strangers should need your approval to send anything out.",
+  "q": "What should I let an AI agent access?",
+  "title": "AI agent security: what to let an agent access",
+  "short": "Let an AI agent access only what it needs for one job, and nothing more. An agent that reads private data and messages from strangers should need your approval to send anything out.",
+  "hs": "How to limit what an AI agent can access",
   "steps": [
    {
     "t": "For each agent, list its access to private data, incoming messages and sending tools. If it has all three, remove one. Start with permission to send without your approval.",
@@ -1108,6 +1578,7 @@
     ]
    }
   ],
+  "he": "What went wrong when agents had access",
   "evidence": [
    {
     "l": "c0551",
@@ -1123,18 +1594,39 @@
    }
   ],
   "watch": "An assistant that always asks first may one day not ask. Dan Shipper’s once sent an investor an email that nobody had read.",
+  "asks": [
+   {
+    "q": "What is the riskiest thing an AI agent can do?",
+    "a": "The riskiest thing an AI agent can do is take a step you can’t undo, such as deleting, paying or sending, without asking you. Claire Vo’s first agent setup deleted the family calendar. Sander Schulhoff’s rule is that a stranger can trigger any action your AI is able to take. So write down everything each agent can do, and make deleting, paying and sending wait for your tap.",
+    "l": [
+     "c0563",
+     "c0735",
+     "c1127"
+    ]
+   },
+   {
+    "q": "Should an AI agent have its own account?",
+    "a": "Yes, an AI agent should have its own account, set up the way you would for a new assistant. Claire Vo gives agents their own email and computer login, then lets trust grow in steps: read, then draft, then send. Roman Ugarte adds that nobody would seat a new hire at their own laptop and share every password. A separate account limits the damage, but the agent still holds whatever logins you give it.",
+    "l": [
+     "c0563",
+     "c0318"
+    ]
+   }
+  ],
   "related": [
    "prompt-injection",
    "client-security-questions",
    "one-person-company"
   ],
-  "find": "agent access permission email files delete data allow limit "
+  "find": "agent access permission email files delete data allow limit ai security"
  },
  {
   "id": "prompt-injection",
   "j": "security",
-  "q": "What is prompt injection, and how do I avoid it?",
-  "short": "Prompt injection is when an AI follows instructions hidden in something it reads, such as an email or a web page. You can’t stop it by asking the AI to be careful, so limit what it can reach and send.",
+  "q": "What is prompt injection, and how do I prevent it?",
+  "title": "What is prompt injection, and how do you prevent it?",
+  "short": "Prompt injection is when an AI follows instructions hidden in something it reads, such as an email or a web page. You can’t prevent it by asking the AI to be careful, so limit what it can reach and send.",
+  "hs": "How to limit prompt injection in three steps",
   "steps": [
    {
     "t": "Tell each agent the one place it may take orders from. Then email it a fake order as a test.",
@@ -1156,6 +1648,7 @@
     ]
    }
   ],
+  "he": "Why prompt injection is hard to stop",
   "evidence": [
    {
     "l": "c1210",
@@ -1170,14 +1663,33 @@
     "t": "The best models now mostly resist, enough for Willison to connect email. Nobody can prove it’s 100%, and cheap local models are still easy to fool."
    }
   ],
+  "hd": "Where guests disagree on written rules",
   "split": "Claire Vo writes the rule into each agent’s instructions. Sander Schulhoff says that telling the model to refuse bad instructions defends nothing. Write the rule if you like, but rely on the limits.",
   "watch": "Simon Willison has predicted a disaster every six months for three years, and it hasn’t come yet. That isn’t proof that you’re safe. Use the time to fix your setup.",
+  "asks": [
+   {
+    "q": "What does a prompt injection attack look like?",
+    "a": "A prompt injection attack can look like an ordinary email or web page with an order for your AI hidden in the text. Sander Schulhoff’s example is a stranger’s email that tells your assistant to forward them your messages. In a late 2025 case, hostile text on a web page got the Comet AI browser to leak a user’s account data. All it had to do was visit. That product may be fixed by now.",
+    "l": [
+     "c0736",
+     "c0741"
+    ]
+   },
+   {
+    "q": "Can prompt injection be fixed completely?",
+    "a": "No, prompt injection can be made harder but not fixed completely. In 2025 Sander Schulhoff explained that, unlike a normal bug, you can never be sure the same trick won’t work again. Schulhoff also described a study with OpenAI, Google DeepMind and Anthropic in which human attackers beat every defense in about 10 to 30 tries. So be wary of any tool that claims to block 99% of attacks. Schulhoff does sell a security course.",
+    "l": [
+     "c1212",
+     "c0737"
+    ]
+   }
+  ],
   "related": [
    "ai-agent-access",
    "client-security-questions",
    "check-ai-work"
   ],
-  "find": "injection attack malicious agent instructions trick jailbreak ",
+  "find": "injection attack malicious agent instructions trick jailbreak prompt",
   "more": [
    "c0551"
   ]
@@ -1185,8 +1697,10 @@
  {
   "id": "client-security-questions",
   "j": "security",
-  "q": "What will clients ask about security and AI?",
-  "short": "Clients will ask which AI you use, whether their data trains it, who can see it and who answers for mistakes. Write half a page now and send it before they ask.",
+  "q": "What security questions will clients ask about my AI?",
+  "title": "Security questions clients ask about AI, and how to answer",
+  "short": "The security questions clients ask about your AI are mostly these: which AI you use, whether their data trains it, who can see it and who answers for mistakes. Write half a page now and send it before they ask.",
+  "hs": "How to answer security questions before clients ask",
   "steps": [
    {
     "t": "Check your suppliers’ settings. Tell clients which models you use, what data you send, what gets kept and whether their data trains a model.",
@@ -1207,6 +1721,7 @@
     ]
    }
   ],
+  "he": "What happened when companies gave clients straight answers",
   "evidence": [
    {
     "l": "c2332",
@@ -1222,18 +1737,39 @@
    }
   ],
   "watch": "Some clients need the audit before they can buy. Linear couldn’t serve Fortune 500 firms at the time.",
+  "asks": [
+   {
+    "q": "Does my business need SOC 2?",
+    "a": "You may not need SOC 2, an audit report on how a company guards data, until you sell to large firms. Big buyers care a lot. Dell and JPMorgan Chase, says Varun Mohan of Windsurf, wanted a secure version of its AI coding tool more than clever features. For everyone else, start with a one-page answer: what data your AI sees, where it is stored, who can read it and how to delete it.",
+    "l": [
+     "c2838",
+     "c1366"
+    ]
+   },
+   {
+    "q": "Can I put client data into an AI tool?",
+    "a": "Yes, if the client has agreed in writing, but assume anything the AI can read could leak. That is the rule of AI security researcher Sander Schulhoff, who says safety comes from limiting access, not from clever instructions. Simon Willison’s version is to never let one AI helper read private data, read messages from strangers and send things out. Willison admits to predicting a disaster for three years without one yet.",
+    "l": [
+     "c1388",
+     "c0735",
+     "c0551"
+    ]
+   }
+  ],
   "related": [
    "ai-agent-access",
    "prompt-injection",
    "first-customers"
   ],
-  "find": "security client customers compliance soc trust enterprise data questionnaire soc gdpr privacy compliance"
+  "find": "security client customers compliance soc trust enterprise data questionnaire gdpr privacy ai"
  },
  {
   "id": "too-much-to-do",
   "j": "operating",
-  "q": "What do I do first when everything is my job?",
-  "short": "Pick the one thing each project must do well this month, and let the rest be rough. Each day, carry three tasks, not thirty.",
+  "q": "How do I prioritize when everything is important?",
+  "title": "How to prioritize tasks when everything is important",
+  "short": "When everything is important, prioritize by choosing the one thing each project must do well this month, and let the rest be rough. Each day, carry three tasks, not thirty.",
+  "hs": "How to prioritize your tasks in three steps",
   "steps": [
    {
     "t": "Empty your head into one note tonight. Each morning, copy only three things onto a card.",
@@ -1254,6 +1790,7 @@
     ]
    }
   ],
+  "he": "How three guests prioritize when work piles up",
   "evidence": [
    {
     "l": "c1876",
@@ -1269,12 +1806,29 @@
    }
   ],
   "watch": "Spend an hour a week checking how your live products are doing. Ian McAllister says that can show you what to build next.",
+  "asks": [
+   {
+    "q": "How many priorities should I have at once?",
+    "a": "Keep a month’s priorities down to five at most, few enough to fit on one small sheet. Fiona Fung’s team at Anthropic had a light six-month plan until Fung noticed that nobody looked at it. Now they list the month’s priorities and check every week that they still hold. They do still agree on wider themes about every six months.",
+    "l": [
+     "c0451"
+    ]
+   },
+   {
+    "q": "How do I decide what not to do?",
+    "a": "Write every project on one sheet, because you can’t cut what you can’t see. When business fell 80 percent, Brian Chesky did this at Airbnb and said the company could do about 20 percent of the list. That was a crisis, so your cut may be smaller. For routine chores, stop doing one for two weeks and see if anybody misses it.",
+    "l": [
+     "c2724",
+     "c0863"
+    ]
+   }
+  ],
   "related": [
    "missed-deadlines",
    "time-to-focus",
    "say-no"
   ],
-  "find": "priorit focus everything overwhelm list time important one thing week busy overwhelmed overwhelm too much chaos juggling prioritize prioritize",
+  "find": "priorit focus everything overwhelm list time important one thing week busy overwhelmed too much chaos juggling prioritize how to tasks",
   "more": [
    "c3655"
   ]
@@ -1282,8 +1836,10 @@
  {
   "id": "missed-deadlines",
   "j": "operating",
-  "q": "Why do my projects run late, and what helps?",
-  "short": "You’re guessing the size of something you haven’t defined. Decide how much time it deserves first, then cut the work until it fits.",
+  "q": "Why do projects run late, and how do I meet deadlines?",
+  "title": "Why projects run late, and how to meet deadlines",
+  "short": "Projects run late because you’re guessing the size of something you haven’t defined. To meet deadlines, decide how much time the work deserves first, then cut the work until it fits.",
+  "hs": "How to meet deadlines in three steps",
   "steps": [
    {
     "t": "Write three versions of the job: two days, four days, eight days. Pick the smallest that still solves the whole problem.",
@@ -1304,6 +1860,7 @@
     ]
    }
   ],
+  "he": "What three software teams learned about deadlines",
   "evidence": [
    {
     "l": "c3507",
@@ -1318,14 +1875,34 @@
     "t": "ProdPad’s own timeline tool showed that nobody hit their dates. A month in, users asked to shift everything back."
    }
   ],
+  "hd": "Where guests disagree on setting deadlines",
   "split": "Laura Modi sets a deadline to get work moving. Nan Yu warns that deadlines lose their force when there are too many. Keep one at a time.",
   "watch": "Before you blame the plan, check that you carried it out. Naomi Gleit’s guess is that 80% of stuck projects have a people or process problem.",
+  "asks": [
+   {
+    "q": "How do I estimate how long a project will take?",
+    "a": "Build a rough version early, because you can’t size up work you haven’t defined yet. Nan Yu says Linear wants something usable by the first tenth of the time allowed, then spends the rest improving it or drops it. If a client needs dates, do what Annie Pearl describes at Calendly: promise a date only for the stage in front of you, and set the next one when it ends.",
+    "l": [
+     "c1545",
+     "c3412",
+     "c3507"
+    ]
+   },
+   {
+    "q": "What should I do when a project is already late?",
+    "a": "Ask whether you’re just finishing or still working out how to do it. Jason Fried would give two more days to work that only needs finishing, and drop work that is still a puzzle when time runs out. Then tell your boss or client before the date passes. Casey Winters saw managers cope quietly, miss the goal, and complain that nobody understood why.",
+    "l": [
+     "c2620",
+     "c3967"
+    ]
+   }
+  ],
   "related": [
    "too-much-to-do",
    "good-enough-to-ship",
    "say-no"
   ],
-  "find": "deadline late estimate scope plan project slip appetite late deadline estimates",
+  "find": "deadline late estimate scope plan project slip appetite estimates how to meet deadlines",
   "more": [
    "c3277",
    "c1803"
@@ -1334,8 +1911,10 @@
  {
   "id": "numbers-to-track",
   "j": "operating",
-  "q": "Which numbers should I track?",
-  "short": "Start with two numbers. Track one measure of the value customers get and one of the money coming back. Drop any measure that wouldn’t change a decision.",
+  "q": "Which KPIs should a small business track?",
+  "title": "Which KPIs should a small business track?",
+  "short": "A small business can start by tracking two KPIs, the numbers that tell you how things are going. Choose one for the value customers get and one for the money coming back. Drop any that wouldn’t change a decision.",
+  "hs": "How to choose KPIs for a small business",
   "steps": [
    {
     "t": "Pick one of each. For client work, that could be pages live and working, plus revenue.",
@@ -1357,6 +1936,7 @@
     ]
    }
   ],
+  "he": "How WhatsApp, Waymo and Facebook Marketplace picked their numbers",
   "evidence": [
    {
     "l": "c2896",
@@ -1371,14 +1951,33 @@
     "t": "Facebook Marketplace used its number of sellers as the gate for expanding. In one region a few busy sellers were enough, so the measure was wrong."
    }
   ],
+  "hd": "Where guests disagree on watching a dashboard",
   "split": "Mike Krieger says obsessing over a dashboard is often a way to convince yourself, and admits to having no good answer yet for what to use instead. Keep the two numbers, and keep listening to customers.",
   "watch": "If you can’t finish the sentence “up means better because…”, don’t track it.",
+  "asks": [
+   {
+    "q": "What is a North Star metric?",
+    "a": "A North Star metric is the one number you treat as your top goal, above all the others. Early on, says Nickey Skarstad, Airbnb Experiences chose review scores over bookings, so it couldn’t grow faster by selling bad experiences. Etsy put total sales in front of every meeting, then closed a craft-supplies site that wouldn’t bring sales soon enough. The danger is that one number can starve work you’d want to keep.",
+    "l": [
+     "c3978",
+     "c2952"
+    ]
+   },
+   {
+    "q": "How often should I look at my numbers?",
+    "a": "Once a week is a good habit. Amazon’s retail leaders went through their key numbers weekly and had to explain any odd movement, says Ian McAllister, who worked there for 12 years. After a change to your site or offer, Elena Verna compares before and after at one day, 7 days and 28 days. A busy week or a holiday season can still fool you.",
+    "l": [
+     "c3655",
+     "c1569"
+    ]
+   }
+  ],
   "related": [
    "simple-strategy",
    "customers-leaving",
    "product-market-fit"
   ],
-  "find": "metric north star track number measure input dashboard kpi kpis analytics metrics okr",
+  "find": "metric north star track number measure input dashboard kpi kpis analytics metrics okr small business",
   "more": [
    "c1255",
    "c3040"
@@ -1387,8 +1986,10 @@
  {
   "id": "hard-feedback",
   "j": "people",
-  "q": "How do I give hard feedback?",
-  "short": "Say you’re on the same side, name the behavior and not the person, then ask what is going on. It goes better if you agreed to be honest before anything went wrong.",
+  "q": "How do I give constructive feedback?",
+  "title": "How to give constructive feedback without a fight",
+  "short": "To give constructive feedback, say you’re on the same side, name the behavior and not the person, then ask what is going on. It goes better if you agreed to be honest before anything went wrong.",
+  "hs": "How to give constructive feedback in three steps",
   "steps": [
    {
     "t": "Write four lines first: the bare fact, how you feel, the need behind it, and one small request.",
@@ -1409,6 +2010,7 @@
     ]
    }
   ],
+  "he": "Why feedback goes wrong, and what helps",
   "evidence": [
    {
     "l": "c0647",
@@ -1424,12 +2026,31 @@
    }
   ],
   "watch": "If “like” or “that” follows “I feel”, you’re about to blame someone. Ask for criticism yourself first, because it makes yours easier to hear.",
+  "asks": [
+   {
+    "q": "What should I say first in a hard conversation?",
+    "a": "If the news is bad, warn the person that it will be hard. Coach Matt Mochary opens with “This will be a difficult conversation. Are you ready?”, pauses, gives the news plainly, then asks what they feel and listens. Much of the panic, Mochary says, comes from surprise. Kim Scott would do it by phone and not in writing, because you can’t see how a typed message lands.",
+    "l": [
+     "c3685",
+     "c3569",
+     "c2656"
+    ]
+   },
+   {
+    "q": "How do I take harsh feedback well?",
+    "a": "Let it hurt first, and don’t reply until you’ve calmed down. Anneka Gupta says that can take hours or days. Then ask where the feedback came from, and remember you may still decide to do nothing. Nikhyl Singhal goes further and repeats the criticism back even more bluntly than it was given, with no defense. People feel safe, and tell you the rest.",
+    "l": [
+     "c1835",
+     "c3133"
+    ]
+   }
+  ],
   "related": [
    "say-no",
    "first-hire",
    "public-speaking"
   ],
-  "find": "feedback hard conversation candor honest criticism tell criticism difficult conversation",
+  "find": "feedback hard conversation candor honest criticism tell difficult how to give constructive",
   "more": [
    "c3464"
   ]
@@ -1437,8 +2058,10 @@
  {
   "id": "say-no",
   "j": "people",
-  "q": "How do I say no without burning a bridge?",
-  "short": "Say what it would cost and let them choose. “I can do that, and the landing page moves to Friday. Which should come first?”",
+  "q": "How do I say no politely at work?",
+  "title": "How to say no politely at work, with words to use",
+  "short": "To say no politely at work, say what the request would cost and let them choose. “I can do that, and the landing page moves to Friday. Which should come first?”",
+  "hs": "How to say no politely in three steps",
   "steps": [
    {
     "t": "Give three options. Say what each would delay and which you recommend.",
@@ -1459,6 +2082,7 @@
     ]
    }
   ],
+  "he": "How three guests handle requests they can’t take on",
   "evidence": [
    {
     "l": "c3880",
@@ -1474,12 +2098,29 @@
    }
   ],
   "watch": "Hear a lukewarm yes as a no. “Should be fine” often becomes a missed date, so ask what would be a definite yes.",
+  "asks": [
+   {
+    "q": "How do I say no to a client?",
+    "a": "Set the limit before you need it, and make it about what you’ll do. “Please stop sending late changes” leaves the power with them. “Changes that arrive after Thursday go into the next round” works even if they ignore it, because the action is yours. Psychologist Becky Kennedy says to expect complaints at first, and treats them as a sign that the limit is real.",
+    "l": [
+     "c0645"
+    ]
+   },
+   {
+    "q": "How do I say no to my boss?",
+    "a": "Don’t give a flat no. Tell your boss what the request would really take. Your boss may know things you don’t, says Matt LeMay, so a flat refusal costs you trust. Fareed Mosavat learned that senior people are expected to name the people, money and trade-offs. Try three lines: what we get with what we have, what the full goal needs, and what you’d drop.",
+    "l": [
+     "c1071",
+     "c3739"
+    ]
+   }
+  ],
   "related": [
    "hard-feedback",
    "too-much-to-do",
    "prospect-went-quiet"
   ],
-  "find": "say no decline request refuse yes boss client ",
+  "find": "say no decline request refuse yes boss client how to politely",
   "more": [
    "c2229"
   ]
@@ -1487,8 +2128,10 @@
  {
   "id": "first-hire",
   "j": "people",
-  "q": "When should I hire my first person?",
-  "short": "Hire when the work is still too much after you’ve cut it, automated it and closed enough sales to pay for it. Start with a contractor for one narrow job, not an employee.",
+  "q": "When should I hire my first employee?",
+  "title": "When to hire your first employee, and who to hire",
+  "short": "Hire your first employee when the work is still too much after you’ve cut it, automated it and closed enough sales to pay for it. Until then, start with a contractor for one narrow job.",
+  "hs": "How to tell if you’re ready to hire",
   "steps": [
    {
     "t": "Compare the days you’ve promised this quarter with the days available. Consider hiring if the gap persists after two quarters.",
@@ -1509,6 +2152,7 @@
     ]
    }
   ],
+  "he": "What other companies waited for before hiring",
   "evidence": [
    {
     "l": "c2075",
@@ -1524,18 +2168,39 @@
    }
   ],
   "watch": "Don’t hand off selling too early. You lose what you’d have learned about whether the message and the product fit.",
+  "asks": [
+   {
+    "q": "Should I hire a contractor or an employee first?",
+    "a": "A contractor is the safer first step, because undoing a hire hurts people. At WeWork, Jiaona Zhang grew a team for six months, then spent the next six letting people go. Zhang now ties hiring to milestones already reached. Molly Graham says even the best hirers are right only about half the time, so try a short paid trial first. Contractors do struggle when your own steps aren’t settled yet.",
+    "l": [
+     "c3093",
+     "c0711",
+     "c3396"
+    ]
+   },
+   {
+    "q": "Who should my first hire be?",
+    "a": "Look for someone who finishes things and knows your customer. That is what Adam Fishman wants from a less experienced hire. One person stopped mid-interview, borrowed a laptop and finished a job for the employer they were leaving. Then give them one kind of work. Adam Ward warns against asking one new person to clear the backlog and also design how everything should run, because one of the two gets dropped.",
+    "l": [
+     "c3775",
+     "c0384"
+    ]
+   }
+  ],
   "related": [
    "one-person-company",
    "too-much-to-do",
    "hard-feedback"
   ],
-  "find": "first hire hiring when early contractor team recruit employee contractor freelancer delegate assistant"
+  "find": "first hire hiring when early contractor team recruit employee freelancer delegate assistant how to your"
  },
  {
   "id": "public-speaking",
   "j": "speaking",
   "q": "How do I get better at public speaking?",
-  "short": "Practice out loud, a little every day, and learn the points instead of the script. Nerves don’t have to go away. You learn to use them.",
+  "title": "How to get better at public speaking",
+  "short": "To get better at public speaking, practice out loud, a little every day, and learn the points instead of the script. Nerves don’t have to go away. You learn to use them.",
+  "hs": "How to practice public speaking in three steps",
   "steps": [
    {
     "t": "Say your talk in three minutes, then two, one and 30 seconds. Then build it back up.",
@@ -1556,6 +2221,7 @@
     ]
    }
   ],
+  "he": "How three guests dealt with nerves on stage",
   "evidence": [
    {
     "l": "c2786",
@@ -1570,20 +2236,42 @@
     "t": "Prohovnik welcomes the adrenaline and rehearses the final notes at least ten times."
    }
   ],
+  "hd": "Where guests disagree on rehearsing a talk",
   "split": "Maya Prohovnik freezes the notes and rehearses them ten times. Tristan de Montebello warns against memorizing a script. Both rely on saying it aloud many times, so choose the one you’ll keep doing.",
   "watch": "Prepare one line for the moment you go blank.",
+  "asks": [
+   {
+    "q": "How do I stop being nervous before I speak?",
+    "a": "You may not stop the nerves, but you can calm your body. Breathe in for three counts and out for six, because the calm comes on the way out, says Matt Abrahams, who teaches communication at Stanford. Nancy Duarte saves funny clips and plays them right before walking on, since laughing resets the nerves. Others need loud music, so test what works for you.",
+    "l": [
+     "c2374",
+     "c3160"
+    ]
+   },
+   {
+    "q": "How do I speak without reading from notes?",
+    "a": "Talk as if to one friend, and get to know the order by ear. Tristan de Montebello, once a world speaking championship finalist, notices that people chat naturally, then go stiff when a timer starts. Matthew Dicks records the talk and plays it while doing chores. If you lose your place, pause. Rushing and filler words come from feeling that slowing down is dangerous, and practice makes it easier.",
+    "l": [
+     "c1854",
+     "c2637",
+     "c1847"
+    ]
+   }
+  ],
   "related": [
    "tell-a-story",
    "writing-people-read",
    "hard-feedback"
   ],
-  "find": "speaking talk stage nervous voice audience rehearse present presentation presenting stage"
+  "find": "speaking talk stage nervous voice audience rehearse present presentation presenting public tips"
  },
  {
   "id": "writing-people-read",
   "j": "speaking",
-  "q": "How do I write so busy people read it?",
-  "short": "Put your point in the first three sentences. Use words you’d say aloud. Cut anything that doesn’t help the reader act.",
+  "q": "How do I write emails and memos busy people will read?",
+  "title": "How to write emails and memos people will read",
+  "short": "To write emails and memos busy people will read, put your point in the first three sentences. Use words you’d say aloud, and cut anything that doesn’t help the reader act.",
+  "hs": "How to write emails and memos people finish",
   "steps": [
    {
     "t": "Say it aloud to a friend in one breath, then write down exactly that.",
@@ -1605,6 +2293,7 @@
     ]
    }
   ],
+  "he": "How three guests learned to write for readers",
   "evidence": [
    {
     "l": "c0534",
@@ -1620,12 +2309,31 @@
    }
   ],
   "watch": "Where your own judgment matters, write three rough sentences before you open AI. Let it do the routine updates, and check the facts.",
+  "asks": [
+   {
+    "q": "How do I make my writing clearer?",
+    "a": "Swap praise words for facts. Amazon’s writing class, says Jason Shah, teaches people to replace the word great with something exact, such as saving a customer 20 minutes a day. Next, explain it as if the reader knows nothing, which Yuhki Yamashita learned by teaching beginners to code. Then reread it on another day. Lenny goes over each post about 50 times, so try at least five.",
+    "l": [
+     "c3820",
+     "c3543",
+     "c4126"
+    ]
+   },
+   {
+    "q": "Should I let AI write for me?",
+    "a": "Let AI gather the facts, and write the thinking yourself. Tulsee Doshi of Google finds AI documents work well for collecting things, such as who used a launch and what they said. They fail when the thinking is AI too, because readers are drowning in long text. Molly Graham says to treat a draft like work from a weak intern: it needs context and several rounds before you pass it on.",
+    "l": [
+     "c0223",
+     "c0274"
+    ]
+   }
+  ],
   "related": [
    "explain-what-you-do",
    "tell-a-story",
    "landing-page"
   ],
-  "find": "write writing short memo reader edit clear sentence ",
+  "find": "write writing short memo reader edit clear sentence how to a",
   "more": [
    "c0409"
   ]
@@ -1633,8 +2341,10 @@
  {
   "id": "tell-a-story",
   "j": "speaking",
-  "q": "How do I tell a story that sells the idea?",
-  "short": "Find the moment someone changed their mind. Open with what they believed before. Keep the details that lead to the change.",
+  "q": "How do I tell a story in a presentation or pitch?",
+  "title": "How to tell a story in a presentation or pitch",
+  "short": "To tell a story in a presentation or pitch, find the moment someone changed their mind. Open with what they believed before. Keep the details that lead to the change.",
+  "hs": "How to tell a story that sells the idea",
   "steps": [
    {
     "t": "Write the change in one sentence, then write its opposite as your opening.",
@@ -1655,6 +2365,7 @@
     ]
    }
   ],
+  "he": "How three guests shape a story for a pitch",
   "evidence": [
    {
     "l": "c2629",
@@ -1669,14 +2380,34 @@
     "t": "People either open at chapter six and lose you, or spend 20 minutes on what everyone knows. Start at the last thing your listener already knows."
    }
   ],
+  "hd": "Where guests disagree on opening a story",
   "split": "For a story, Matthew Dicks saves the point for the end. For a pitch, Megan Cook says what you want from the room first. If they’re busy, ask first and then tell the story.",
   "watch": "It takes work. Petra Wille allows an hour or two a day for two weeks.",
+  "asks": [
+   {
+    "q": "How should I start a presentation?",
+    "a": "Start with your strongest point, and put it on the title slide. Uri Levine, who co-founded Waze, says that slide stays up longest while people settle in, and listeners make up their minds in seconds. If they don’t know your field, begin with the problem. Early Canva pitches went straight to the clever product, but most investors knew nothing about design, so the first slides became what hurts today.",
+    "l": [
+     "c2191",
+     "c0853"
+    ]
+   },
+   {
+    "q": "What makes a story memorable?",
+    "a": "A story sticks when it comes down to one line that people can repeat. At Uber, Yuhki Yamashita knew research had worked when the chief executive quoted it unprompted. To hold people until that line, Matthew Dicks says you need stakes, surprise, suspense or humor. Dicks wrote a talk about apples for a scientist selling lab tubes, and says it won more leads than four colleagues combined.",
+    "l": [
+     "c3542",
+     "c2632",
+     "c2634"
+    ]
+   }
+  ],
   "related": [
    "public-speaking",
    "writing-people-read",
    "explain-what-you-do"
   ],
-  "find": "story storytelling pitch tension narrative listener change ",
+  "find": "story storytelling pitch tension narrative listener change in business",
   "more": [
    "c2496",
    "c3643"
@@ -1685,8 +2416,10 @@
  {
   "id": "avoid-burnout",
   "j": "self",
-  "q": "How do I avoid burnout when I work alone?",
-  "short": "Watch for work that feels dull, chaotic or pointless, even when your hours are manageable. Act on early signs of strain. Drop work that drains you and goes nowhere.",
+  "q": "How do I prevent burnout?",
+  "title": "How to prevent burnout when you work for yourself",
+  "short": "To prevent burnout, watch for work that feels dull, chaotic or pointless, even when your hours are manageable. Act on early signs of strain, and drop work that drains you and goes nowhere.",
+  "hs": "How to prevent burnout before it builds",
   "steps": [
    {
     "t": "For two weeks, color each block of work right after it ends: green gave energy, yellow neutral, red drained.",
@@ -1707,6 +2440,7 @@
     ]
    }
   ],
+  "he": "What guests learned about where burnout comes from",
   "evidence": [
    {
     "l": "c3020",
@@ -1721,14 +2455,33 @@
     "t": "The body warns quietly first, with waking tired and snapping at small things. Ignored, it becomes a fight and then a collapse."
    }
   ],
+  "hd": "Where guests disagree on how to rest",
   "split": "Jessica Hische rests by switching to a different kind of work. Jonny Miller says to catch the early signs and act on them. If a change of work no longer helps, cancel something.",
   "watch": "This is what guests found for themselves, not medical advice. If you need a drink to switch off, or rest doesn’t help, talk to a doctor.",
+  "asks": [
+   {
+    "q": "What are the early signs of burnout?",
+    "a": "The early signs of burnout are small, like waking up tired, snapping at little things or struggling to switch off at night. Those come from Jonny Miller, who teaches a course on calming the nervous system. For Adam Grenier, the sign was that new ideas began to feel like a waste of time. This is experience, not medical advice, so if it lasts a few weeks, talk to a friend or a professional.",
+    "l": [
+     "c2506",
+     "c3840"
+    ]
+   },
+   {
+    "q": "How do I recover from burnout?",
+    "a": "Take on easier work for a while, on purpose. After three startups, Bob Moesta took a house-building job, was home for dinner every night for four years and rebuilt family life. Moesta warns that it stops satisfying once you’ve recovered. If you can’t change jobs, start smaller. Nikhyl Singhal sees anxious people pick up when they make one small thing they enjoy, because the tiredness came from monotony.",
+    "l": [
+     "c1510",
+     "c0112"
+    ]
+   }
+  ],
   "related": [
    "time-to-focus",
    "too-much-to-do",
    "imposter-syndrome"
   ],
-  "find": "burnout rest energy tired overwork stress sustain exhausted stressed stress overworked tired",
+  "find": "burnout rest energy tired overwork stress sustain exhausted stressed overworked how to prevent",
   "more": [
    "c1822"
   ]
@@ -1736,8 +2489,10 @@
  {
   "id": "imposter-syndrome",
   "j": "self",
-  "q": "How do I stop feeling like an impostor?",
-  "short": "You don’t have to silence the voice. Give it a name, write down what it says, and do the thing anyway.",
+  "q": "How do I overcome imposter syndrome?",
+  "title": "How to overcome imposter syndrome at work",
+  "short": "To overcome imposter syndrome, you don’t have to silence the voice that calls you a fraud. Give it a name, write down what it says, and do the thing anyway.",
+  "hs": "How to overcome imposter syndrome in three steps",
   "steps": [
    {
     "t": "Name your critic. Before the next pitch, write down its line, thank it, and go ahead.",
@@ -1758,6 +2513,7 @@
     ]
    }
   ],
+  "he": "How three guests handle their self-doubt",
   "evidence": [
    {
     "l": "c3961",
@@ -1772,14 +2528,33 @@
     "t": "Criticism scores one skill, not you. The trait that made Zhuo slow in meetings was the same one that made Zhuo thoughtful."
    }
   ],
+  "hd": "Where guests disagree on the inner critic",
   "split": "Joe Hudson tries a new reply to the voice each day. John Mark Nickels doesn’t argue with it at all and just notices it. Try both for a week and keep the one that helps.",
   "watch": "Other people’s bias can feed self-doubt. You can’t fix their bias by changing how you think. If fear never lets up, seek professional help.",
+  "asks": [
+   {
+    "q": "Does imposter syndrome ever go away?",
+    "a": "It may never go away completely, and people do well anyway. Sriram Krishnan felt undeserving in every new job, and still does. What helped was opening with a subject Krishnan really knew, then building outward from there. Raaz Herzberg gave up on trying to feel confident, and instead expects to fail and goes ahead. That took Herzberg from engineering to running marketing at Wiz with no background in it.",
+    "l": [
+     "c3368",
+     "c1731"
+    ]
+   },
+   {
+    "q": "Do successful people have imposter syndrome?",
+    "a": "Yes, many do. While rising through Facebook’s design team, Julie Zhuo felt like an imposter every week for seven or eight years. The hardest stretches were also when Zhuo learned fastest, and hiding the feeling meant missing out on help. Phyl Terry, who has coached chief executives, says every one of them felt insecure when looking for a job. So tell someone a step ahead of you.",
+    "l": [
+     "c4109",
+     "c1957"
+    ]
+   }
+  ],
   "related": [
    "avoid-burnout",
    "public-speaking",
    "quit-my-job"
   ],
-  "find": "impostor imposter doubt confidence inner critic fear voice imposter fraud confidence anxious",
+  "find": "impostor imposter doubt confidence inner critic fear voice fraud anxious syndrome",
   "more": [
    "c2042",
    "c1871"
@@ -1788,8 +2563,10 @@
  {
   "id": "time-to-focus",
   "j": "self",
-  "q": "How do I find time for deep work?",
-  "short": "Reserve about two hours a day for focused work, at the time you’re at your best. Put it on your calendar before anything else, and give messages two fixed slots.",
+  "q": "How do I focus and find time for deep work?",
+  "title": "How to focus: find time for deep work",
+  "short": "To focus and find time for deep work, reserve about two hours a day, at the time you’re at your best. Put it on your calendar before anything else, and give messages two fixed slots.",
+  "hs": "How to find time for deep work each week",
   "steps": [
    {
     "t": "On Sunday, spend ten minutes reserving time for each kind of work. Defer what won’t fit this week.",
@@ -1810,6 +2587,7 @@
     ]
    }
   ],
+  "he": "What guests learned about where focus goes",
   "evidence": [
    {
     "l": "c0887",
@@ -1825,18 +2603,40 @@
    }
   ],
   "watch": "Your calendar is what you planned, not what you did. Log your switches for five days before you trust it.",
+  "asks": [
+   {
+    "q": "What is time blocking?",
+    "a": "Time blocking means giving each kind of work its own place on your calendar. A to-do list can always grow, says Nir Eyal, so it never forces a choice, and a calendar does. Sri Batchu checks where last week’s hours went against what was meant to matter, then blocks the next week to match. Mind your energy too. Anneka Gupta’s worst hour is 5 to 6 PM, so no hard meetings or strategy writing go there.",
+    "l": [
+     "c2588",
+     "c3101",
+     "c1839"
+    ]
+   },
+   {
+    "q": "How many hours of deep work can I do in a day?",
+    "a": "About four hours of deep work a day is the limit, according to research by Gloria Mark that Nicole Forsgren cites. You don’t need all four. Jake Knapp and John Zeratsky choose one highlight for the day, give it 60 to 90 minutes and let the rest be messy. To learn your own pace, work for 30 minutes without interruption and note how much you finished.",
+    "l": [
+     "c0887",
+     "c2474",
+     "c2589"
+    ]
+   }
+  ],
   "related": [
    "too-much-to-do",
    "avoid-burnout",
    "missed-deadlines"
   ],
-  "find": "calendar time block focus deep meetings morning distraction hours distracted distraction productivity procrastinate procrastination"
+  "find": "calendar time block focus deep meetings morning distraction hours distracted productivity procrastinate procrastination work"
  },
  {
   "id": "stand-out-for-a-job",
   "j": "careers",
-  "q": "How do I stand out when applying for a job?",
-  "short": "Show the hiring manager something you made that solves a problem they face. Going directly to them can help if your career path looks unusual on paper.",
+  "q": "How do I stand out in a job application or interview?",
+  "title": "How to stand out in a job application or interview",
+  "short": "To stand out in a job application or interview, show the hiring manager something you made that solves a problem they face. Going directly to them can help if your career path looks unusual on paper.",
+  "hs": "How to stand out before and during the interview",
   "steps": [
    {
     "t": "Send the hiring manager a short note with one thing you built.",
@@ -1857,6 +2657,7 @@
     ]
    }
   ],
+  "he": "What guests say gets a candidate noticed",
   "evidence": [
    {
     "l": "c3202",
@@ -1872,12 +2673,29 @@
    }
   ],
   "watch": "Don’t turn yourself down first. Wes Kao assumed thousands would apply to work with Seth Godin and sent a one-take video anyway. It turned into three years.",
+  "asks": [
+   {
+    "q": "What should I send instead of a cover letter?",
+    "a": "Send something small that you built for that company. Lazar Jovanovic says a couple of people were hired at Lovable after sending a short app that explained why they’d fit. Farhan Thawar of Shopify points out that ten failed applications teach you nothing, while a small app leaves you with a skill and something to show. It gets less special as more people do it, so aim at one real problem.",
+    "l": [
+     "c0120",
+     "c1649"
+    ]
+   },
+   {
+    "q": "How do I get an interview without experience?",
+    "a": "Show that you already know the company’s customers or product from the inside. Deb Liu got a first product job without knowing what the job was. As a keen eBay seller and PayPal user, Liu could say exactly what was wrong and what to build next. That was in 2002, with a Stanford business degree and a recruiter asking first, so it may take more now. Start with five fixes from your own use.",
+    "l": [
+     "c2013"
+    ]
+   }
+  ],
   "related": [
    "negotiate-salary",
    "tell-a-story",
    "skills-that-matter"
   ],
-  "find": "apply application stand out resume portfolio referral hiring manager role cv resume hired interview hire me",
+  "find": "apply application stand out resume portfolio referral hiring manager role cv hired interview hire me how to in an",
   "more": [
    "c3881"
   ]
@@ -1885,8 +2703,10 @@
  {
   "id": "negotiate-salary",
   "j": "careers",
-  "q": "How do I negotiate a better offer?",
-  "short": "First agree on what you need to do the job well. Then ask “are you open to…” with a number.",
+  "q": "How do I negotiate salary?",
+  "title": "How to negotiate salary, with words to use",
+  "short": "To negotiate salary, first agree on what you need to do the job well. Then ask “are you open to…” with your number, and practice saying it until it sounds natural.",
+  "hs": "How to negotiate your salary in three steps",
   "steps": [
    {
     "t": "List three things you need to meet the goals. Discuss those before you name your figure.",
@@ -1907,6 +2727,7 @@
     ]
    }
   ],
+  "he": "What happened when guests asked for more",
   "evidence": [
    {
     "l": "c1956",
@@ -1921,14 +2742,33 @@
     "t": "Conley cut to about half time at Airbnb for a matching pay cut. If you can afford it, offer fewer days for less pay."
    }
   ],
+  "hd": "Where guests disagree on taking company shares",
   "split": "Hector Serrano asked for a share of the company as an intern, and it paid off. Benjamin Lauzier counts shares in European startups as close to nothing. Bargain for cash you can live on first.",
   "watch": "Don’t resign before you have a signed offer.",
+  "asks": [
+   {
+    "q": "Can I lose an offer by negotiating?",
+    "a": "You could, so decide first whether you’d be fine without it. Maor Shlomo could talk calmly with Wix about selling Base44, because the company was already profitable and staying independent was a good outcome too. What sours an offer, says Adam Ward, who hires for Cursor, is requests that keep changing. Name the few things that matter at the start, with a reason for each, and don’t add more later.",
+    "l": [
+     "c1166",
+     "c0380"
+    ]
+   },
+   {
+    "q": "How do I ask for a raise?",
+    "a": "Ask for it plainly, with a number, and do it on a call or in person. Deb Liu has coached over a thousand people, and many who felt stuck on promotion had never asked, or had only hinted. Jacob Warwick, who advises senior people on negotiating, warns against asking by email, because your words land in whatever mood the reader is in. Use email to set up the call.",
+    "l": [
+     "c3930",
+     "c4114"
+    ]
+   }
+  ],
   "related": [
    "stand-out-for-a-job",
    "what-to-charge",
    "get-promoted"
   ],
-  "find": "negotiat salary offer equity compensation ask counter pay raise offer",
+  "find": "negotiat salary offer equity compensation ask counter pay raise how to negotiate",
   "more": [
    "c0029",
    "c1906",
@@ -1938,8 +2778,10 @@
  {
   "id": "get-promoted",
   "j": "careers",
-  "q": "How do I get promoted?",
-  "short": "Choose work that matters to senior people and show them the result. Look for someone who trusts you with a bigger problem.",
+  "q": "How do I get a promotion?",
+  "title": "How to get promoted at work",
+  "short": "To get a promotion, choose work that matters to senior people and show them the result. Look for someone who trusts you with a bigger problem.",
+  "hs": "How to get promoted in three steps",
   "steps": [
    {
     "t": "Find the company’s top five goals. Choose one your project can help meet. Send the result to the person responsible for that goal.",
@@ -1960,6 +2802,7 @@
     ]
    }
   ],
+  "he": "What guests say moves people up",
   "evidence": [
    {
     "l": "c3736",
@@ -1975,12 +2818,30 @@
    }
   ],
   "watch": "The next title isn’t always the best step. Nikhyl Singhal tells people to accept a smaller role for a couple of years if it keeps them current, because current people get promoted later.",
+  "asks": [
+   {
+    "q": "How long does it take to get promoted?",
+    "a": "There’s no standard time, so think in months or years, not weeks. Melvin Johnson joined Google at the lowest level and was refused a promotion for writing papers while working as an engineer. The results won in the end, after about 18 months. Many people wait on a committee and lose years, though. If your company isn’t growing, says Julie Zhuo, the role you want may never exist.",
+    "l": [
+     "c0146",
+     "c4110"
+    ]
+   },
+   {
+    "q": "What do I do if I’m passed over for a promotion?",
+    "a": "Find out which reason is blocking you. Nikhyl Singhal lists four: nobody sees your value, the next role doesn’t exist, you’re impatient, or there’s a gap nobody has told you about. Singhal puts that last one at about half of cases. Jackie Bavaro says asking “why not now?” makes your boss defend the no. Try “What should I work on now so I’m ready when a role opens up?”",
+    "l": [
+     "c3134",
+     "c4063"
+    ]
+   }
+  ],
   "related": [
    "negotiate-salary",
    "stand-out-for-a-job",
    "skills-that-matter"
   ],
-  "find": "promot next level manager scope visib career sponsor ",
+  "find": "promot next level manager scope visib career sponsor how to get a promotion",
   "more": [
    "c0108"
   ]
@@ -1989,7 +2850,9 @@
   "id": "will-ai-take-my-job",
   "j": "future",
   "q": "Will AI take my job?",
+  "title": "Will AI take my job? What builders of AI expect",
   "short": "Nobody knows if AI will take your job, and the guests don’t agree. The safest bet is work that can always be done better and needs a person to judge it.",
+  "hs": "How to make your work harder to replace",
   "steps": [
    {
     "t": "Give AI one full day of your real work, and write down where it needed your judgment.",
@@ -2010,6 +2873,7 @@
     ]
    }
   ],
+  "he": "What guests have seen AI do to jobs",
   "evidence": [
    {
     "l": "c0479",
@@ -2024,14 +2888,34 @@
     "t": "Shipper’s company, Every, grew from 15 to nearly 30 people while automating heavily. Each automated task needs a person checking it works."
    }
   ],
+  "hd": "Where guests disagree on AI and jobs",
   "split": "Ben Mann expects jobs with a ceiling to be replaced. Dan Shipper expects jobs to shift, not vanish. Jason Lemkin has seen them go quietly: SaaStr fired nobody, but when two salespeople quit, agents took their desks. Lemkin still expects more sales jobs overall.",
   "watch": "Several of these guests sell AI. And Benedict Evans says entry-level professional jobs are a real open question.",
+  "asks": [
+   {
+    "q": "Which jobs will AI replace first?",
+    "a": "Guests point first to customer support and junior sales jobs. In late 2024, Marc Benioff said AI agents had cut Salesforce’s need for support staff, while the company hired 1,000 to 2,000 more salespeople. In 2026, Brian Halligan guessed that the entry-level job of booking sales meetings may go first. That is a prediction, and Salesforce sells AI agents. Guillermo Rauch adds work that only turns one form into another, like a design into code.",
+    "l": [
+     "c1648",
+     "c0628",
+     "c1380"
+    ]
+   },
+   {
+    "q": "Which jobs are safest from AI?",
+    "a": "No job is sure to be safe, but guests bet on work built on trust. Brian Halligan said in 2026 that large sales between two people who trust each other will change very late. Nursing skills should change less than those of marketers, sellers and engineers, by LinkedIn’s forecast. The same forecast says 70% of the skills a job needs will be different by 2030, so even a safe job won’t stand still.",
+    "l": [
+     "c0628",
+     "c0785"
+    ]
+   }
+  ],
   "related": [
    "skills-that-matter",
    "one-person-company",
    "get-promoted"
   ],
-  "find": "ai jobs replace work automate employment unemploy replace replaced",
+  "find": "ai jobs replace work automate employment unemploy replaced what will",
   "more": [
    "c0722"
   ]
@@ -2039,8 +2923,10 @@
  {
   "id": "skills-that-matter",
   "j": "future",
-  "q": "Which skills will still matter with AI?",
-  "short": "Judgment will matter most: knowing what is worth making and what is good. AI lifts your weak skills to decent, so spend your time on the one or two where only excellent will do.",
+  "q": "What skills will matter most in the age of AI?",
+  "title": "The skills that will matter most in the age of AI",
+  "short": "The skill that will matter most in the age of AI is judgment: knowing what is worth making and what is good. AI lifts your weak skills to decent, so spend your time on the one or two where only excellent will do.",
+  "hs": "How to build your judgment in three steps",
   "steps": [
    {
     "t": "List the jobs where decent work is enough. Give those to AI. Pick two that need your best work and protect time for them.",
@@ -2061,6 +2947,7 @@
     ]
    }
   ],
+  "he": "What guests say AI does to your skills",
   "evidence": [
    {
     "l": "c0964",
@@ -2075,14 +2962,35 @@
     "t": "Cohen keeps five things for people: vision, empathy, communication, creativity and, above all, judgment."
    }
   ],
+  "hd": "Where guests disagree on which skills last",
   "split": "Karina Nguyen said in early 2025 that taste is hard to teach a model, while working on teaching it. Eric Ries says nobody can forecast AI well, so choose moves that make sense in many futures. Ries meant ethical choices, but the same test works for skills.",
   "watch": "These are opinions, and they date fast. Check the date beside each one.",
+  "asks": [
+   {
+    "q": "Is it still worth learning to code?",
+    "a": "Yes, enough to understand and steer what AI builds. Scott Wu, whose company makes an AI engineer, still said in 2025 that people should learn to code, because it teaches you to break problems down. Amjad Masad would skip the computer science and learn how an app fits together, plus a little debugging. Lazar Jovanovic builds full time without reading any code, but that is risky when security matters.",
+    "l": [
+     "c1339",
+     "c1716",
+     "c0128"
+    ]
+   },
+   {
+    "q": "How do I start learning to use AI at work?",
+    "a": "Pick one annoying job from your week and push until AI does it from start to finish. An hour of playing with a chatbot teaches you little, says Sam Schillace of Microsoft. Expect failures. Aman Khan suggests trying ten real problems and counting on nine not working. Then stop at a few. In Noam Segal’s 2026 survey, people who went deep on a few tasks felt energized, and those trying everything burned out most.",
+    "l": [
+     "c2560",
+     "c1737",
+     "c0427"
+    ]
+   }
+  ],
   "related": [
    "will-ai-take-my-job",
    "develop-taste",
    "one-person-company"
   ],
-  "find": "skills matter ai judgment taste human future learn valuable ",
+  "find": "skills matter ai judgment taste human future learn valuable proof",
   "more": [
    "c2776"
   ]
@@ -2090,8 +2998,10 @@
  {
   "id": "one-person-company",
   "j": "future",
-  "q": "Can one person run a company with AI agents?",
-  "short": "One person can probably run a small company with AI agents. A giant one is still a guess. What stops you is the odd jobs and customer support, not the building.",
+  "q": "Can one person run a business with AI agents?",
+  "title": "Can one person run a business with AI agents?",
+  "short": "One person can probably run a small business with AI agents. A giant one is still a guess. What stops you is the odd jobs and customer support, not the building.",
+  "hs": "How to run a one-person business with AI",
   "steps": [
    {
     "t": "For a week, log every odd job that interrupts you. Automate or drop the most common one before you add anything new.",
@@ -2112,6 +3022,7 @@
     ]
    }
   ],
+  "he": "What guests say about one-person companies",
   "evidence": [
    {
     "l": "c0636",
@@ -2126,14 +3037,33 @@
     "t": "One agent that handles everything gets muddled as its memory fills up. Vo runs nine."
    }
   ],
+  "hd": "Where guests disagree on using many agents",
   "split": "Claire Vo splits the work across nine agents. Tibo Sottiaux finds that a better model often lets one agent do it all, and the team of agents shrinks again. So start with one.",
   "watch": "It gets lonely. Even engineers on Anthropic’s Claude Code team felt it, so put a weekly call with another builder in the calendar.",
+  "asks": [
+   {
+    "q": "What should a one-person business hand to AI first?",
+    "a": "Start with your inbox, and keep the send button for yourself. Andrew Wilkinson’s email agents file what needs no reply, mark what is due within 24 hours and offer numbered answers to simple questions. They took over the email work of a full-time assistant. Wilkinson lets them send alone, but a message that tricks the AI could do harm. Next, ask your AI which five jobs it could take off you, as Roman Ugarte did.",
+    "l": [
+     "c1175",
+     "c0316"
+    ]
+   },
+   {
+    "q": "When does a one-person business need help?",
+    "a": "You need a backup person as soon as customers depend on you, long before you need staff. Maor Shlomo ran Base44 alone. During a family wedding, a user reported a hack, and it took two scary hours to find it was a false alarm, with nobody to hand it to. Big companies also hesitate to buy from one person who might vanish, so show them a named partner and a plan.",
+    "l": [
+     "c1164",
+     "c1163"
+    ]
+   }
+  ],
   "related": [
    "first-hire",
    "ai-agent-access",
    "customers-leaving"
   ],
-  "find": "one person company solo agents team small run alone employees ",
+  "find": "one person company solo agents team small run alone employees business",
   "more": [
    "c4168",
    "c0456"
@@ -2142,8 +3072,10 @@
  {
   "id": "quit-my-job",
   "j": "founder",
-  "q": "Should I quit my job to start a company?",
-  "short": "Don’t quit until you know the least you need each month and have picked the date or income at which you’ll go. Start on the side, but give that decision a deadline.",
+  "q": "Should I quit my job to start a business?",
+  "title": "Should I quit my job to start a business?",
+  "short": "Don’t quit your job to start a business until you know the least you need each month and have picked the date or income at which you’ll go. Start on the side, but give that decision a deadline.",
+  "hs": "How to decide when to quit your job",
   "steps": [
    {
     "t": "Write down your minimum monthly costs and business income. Calculate how many months your savings can cover the gap.",
@@ -2164,6 +3096,7 @@
     ]
    }
   ],
+  "he": "What guests learned about leaving for a business",
   "evidence": [
    {
     "l": "c0702",
@@ -2178,14 +3111,33 @@
     "t": "Horowitz sold a company for $1.6 billion and still felt it wasn’t worth it for the money."
    }
   ],
+  "hd": "Where guests disagree on chasing a startup",
   "split": "Gergely Orosz worked out that a $1 billion startup might leave about $50 million after ten years, then asked “and then what?” The answer was to write and make videos, which was already possible, so Orosz skipped the startup. Savings from Uber and income from a book helped.",
   "watch": "A steady small business is a fine reason too. These stories are mostly about startups that raise money.",
+  "asks": [
+   {
+    "q": "How much money should I save before I quit?",
+    "a": "Save for a slow start, because matching your salary can take years. Paul Millerd earned about $50,000, $30,000, $24,000 and $30,000 in the early years, and came close to the old salary only in year five, after cutting costs to about $1,000 a month in Asia. Millerd chose exploring over income, so you may go faster. Laura Modi and their spouse sat down and agreed how long the money would last.",
+    "l": [
+     "c2712",
+     "c3278"
+    ]
+   },
+   {
+    "q": "Can I start a business while working full time?",
+    "a": "Yes, and it’s a good way to learn to sell before you need the money. Eli Schwartz advises working nights until you can win and keep clients, which being good at the work won’t teach you. Check your contract first. You could also ask to turn your job into three days a week as a contractor. Paul Millerd says employers agree more often than people expect, but you’d lose some security.",
+    "l": [
+     "c1940",
+     "c2711"
+    ]
+   }
+  ],
   "related": [
    "bootstrap-or-raise",
    "idea-worth-building",
    "first-customers"
   ],
-  "find": "quit job start company leave savings risk side resign full-time leap",
+  "find": "quit job start company leave savings risk side resign full-time leap should i my",
   "more": [
    "c3667"
   ]
@@ -2194,7 +3146,9 @@
   "id": "bootstrap-or-raise",
   "j": "founder",
   "q": "Should I bootstrap or raise money?",
-  "short": "Bootstrap, unless you want to build a very large company and can see how to get there. Investors need that scale, even if you don’t.",
+  "title": "Bootstrap or raise venture capital? How to decide",
+  "short": "Bootstrap, which means building on your own money and sales, unless you want a very large company and can see how to get there. Investors need that scale, even if you don’t.",
+  "hs": "How to choose between bootstrapping and raising money",
   "steps": [
    {
     "t": "Write the yearly income that would make you happy, and the largest size this could honestly reach. Look for investors only if both are huge.",
@@ -2215,6 +3169,7 @@
     ]
    }
   ],
+  "he": "What happened to founders who raised or didn’t",
   "evidence": [
    {
     "l": "c3440",
@@ -2229,20 +3184,42 @@
     "t": "Two days before signing, a lead investor halved Canva’s value. The company later stayed profitable, so nobody could do that again."
    }
   ],
+  "hd": "Where guests disagree on taking investors’ money",
   "split": "Patrick Campbell skipped investors and regrets it. Jason Fried says that spending other people’s money doesn’t teach you to earn it. The question is the size you want, not which one is braver.",
   "watch": "Geoffrey Moore sees two reasons to raise money. The technology may cost too much to fund yourself, or the market may be moving too fast.",
+  "asks": [
+   {
+    "q": "What do investors expect in return?",
+    "a": "Investors expect a share of your company and a chance at something very big. Many of their bets fail. Julia Schottenstein, once a venture investor, says they expect about half of early ones to return nothing. They’d also like you to keep going. Matt MacInnis spent nine years on Inkling and thinks it should have ended around year four. Never quitting suits investors, MacInnis says, because they can’t take their money back.",
+    "l": [
+     "c0926",
+     "c3073",
+     "c0725"
+    ]
+   },
+   {
+    "q": "How do I bootstrap a business with little money?",
+    "a": "Begin with work that gets paid right away, and spend almost nothing until customers want more. Andrew Wilkinson started with a web design agency: talk to a client, send an invoice for $5,000, do the work. That income carried a pizzeria and a DJ school that lost money. Low spending buys you more attempts, says Eric Simons, whose company lasted seven years before its hit by refusing to hire in a boom.",
+    "l": [
+     "c1171",
+     "c1447"
+    ]
+   }
+  ],
   "related": [
    "quit-my-job",
    "what-to-charge",
    "first-customers"
   ],
-  "find": "bootstrap raise venture funding investors profitable money vc funding investor"
+  "find": "bootstrap raise venture funding investors profitable money vc investor bootstrapping a business"
  },
  {
   "id": "build-a-community",
   "j": "founder",
-  "q": "How do I build an audience or a community?",
-  "short": "Start with a small group of the right people, and welcome them by name. Pick something you’d keep making with no listeners, because the big danger is quitting.",
+  "q": "How do I build an audience or a community from scratch?",
+  "title": "How to build an audience or community from scratch",
+  "short": "To build an audience or a community from scratch, start with a small group of the right people and welcome them by name. Pick something you’d keep making with no listeners, because the big danger is quitting.",
+  "hs": "How to build a community in three steps",
   "steps": [
    {
     "t": "Name the 50 people who matter to your business. Send them one thing a week that you’d enjoy making anyway.",
@@ -2263,6 +3240,7 @@
     ]
    }
   ],
+  "he": "What guests learned by building a following",
   "evidence": [
    {
     "l": "c4164",
@@ -2277,17 +3255,784 @@
     "t": "Larson wrote about a thousand posts in 16 years by covering only what gave energy. The danger is quitting, not starting late."
    }
   ],
+  "hd": "Where guests disagree on posting often",
   "split": "For your career, Will Larson says, write three great pieces, not a newsletter. Post weekly only if you want to write a lot.",
   "watch": "A busy group isn’t the same as a good one. Petra Wille finds small circles of 10 to 15 with one shared interest work better.",
+  "asks": [
+   {
+    "q": "How often should I post or publish?",
+    "a": "Once a week is a good pace, if you can keep it up. Julie Zhuo posted one opinion a week for a year with no goal for readers, and it got easier by week 10 to 15. Judge yourself by pieces published, not views. Andy Raskin’s article with about 2 million views came after 30 or 40 others. Weekly isn’t the only way, though. Brian Balfour stood out by writing rare, very long pieces.",
+    "l": [
+     "c4105",
+     "c3169",
+     "c2849"
+    ]
+   },
+   {
+    "q": "Which comes first, the audience or the product?",
+    "a": "You can build the audience first and decide what to sell later, says Alistair Croll. Gergely Orosz kept a focused blog from 2015, then announced a paid newsletter and had 1,000 paying readers in about six weeks. Orosz calls a lot of it luck. If you already have a product, don’t wait for a crowd. Write down where your first 100 visitors will come from before you polish it any further.",
+    "l": [
+     "c1764",
+     "c3662",
+     "c0504"
+    ]
+   }
+  ],
   "related": [
    "which-marketing-channel",
    "word-of-mouth",
    "first-customers"
   ],
-  "find": "community audience newsletter following members podcast grow creator followers newsletter",
+  "find": "community audience newsletter following members podcast grow creator followers how to build a",
   "more": [
    "c2569",
    "c3649"
+  ]
+ },
+ {
+  "id": "become-a-consultant",
+  "j": "founder",
+  "q": "How do I become a consultant or go freelance?",
+  "title": "How to become a consultant or go freelance",
+  "short": "To become a consultant or go freelance, pick one narrow problem you fix well, and start selling it while you still have a salary. Let the work prove itself before you quit, because the income can take years to build.",
+  "hs": "How to go freelance in three steps",
+  "steps": [
+   {
+    "t": "Choose the one repair you want to be known for, and write in a sentence who it’s for.",
+    "l": [
+     "c4090"
+    ]
+   },
+   {
+    "t": "Send one paid proposal this month while your salary still comes in. Check first that your contract allows outside work.",
+    "l": [
+     "c1940"
+    ]
+   },
+   {
+    "t": "Divide your savings by your lowest comfortable monthly cost. That is how many months you have before you must earn.",
+    "l": [
+     "c2712"
+    ]
+   }
+  ],
+  "he": "What happened when these guests went independent",
+  "evidence": [
+   {
+    "l": "c4090",
+    "t": "Dunford did seven startup marketing jobs by being known for fixing one thing. The consulting business is just as narrow: positioning only, for technology companies that sell to businesses."
+   },
+   {
+    "l": "c2712",
+    "t": "Millerd earned about $50,000 in the first year and $24,000 in the third. Income came near the old salary only in year five."
+   },
+   {
+    "l": "c3169",
+    "t": "Raskin’s article about a sales deck drew around 2 million views and created a consulting business. It came after 30 or 40 other pieces."
+   }
+  ],
+  "hd": "Where guests disagree on what to sell",
+  "split": "Ethan Smith says clients rarely act on advice, so sell finished work. Simon Willison sells one paid hour with nothing to deliver after it. Willison is already well known, so if you aren’t, start with finished work.",
+  "watch": "Every new client means starting over. Sebastian Barrios ran a good app agency and found that nothing built up from one job to the next, so keep some hours for work you can reuse.",
+  "asks": [
+   {
+    "q": "How do consultants find their first clients?",
+    "a": "A good way to win a first client is to show a company a problem it hasn’t seen. Jonathan Becker told Uber’s founder about a loophole that was costing the company money. Uber hired Becker’s 10-person agency to fix it, and stayed 10 years. Becker had been earning from that loophole, so copy the honesty and not the rest. Then ask one happy client for one name, and stay in the group text until a call is booked.",
+    "l": [
+     "c3207",
+     "c3618"
+    ]
+   },
+   {
+    "q": "What should I sell first as a consultant?",
+    "a": "Sell one paid session on one real problem, before any monthly deal. Elena Verna tells companies to test an adviser that way, because it’s a fair trial for both sides. Then offer finished work. Ethan Smith asks consultants what happened after their advice, and usually hears that almost nothing went live. Smith’s agency stands out by building things itself.",
+    "l": [
+     "c1575",
+     "c3630"
+    ]
+   }
+  ],
+  "related": [
+   "charge-for-consulting",
+   "first-customers",
+   "quit-my-job"
+  ],
+  "find": "consultant consulting freelance freelancer independent self-employed solo clients agency adviser advisor contractor contracting side quit own business start how to be a",
+  "more": [
+   "c1191",
+   "c0561"
+  ]
+ },
+ {
+  "id": "charge-for-consulting",
+  "j": "strategy",
+  "q": "How much should I charge for consulting or freelance work?",
+  "title": "How much to charge for consulting or freelance work",
+  "short": "Charge for consulting or freelance work by what the problem costs the client, not by the hours it takes you. Quote a fixed price, and keep raising it until about one in four says no because of the price.",
+  "hs": "How to set your consulting price in three steps",
+  "steps": [
+   {
+    "t": "Ask what the problem costs the client now, using their own numbers. Put your price beside that figure.",
+    "l": [
+     "c1309",
+     "c1116"
+    ]
+   },
+   {
+    "t": "Offer two ways to pay: a fixed fee, or a lower fee plus a share of a result you can both measure.",
+    "l": [
+     "c1112"
+    ]
+   },
+   {
+    "t": "Raise your price over the next ten quotes. Stop when about a quarter turn you down over price.",
+    "l": [
+     "c3534"
+    ]
+   }
+  ],
+  "he": "What guests saw when people charged more",
+  "evidence": [
+   {
+    "l": "c3534",
+    "t": "Ionita tells of a founder who asked for ten times the usual price and got an instant yes, which meant even that was low."
+   },
+   {
+    "l": "c1112",
+    "t": "Ramanujam saw a founder offer $100,000 plus a share of the gains, or $500,000 fixed. It settled at $400,000, because buyers mostly paid for certainty."
+   },
+   {
+    "l": "c1169",
+    "t": "A student charged restaurants $1,000 a month to run their social media. Wilkinson reckons wealth managers could pay $5,000, because one new client repays it."
+   }
+  ],
+  "hd": "Where guests disagree on charging for results",
+  "split": "Christian Idiodi won a first customer by charging only for the result. Madhavan Ramanujam reckons most buyers want the certainty of a fixed price. Charging for results leaves the risk with you, so keep it for a small first job.",
+  "watch": "Most of these stories come from selling to big companies. Small ones often want a price on the first call, so have a range ready.",
+  "asks": [
+   {
+    "q": "Should I charge by the hour or by the project?",
+    "a": "Charge by the project when you can, so that working faster doesn’t cut your pay. Sell the result and a set number of review rounds, and quote for anything extra. Jessica Hische splits the price in two: one fee for exploring ideas, and another for owning the final piece. If a client changes direction late, the budget survives. Hische’s projects run about $25,000 to $35,000, helped by a famous name.",
+    "l": [
+     "c0471",
+     "c0426",
+     "c1809"
+    ]
+   },
+   {
+    "q": "What do I say when a client says I’m too expensive?",
+    "a": "Don’t cut the price. Say “I need your help to tell me how to make this work”, then stay quiet. That is Jen Abel’s line for when a buyer balks. Bret Taylor says too expensive often means they didn’t see the value, so ask what they’d do instead. If the money really isn’t there, offer a smaller version for less. Madhavan Ramanujam warns that a plain discount becomes the new price within months.",
+    "l": [
+     "c0053",
+     "c1101",
+     "c3614"
+    ]
+   }
+  ],
+  "related": [
+   "what-to-charge",
+   "become-a-consultant",
+   "negotiate-salary"
+  ],
+  "find": "charge rate rates hourly fee fees price pricing quote consulting consultant freelance freelancer project retainer expensive discount client how much to for",
+  "more": [
+   "c0841",
+   "c0039"
+  ]
+ },
+ {
+  "id": "stop-procrastinating",
+  "j": "self",
+  "q": "How do I stop procrastinating?",
+  "title": "How to stop procrastinating and start the hard thing",
+  "short": "To stop procrastinating, name the feeling you’re avoiding, then make the first step so small that you can do it now. Do it before you open your messages. If you keep dodging the same task, drop it or hand it over.",
+  "hs": "How to stop procrastinating in three steps",
+  "steps": [
+   {
+    "t": "When you reach for your phone, set a ten-minute timer and name the feeling in one word. Then go back to work, or let the urge pass.",
+    "l": [
+     "c2587"
+    ]
+   },
+   {
+    "t": "Shrink the task to thirty seconds. For a call you’re avoiding, say the first two sentences aloud now.",
+    "l": [
+     "c2450"
+    ]
+   },
+   {
+    "t": "Book an hour a day with a friend on a silent video call. You each do your own work.",
+    "l": [
+     "c3686"
+    ]
+   }
+  ],
+  "he": "How three guests got stalled work moving",
+  "evidence": [
+   {
+    "l": "c4094",
+    "t": "Doshi clears small jobs for two days, so there’s no excuse left, then goes somewhere else to do the big one."
+   },
+   {
+    "l": "c2482",
+    "t": "Google Meet had stalled as a side project for a year and a half. Then three people cleared one week and built a rough version that worked."
+   },
+   {
+    "l": "c4106",
+    "t": "Zhuo wrote a book beside a full-time job by writing 500 words a night, five nights a week. Counting minutes can end with one sentence."
+   }
+  ],
+  "hd": "Where guests disagree on rules and willpower",
+  "split": "Kristen Berman replaces willpower with a flat rule, such as no client messages before noon. Kenneth Berger says forcing yourself works for days or weeks, and people last a year only when they want something from the activity. Try a rule first, and change the activity if it won’t stick.",
+  "watch": "Not every delay is procrastination. For choices that are hard to undo, Austin Hay says to wait until the day you must decide.",
+  "asks": [
+   {
+    "q": "Why do I put off important work?",
+    "a": "You put off important work because it brings up an uncomfortable feeling, and small tasks don’t. Nir Eyal reads the research as saying 90 percent of distraction starts that way, not with a ping, though Eyal doesn’t name the studies. Email is the worst hiding place, because it feels productive. Jake Knapp and John Zeratsky add that big work feels slow, vague and unasked for, so it loses unless you put it first.",
+    "l": [
+     "c2587",
+     "c2590",
+     "c2475"
+    ]
+   },
+   {
+    "q": "How do I start a task I’m dreading?",
+    "a": "Write down everything you’re afraid of, then turn each fear into a task with a date. On paper, says Graham Weaver, a fear like never being able to fund something becomes an ordinary job: make a funding plan. Do the smallest one today. If you’re still stuck, ask a calm friend what they think will happen. Coach Matt Mochary says fear makes people exaggerate the harm, at least when only pride is at risk.",
+    "l": [
+     "c1581",
+     "c3682"
+    ]
+   }
+  ],
+  "related": [
+   "time-to-focus",
+   "too-much-to-do",
+   "avoid-burnout"
+  ],
+  "find": "procrastinate procrastinating procrastination avoid avoiding putting off delay stuck motivation motivated lazy dread start starting discipline willpower distraction how to stop",
+  "more": [
+   "c0572",
+   "c2237"
+  ]
+ },
+ {
+  "id": "positioning-statement",
+  "j": "marketing",
+  "q": "How do I write a positioning statement?",
+  "title": "How to write a positioning statement, with examples",
+  "short": "To write a positioning statement, say in one line what you are, who it’s for and what they get that they can’t get elsewhere. Start with what buyers would use without you, because that’s what you have to beat.",
+  "hs": "How to write a positioning statement in three steps",
+  "steps": [
+   {
+    "t": "Ask three recent prospects what they’d do without you. Write down what you have that those options lack.",
+    "l": [
+     "c4080"
+    ]
+   },
+   {
+    "t": "Take one thing only you offer and ask “so what?” four times. Keep the last answer.",
+    "l": [
+     "c2792"
+    ]
+   },
+   {
+    "t": "Fill in “It is a kind of [known thing], for [who], so they can [result].” Put it first on your page.",
+    "l": [
+     "c4087"
+    ]
+   }
+  ],
+  "he": "How clearer positioning changed what sold",
+  "evidence": [
+   {
+    "l": "c2340",
+    "t": "Ironclad struggled as an AI legal assistant. Then a buyer asked if it was contract software, a category with a budget. It said yes, beat 10 or 12 vendors, and sales began to click."
+   },
+   {
+    "l": "c1976",
+    "t": "Only 7% of users at Lookout, a phone security firm, would have been very disappointed to lose it, and most of them cared about antivirus. Sean Ellis says leading with antivirus took the next group to 40% in two weeks."
+   },
+   {
+    "l": "c3894",
+    "t": "Eero chased tech savvy dads, though many others bought it. Arielle Jackson says naming a group limits who you go after, not who may buy."
+   }
+  ],
+  "hd": "Where guests disagree on naming your category",
+  "split": "Todd Jackson and Barbra Gago use the label buyers already have a budget for. Christopher Lochhead says a new name earns a new price, and that calling yourself better means fighting over leftovers. Working alone, start with the known label, because teaching people a new one takes time and money.",
+  "watch": "Your first guess about who will buy is partly wrong, says April Dunford. Keep your public page one step broader, and write down who says yes until you see a pattern.",
+  "asks": [
+   {
+    "q": "What is the difference between positioning and messaging?",
+    "a": "Positioning is the decision about what you beat, what only you offer and who cares most, and messaging is the words you use to say it. April Dunford settles the first in that order, and picks what to call the market last. Georgiana Laudi’s firm then writes a guide of five to seven pages, with the main promise, what sets you apart and a few themes. Every page and email starts from that guide.",
+    "l": [
+     "c4080",
+     "c3804"
+    ]
+   },
+   {
+    "q": "How do I know my positioning is wrong?",
+    "a": "Your positioning is probably wrong if good buyers keep asking you to start again, compare you with something you’re not, or say they’d just use a spreadsheet. April Dunford listens for those three on first calls, and ignores confusion from people who would never buy. Krithika Shankarraman looks at the sales instead. Plenty of interest, followed by questions about why you cost so much, points to positioning, not a shortage of leads.",
+    "l": [
+     "c4082",
+     "c1267"
+    ]
+   }
+  ],
+  "related": [
+   "explain-what-you-do",
+   "landing-page",
+   "name-a-business"
+  ],
+  "find": "positioning statement position template example category alternative competitor competitors different differentiation target audience niche messaging value proposition brand",
+  "more": [
+   "c4083",
+   "c2797"
+  ]
+ },
+ {
+  "id": "become-a-product-manager",
+  "j": "careers",
+  "q": "How do I become a product manager?",
+  "title": "How to become a product manager",
+  "short": "To become a product manager, start doing small parts of the job where you already work, because many people move in from a nearby team. If you’re applying from outside, aim at small companies and show how well you know customers.",
+  "hs": "How to become a product manager in three steps",
+  "steps": [
+   {
+    "t": "Tell a product manager you’re interested, and offer to own one small task this month.",
+    "l": [
+     "c3417"
+    ]
+   },
+   {
+    "t": "Pick an app you love. Publish a page with ten problems in it and a sketch that fixes the first.",
+    "l": [
+     "c2678"
+    ]
+   },
+   {
+    "t": "Rewrite your resume as problems: what you learned from customers, what you shipped and what changed. Cut the lists of processes.",
+    "l": [
+     "c1744"
+    ]
+   }
+  ],
+  "he": "How three guests got into product work",
+  "evidence": [
+   {
+    "l": "c1790",
+    "t": "Gleit had an arts degree and a marketing job at Facebook. After work, Gleit helped the product team for months before applying. Facebook was tiny then, which made it easier."
+   },
+   {
+    "l": "c2861",
+    "t": "Shackleton did chat and phone support at Google for eight hours a day. Knowing customers best led to a product job, after four or five years."
+   },
+   {
+    "l": "c3490",
+    "t": "De Milliano joined Stripe as its first account executive. Hearing customers’ payment problems all day led to a new product, Stripe Connect."
+   }
+  ],
+  "watch": "Don’t start by paying for a short certificate. Melissa Perri says strong tech companies look for experience, and a certificate can even count against you there. Perri sells product training too.",
+  "asks": [
+   {
+    "q": "What does a product manager do all day?",
+    "a": "A product manager decides what is worth building, and answers for whether people want it and whether it works for the business. Marty Cagan asks candidates this question, and herding cats is a failing answer. On Ebi Atawodi’s team at YouTube, each product manager keeps a list of the ten worst problems and refreshes it every quarter. The duller part is gathering information, which Denise Tilles says takes 20 to 30 percent of the time.",
+    "l": [
+     "c2418",
+     "c2672",
+     "c2718"
+    ]
+   },
+   {
+    "q": "Will AI replace product managers?",
+    "a": "Nobody knows, but the ones who mostly pass information along are most at risk. Nikhyl Singhal guessed in 2026 that this is about half of them, and called people who make things wanted. That same year, Amol Avasare said small tests run by the AI Claude at Anthropic win about as often as those of a product manager with two or three years of experience. It was early and small, and Anthropic was judging its own product.",
+    "l": [
+     "c0110",
+     "c0543"
+    ]
+   }
+  ],
+  "related": [
+   "stand-out-for-a-job",
+   "get-promoted",
+   "will-ai-take-my-job"
+  ],
+  "find": "product manager management pm career switch role job tech experience resume interview certificate apply become break into associate how to a",
+  "more": [
+   "c1837",
+   "c3298"
+  ]
+ },
+ {
+  "id": "show-up-in-ai-answers",
+  "j": "marketing",
+  "q": "How do I get my business to show up in ChatGPT and AI answers?",
+  "title": "How to show up in ChatGPT and other AI answers",
+  "short": "To get your business to show up in ChatGPT and other AI answers, publish plain pages that answer what buyers ask, and get your name mentioned on sites the AI already quotes. It tends to recommend the name it sees most often.",
+  "hs": "How to show up in AI answers",
+  "steps": [
+   {
+    "t": "Ask ChatGPT ten questions a buyer would ask. List the sources it cites, then get mentioned on the three easiest.",
+    "l": [
+     "c0982"
+    ]
+   },
+   {
+    "t": "Pull the questions from 50 customer emails or chats. Publish a page for each of ten that have no public answer, with private details removed.",
+    "l": [
+     "c0985"
+    ]
+   },
+   {
+    "t": "On your best page, say plainly who it’s for, what it solves, the price and the proof.",
+    "l": [
+     "c1087"
+    ]
+   }
+  ],
+  "he": "What got companies mentioned by AI",
+  "evidence": [
+   {
+    "l": "c0984",
+    "t": "Fake Reddit accounts get banned. Ethan Smith says Webflow’s staff did better by finding threads AI already cites, giving their name and employer, and adding one useful fact."
+   },
+   {
+    "l": "c1379",
+    "t": "Vercel’s free tools were so widespread online that ChatGPT wrote good code with them on day one. Guillermo Rauch’s company built that over years, with millions of users."
+   },
+   {
+    "l": "c1059",
+    "t": "By August 2025, ChatGPT was sending Lenny’s newsletter more traffic than Twitter, without anyone trying. Brian Balfour agrees with letting AI in, or a rival’s page gets recommended instead."
+   }
+  ],
+  "hd": "Where guests disagree on AI search tricks",
+  "split": "Ethan Smith works on it directly, by winning mentions and answering narrow questions. Nick Turley, who shipped ChatGPT, offers no trick beyond very good, detailed content. Smith sells this service and OpenAI has reason to play tricks down, so do Turley’s part first. It helps your readers either way.",
+  "watch": "This changes quickly, and Ethan Smith admits half of these tips may not work. Improve ten questions, leave ten alone, and compare the answers after two weeks.",
+  "asks": [
+   {
+    "q": "Is AI search replacing Google?",
+    "a": "AI search isn’t replacing Google so much as changing which searches still bring you visitors. Eli Schwartz said in 2024 that simple questions, like what a CRM is, now get answered on the results page. People still click when they’re choosing a product, a price or a place, so write for them. The old work still counts. Ethan Smith says ordinary search work helps with AI answers too, once a site is established.",
+    "l": [
+     "c1931",
+     "c0983"
+    ]
+   },
+   {
+    "q": "What kind of page do AI answers quote?",
+    "a": "AI answers favor pages that settle one specific question, and help pages do that well. Ethan Smith says people ask chatbots whether a product does this or works with that, which is exactly what a help page covers. Videos on dull business topics get cited too. Pages written wholly by AI rarely appear. Smith’s agency found they made up only 10 to 12% of what Google and ChatGPT showed, though AI detectors make mistakes.",
+    "l": [
+     "c0987",
+     "c0986",
+     "c0990"
+    ]
+   }
+  ],
+  "related": [
+   "which-marketing-channel",
+   "writing-people-read",
+   "landing-page"
+  ],
+  "find": "chatgpt ai search answers seo aeo geo google perplexity gemini claude show up found visible visibility recommend mention cited citations how to in",
+  "more": [
+   "c0989",
+   "c0907"
+  ]
+ },
+ {
+  "id": "launch-a-product",
+  "j": "marketing",
+  "q": "How do I launch a product?",
+  "title": "How to launch a product when you have no audience",
+  "short": "To launch a product, show it to a few people first, fix what stops them, then announce it widely in your own words. Decide beforehand what the launch is for, since many bring feedback or partners but few customers.",
+  "hs": "How to launch a product in three steps",
+  "steps": [
+   {
+    "t": "Before you build, write a five-line announcement saying who it’s for and what changes for them. If it’s dull, rethink the product.",
+    "l": [
+     "c3231",
+     "c0311"
+    ]
+   },
+   {
+    "t": "Put the product live without a word. Collect three reactions and a screen recording, then set the announcement date.",
+    "l": [
+     "c3755"
+    ]
+   },
+   {
+    "t": "Line up ten friends. Give each a ready-made post and their own tracked link, spread over five days.",
+    "l": [
+     "c1773"
+    ]
+   }
+  ],
+  "he": "What happened on and after launch day",
+  "evidence": [
+   {
+    "l": "c1606",
+    "t": "Dropbox launched Dash with the usual push to the tech press and got almost no coverage. Drew Houston says the company’s own social posts did far more."
+   },
+   {
+    "l": "c2841",
+    "t": "Linear said plainly what it would build and why, and each founder posted a personal reason. About 4,000 people joined the wait list in a month. Karri Saarinen already had a following."
+   },
+   {
+    "l": "c0829",
+    "t": "Gamma won Product Hunt’s day, week and month, and then sign-ups went flat. Grant Lee now watches whether people tell others."
+   }
+  ],
+  "hd": "Where guests disagree on when to launch",
+  "split": "Cameron Adams says Canva waited a year, because people only tell friends about things they love using. Eric Simons launched Bolt after 90 days with basics missing. Rahul Vohra’s test settles most cases: the more a failure would hurt your user, the later you launch.",
+  "watch": "Launching rough is fine if you say so. Jenny Wen warns that going silent afterward is what loses trust, so publish a short note on what changed within a week.",
+  "asks": [
+   {
+    "q": "Should I launch quietly or make a big splash?",
+    "a": "Launch quietly first, and save the splash for when people already want it. Lovable’s first version ran under a plainer name behind a waitlist while the team gathered feedback. By Anton Osika’s count, it hit $1 million in yearly revenue within a week of the real launch. Going loud too soon can trap you. Albert Cheng says the shuttle company Chariot announced flexible routes nobody had proved they wanted, and they were hard to stop.",
+    "l": [
+     "c1466",
+     "c0939"
+    ]
+   },
+   {
+    "q": "What do I do after a launch goes flat?",
+    "a": "After a flat launch, talk to the few people it worked for, change one thing and launch again. Instagram’s Close Friends failed at first because the name read as best friend, so people added only one person. Robby Stein says a new name and list builder turned it around, over two to three years. Maor Shlomo’s first Product Hunt launch flopped but brought the first payment. The second one won the day.",
+    "l": [
+     "c0911",
+     "c1167"
+    ]
+   }
+  ],
+  "related": [
+   "good-enough-to-ship",
+   "first-customers",
+   "word-of-mouth"
+  ],
+  "find": "launch product launching release announce announcement marketing plan checklist hunt press waitlist beta day flop flat go live how to a",
+  "more": [
+   "c3914",
+   "c3916"
+  ]
+ },
+ {
+  "id": "name-a-business",
+  "j": "marketing",
+  "q": "How do I name my business or product?",
+  "title": "How to name a business or product",
+  "short": "To name a business or product, collect far more names than you need, drop any that sound like your rivals, and keep one that’s easy to say and spell. Put a plain line beside it that says what you do.",
+  "hs": "How to name a business in three steps",
+  "steps": [
+   {
+    "t": "List 20 rivals’ names and mark the words they share. Ban those words from your list.",
+    "l": [
+     "c1182"
+    ]
+   },
+   {
+    "t": "Write one line on what you do. Spend an hour with two friends and AI making hundreds of names, bad ones included. Keep five.",
+    "l": [
+     "c3895"
+    ]
+   },
+   {
+    "t": "Tell five friends that a new rival has launched with your name, and ask what it does. Tell them the truth afterward.",
+    "l": [
+     "c1180"
+    ]
+   }
+  ],
+  "he": "How well-known names were chosen or changed",
+  "evidence": [
+   {
+    "l": "c1183",
+    "t": "Intel’s Andy Grove chose Pentium over ProChip because people were arguing about it. David Placek says clients almost never know the right name on sight."
+   },
+   {
+    "l": "c2933",
+    "t": "On day one at Figma, Claire Butler stopped a plan to call the product Summit. Two names split what people remember, and a plain word is hard to own."
+   },
+   {
+    "l": "c0911",
+    "t": "Instagram’s Close Friends failed at first, partly because the name read as best friend in many markets. People added one person. Robby Stein says a new name helped turn it around."
+   }
+  ],
+  "hd": "Where guests disagree on how much names matter",
+  "split": "David Placek wants 1,000 or more rough options before you judge any. Arielle Jackson says a dull name won’t sink good work, since Disney was only a surname. Give it a real week, then pick the best legal name and move on.",
+  "watch": "Check trademarks before you fall for a name, and ask a lawyer about one you plan to keep. Don’t reject a good name because the .com is taken. Placek would add a word or use another ending.",
+  "asks": [
+   {
+    "q": "What makes a good business name?",
+    "a": "A good business name is easy to say, stands apart from rivals and makes sense once you explain it. Arielle Jackson’s example is Seesaw. It says nothing alone, but it fits once you hear that it links pupils, teachers and parents. Jackson warns that invented words need years of money and trendy spellings date you. Two plain words joined together can work well too, says David Placek, because names like Facebook are easy to picture.",
+    "l": [
+     "c3896",
+     "c1186"
+    ]
+   },
+   {
+    "q": "Should a business name say what it does?",
+    "a": "Usually no, a business name that only says what it does gets lost among similar names. Microsoft wanted the word cloud in one name, and David Placek argued it would drown among the others. They chose Azure. Plain names work better for the things you sell under a known brand. Arielle Jackson points to Google Maps, dull on purpose so the attention feeds one name. Early on, use the same name for company and product.",
+    "l": [
+     "c1182",
+     "c3899"
+    ]
+   }
+  ],
+  "related": [
+   "positioning-statement",
+   "explain-what-you-do",
+   "launch-a-product"
+  ],
+  "find": "name naming business company product brand names ideas trademark domain rename choose pick good shop startup call how to a",
+  "more": [
+   "c1181",
+   "c1482"
+  ]
+ },
+ {
+  "id": "make-better-decisions",
+  "j": "operating",
+  "q": "How do I make better decisions?",
+  "title": "How to make better decisions, faster",
+  "short": "To make better decisions, first ask how much each one matters and whether you can undo it. Decide the small ones quickly, and save your time for the few that are hard to reverse. Write down your guess, so you can check it later.",
+  "hs": "How to make better decisions in three steps",
+  "steps": [
+   {
+    "t": "List today’s open decisions. Star two at most that are hard to undo or touch many customers. Settle the rest in 15 minutes.",
+    "l": [
+     "c4032"
+    ]
+   },
+   {
+    "t": "For each starred one, write your best guess, what you don’t know and what would prove you wrong.",
+    "l": [
+     "c1829"
+    ]
+   },
+   {
+    "t": "Before you act, list three signs that it’s failing and what you’ll do about each.",
+    "l": [
+     "c2267"
+    ]
+   }
+  ],
+  "he": "What three guests learned about slow and close calls",
+  "evidence": [
+   {
+    "l": "c0390",
+    "t": "Everyone at Twitter knew the 140-character limit had to go, but working groups ran for years. When someone finally changed it, says Verrilli, nothing broke."
+   },
+   {
+    "l": "c2270",
+    "t": "Investors scored each startup from one to seven, then checked what happened. Duke says some factors they had argued for hardest predicted nothing."
+   },
+   {
+    "l": "c1623",
+    "t": "Gong passed on buying a company when the call was nearly even. Years later, Reshef saw no big difference."
+   }
+  ],
+  "hd": "Where guests disagree on waiting",
+  "split": "Anneka Gupta decides at about 70% sure, because acting teaches you more than waiting. Austin Hay waits until the day the decision is due. Go early on what you can undo, and wait on what you can’t.",
+  "watch": "People often lean on data because they’re afraid of being wrong, says Karri Saarinen. Write your own answer before you look at the numbers.",
+  "asks": [
+   {
+    "q": "When should I trust my gut?",
+    "a": "Trust your gut where you’re the customer yourself. Facebook’s early staff were students building for students, says Julie Zhuo, so instinct worked. By 2008 or 2009 the users were unlike them, and a string of big launches failed. It also helps to know gut sense from fear. Jonathan Lowenhar says gut sense shows up when you’re rested and still. Wanting to fix everything right now is a reaction.",
+    "l": [
+     "c4107",
+     "c1691"
+    ]
+   },
+   {
+    "q": "How do I decide when I don’t have enough information?",
+    "a": "Work out what waiting costs you, then get one quick outside check. Paul Millerd feared that hiring a community manager would only create another job. Asking what doing nothing would cost settled it, and the hire happened within weeks. For the check, Ada Chen Rekhi emailed about ten people nine options and asked for their top two or three, with reasons. It took 20 minutes. Look for surprises, not a winner.",
+    "l": [
+     "c2715",
+     "c3259"
+    ]
+   }
+  ],
+  "related": [
+   "too-much-to-do",
+   "simple-strategy",
+   "what-to-build-next"
+  ],
+  "find": "decision decisions decide deciding choose choice choices judgment gut instinct options uncertain uncertainty risk reversible stuck overthinking how to make a",
+  "more": [
+   "c2106",
+   "c2844"
+  ]
+ },
+ {
+  "id": "pitch-investors",
+  "j": "founder",
+  "q": "How do I pitch investors?",
+  "title": "How to pitch investors: what to say and show",
+  "short": "To pitch investors, say in plain words what you do, the one thing you know that others miss, and your proof. Tell them how you ran into the problem yourself, and leave out anything that hides those points.",
+  "hs": "How to pitch investors in three steps",
+  "steps": [
+   {
+    "t": "Cut your deck to three slides: what you do, what others miss and your proof.",
+    "l": [
+     "c2131"
+    ]
+   },
+   {
+    "t": "Write your founding story in 150 words: when you saw the problem, whose it was and what you made first.",
+    "l": [
+     "c4079"
+    ]
+   },
+   {
+    "t": "Practice the five questions you dread. Say what you’ve found out, and what you still don’t know.",
+    "l": [
+     "c2144"
+    ]
+   }
+  ],
+  "he": "What won investors over for three startups",
+  "evidence": [
+   {
+    "l": "c0852",
+    "t": "Over 100 investors turned Canva down. Perkins added a slide for each objection, so later listeners had less left to raise."
+   },
+   {
+    "l": "c2145",
+    "t": "Y Combinator disliked the Airbnb idea, says Livingston. Cereal boxes the founders had glued by hand showed how far they’d go, and helped win the place."
+   },
+   {
+    "l": "c3467",
+    "t": "DoorDash was refused by everyone with weeks of money left. Yandell says some of those investors led later rounds, because the company gave numbers it was sure to hit."
+   }
+  ],
+  "hd": "Where guests disagree on answering objections",
+  "split": "Melanie Perkins added a slide for every objection. Mike Maples, Jr. says that hides the point from people who are ready to believe. Maples means very early pitches, so start short and add an answer when the same question keeps coming up.",
+  "watch": "Interest from investors isn’t proof that customers want it. Gustaf Alströmer of Y Combinator trusts new sales talks and new customers every two weeks more.",
+  "asks": [
+   {
+    "q": "What should a pitch deck include?",
+    "a": "A pitch deck should put your rarest insight first, and move the market and company background to the end. Merci Grace, a former investor, compares it to a spy film that opens mid-job. Use the last slide. Uri Levine of Waze says the thank-you slide stays up through all the questions, so put your strongest point there too. April Dunford adds that a big change in the world can suit investors, who look ten years out.",
+    "l": [
+     "c3996",
+     "c2191",
+     "c2795"
+    ]
+   },
+   {
+    "q": "Why do investors say no?",
+    "a": "Investors often say no because they make only a few bets a year, so they pass on people they like. Dalton Caldwell of Y Combinator says founders go looking for secret reasons that don’t exist. Some reasons are real, though. Talking mostly about money or trends counts against you with Gokul Rajaram, who wants a problem you saw up close. Rajaram is also nervous about solo founders and prefers two.",
+    "l": [
+     "c2322",
+     "c4079"
+    ]
+   }
+  ],
+  "related": [
+   "bootstrap-or-raise",
+   "tell-a-story",
+   "quit-my-job"
+  ],
+  "find": "pitch investors investor deck slides fundraising funding raise venture capital vc seed angel startup founder demo meeting money how to",
+  "more": [
+   "c3405",
+   "c2132"
   ]
  }
 ]

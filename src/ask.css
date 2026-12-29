@@ -63,3 +63,8 @@
   #page .ep .portrait { height: 150px; min-height: 0; margin-top: 4px; } #page .ep .words { padding-bottom: 0; } .parts { padding-top: 30px; }
   .part summary { grid-template-columns: minmax(0, 1fr) 24px; gap: 7px 12px; padding: 15px 0 14px; } .part h3 { grid-column: 1; grid-row: 1; font-size: 21px; } .part summary::after { grid-column: 2; grid-row: 1; } .part summary time { grid-column: 1; grid-row: 2; font-size: 15.5px; line-height: 26px; padding: 0; } .part summary u { grid-column: 1; grid-row: 2; justify-self: start; margin-left: 66px; } .part .say { margin: 0 0 18px; }
 }
+
+/* Follow-up questions on an answer's page */
+.faq { display: grid; grid-template-columns: 1fr 1fr; gap: 34px clamp(32px, 5vw, 76px); } .faq h2 { font-size: clamp(26px, 2.5vw, 34px); margin-bottom: 12px; } .faq p { max-width: var(--measure); }
+@media (max-width: 760px) { .faq { grid-template-columns: minmax(0, 1fr); gap: 30px; } }
+.faq .by { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 10px; }

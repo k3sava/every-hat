@@ -51,7 +51,7 @@ const face = (id, more = '') => `<canvas class="portrait" data-face="${id}" ${mo
 const front = (ground, h1, rest, art) => `<section class="face front" style="--g:${ground}"><div class="words"><h1>${h1}</h1>${rest}</div>${art}</section>`;
 
 export const V = {
-  home: ({ meta, start, pick, E, Q = [] }) => ({ title: 'Straight answers for founders who do every job', on: '', html: `
+  home: ({ meta, start, pick, E, Q = [] }) => ({ title: 'Lessons from Lenny’s Podcast for founders who do every job', on: '', html: `
 <section class="hero"><div class="words"><h1>You’re wearing every hat.</h1>
 <p class="lede">Straight answers for the founder who does every job, from ${meta.episodes} episodes of Lenny’s Podcast.</p>
 ${box.replace('SEARCH', to('search'))}</div>
@@ -75,14 +75,14 @@ ${mine.length ? `<section class="band asks" id="asks"><h2>Three questions, answe
 <section class="band list" id="all"><header><h2>All ${num(meta.n[id])} lessons</h2>${filters(id)}</header><div class="rows" data-list="${id}">${L ? L.slice(0, 20).map(c => lesson(c, E, { job: false })).join('') : ''}</div></section>
 <a class="next" href="${to(next.id)}" data-job="${next.id}" style="--g:${next.ground}"><span>Next hat</span><b>${next.name}</b>${hat(next.id, true)}</a>` }; },
 
-  episodes: ({ E, meta }) => ({ title: `${meta.episodes} episodes of Lenny’s Podcast, summed up`, on: 'episodes', html: `
+  episodes: ({ E, meta }) => ({ title: `Lenny’s Podcast summaries: all ${meta.episodes} episodes, by guest`, on: 'episodes', html: `
 <section class="top"><h1>${meta.episodes} episodes</h1><p class="lede">Find a guest, pick a hat, or press a month. Every one from June 2022 to December 2026, except one whose transcript is paid.</p></section>
 <section class="band eps"><label class="find big">${icon.search}<input id="findep" type="search" aria-label="Find a guest or a subject" placeholder="Find a guest or a subject" autocomplete="off" enterkeyhint="search"></label>
 <div class="pills" id="ephats" role="group" aria-label="Only this hat">${JOBS.map(j => `<button data-j="${j.id}" aria-pressed="false" style="--g:${j.ground}">${j.short}</button>`).join('')}</div>
 <div class="shelf"><div class="side">${months(E)}<p class="key">Each block is an episode, in the color of its main hat.</p></div>
 <div class="main"><p id="nep" aria-live="polite"><b>All ${meta.episodes}</b>, newest first</p><ul id="eplist">${eplist(E)}</ul></div></div></section>` }),
 
-  episode: ({ e, E, L, Q = [] }) => { const i = E.indexOf(e), prev = E[i + 1], next = E[i - 1], top = L.reduce((a, c) => c.s > a.s ? c : a, L[0]), J = JOB[e.j[0]], also = most(E, J.id, e); return { title: `${e.g}${E.filter(x => x.g === e.g).length > 1 ? `, ${day(e.d)}` : ''}: ${e.n} lessons from Lenny’s Podcast`, on: 'episodes', ground: J.ground, html: `
+  episode: ({ e, E, L, Q = [] }) => { const i = E.indexOf(e), prev = E[i + 1], next = E[i - 1], top = L.reduce((a, c) => c.s > a.s ? c : a, L[0]), J = JOB[e.j[0]], also = most(E, J.id, e); return { title: `${e.g} on Lenny’s Podcast${E.filter(x => x.g === e.g).length > 1 ? `, ${day(e.d)}` : ''}: summary and ${e.n} lessons`, on: 'episodes', ground: J.ground, html: `
 <section class="face front ep" style="--g:${J.ground}"><div class="words">${crumbs(['episodes', 'Episodes'], [null, day(e.d)])}<h1>${esc(e.g)}</h1><p class="who">${esc(cap(e.w))}</p><p class="lede">${esc(e.b)}</p>
 <p class="acts"><a class="btn" href="${src(e)}">Listen or read on Lenny’s site ${icon.out}</a></p></div>${face(e.j.slice(0, 3).join(','))}</section>
 <section class="band parts"><header><h2>${e.n} lessons</h2><button class="btn quiet" data-all aria-pressed="false">Open all</button></header><p class="note">In the order they came up, with the time in the episode. Press one to read it.</p>${L.map(c => part(c, c === top)).join('')}</section>
@@ -104,11 +104,12 @@ ${front('#ffe45c', `${Q.length} questions, answered`, '<p class="lede">Each answ
 ${JOBS.map(j => [j, Q.filter(q => q.j === j.id)]).filter(x => x[1].length).map(([j, q]) => `<section class="band asks"><h2 class="worn">${hat(j.id)}<a href="${to(j.id)}">${j.name}</a></h2>${qlist(q, { short: true })}</section>`).join('')}` }),
 
   q: ({ a, by, E, Q, date }) => { const j = JOB[a.j], guests = Object.values(by).map(c => [E[c.e].g, c.id]), said = t => { let h = esc(t); for (const [g, id] of guests) if (h.includes(g) && !h.includes(g + '</a>')) h = h.replace(g, `<a class="cite" data-l="${id}" href="${to('l-' + id)}">${g}</a>`); return h; }, also = (a.related || []).map(id => Q.find(q => q.id === id)).filter(Boolean), more = [...also, ...Q.filter(q => q.j === a.j && q.id !== a.id && !also.includes(q))].slice(0, 4);
-    return { title: a.q, on: 'questions', ground: j.ground, html: `
+    return { title: a.title, on: 'questions', ground: j.ground, html: `
 <article><section class="face front ask" style="--g:${j.ground}"><div class="words">${crumbs(['questions', 'Questions'], [a.j, j.name])}<h1>${esc(a.q)}</h1><p class="answer lede">${esc(a.short)}</p></div>${face(a.j)}</section>
-${a.steps?.length ? `<section class="band steps"><h2>Do this</h2><ol>${a.steps.map(s => `<li><p>${esc(s.t)}</p>${s.l?.length ? `<p class="by">${s.l.map(id => ref(by[id], E)).join(' ')}</p>` : ''}</li>`).join('')}</ol></section>` : ''}
-${a.evidence?.length ? `<section class="band evidence"><h2>Who says so</h2><ul>${a.evidence.map(x => { const c = by[x.l], e = E[c.e]; return `<li><p>${esc(x.t)}</p><p class="by"><a href="${to('e-' + e.s)}">${esc(e.g)}</a>, ${esc(e.w)}. ${day(e.d)}, at ${clock(c.a)}. <a href="${to('l-' + c.id)}">The lesson</a></p></li>`; }).join('')}</ul></section>` : ''}
-${a.split || a.watch ? `<section class="band solo">${a.split ? `<div><h2>Where guests disagree</h2><p>${said(a.split)}</p></div>` : ''}${a.watch ? `<div><h2>Watch out</h2><p>${said(a.watch)}</p></div>` : ''}</section>` : ''}
+${a.steps?.length ? `<section class="band steps"><h2>${esc(a.hs)}</h2><ol>${a.steps.map(s => `<li><p>${esc(s.t)}</p>${s.l?.length ? `<p class="by">${s.l.map(id => ref(by[id], E)).join(' ')}</p>` : ''}</li>`).join('')}</ol></section>` : ''}
+${a.evidence?.length ? `<section class="band evidence"><h2>${esc(a.he)}</h2><ul>${a.evidence.map(x => { const c = by[x.l], e = E[c.e]; return `<li><p>${esc(x.t)}</p><p class="by"><a href="${to('e-' + e.s)}">${esc(e.g)}</a>, ${esc(e.w)}. ${day(e.d)}, at ${clock(c.a)}. <a href="${to('l-' + c.id)}">The lesson</a></p></li>`; }).join('')}</ul></section>` : ''}
+${a.split || a.watch ? `<section class="band solo">${a.split ? `<div><h2>${esc(a.hd || 'Where guests disagree')}</h2><p>${said(a.split)}</p></div>` : ''}${a.watch ? `<div><h2>Watch out</h2><p>${said(a.watch)}</p></div>` : ''}</section>` : ''}
+${a.asks?.length ? `<section class="band faq">${a.asks.map(x => `<div><h2>${esc(x.q)}</h2><p>${said(x.a)}</p><p class="by">${x.l.map(id => ref(by[id], E)).join(' ')}</p></div>`).join('')}</section>` : ''}
 <section class="band"><p class="updated">Updated <time datetime="${date}">${full(date)}</time>. Written with AI from the lessons linked here, then checked against them. <a href="${to('about')}">How it’s made</a></p></section></article>
 ${more.length ? `<section class="band related"><h2>Next questions</h2>${qlist(more)}</section>` : ''}
 <a class="next" href="${to(a.j)}" data-job="${a.j}" style="--g:${j.ground}"><span>More under this hat</span><b>${j.name}</b>${hat(a.j, true)}</a>` }; },
