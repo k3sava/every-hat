@@ -1,8 +1,8 @@
 /* Turns addresses into pages, and puts life into them. */
-import { JOBS, JOB } from './topics.js?v=961b47d5';
-import { ORDER } from './hats.js?v=961b47d5';
-import { Stage, hat, strip, calm } from './stage.js?v=961b47d5';
-import { V, cfg, citing, lesson, any, eplist, menu, qlist, icon, day, clock } from './views.js?v=961b47d5';
+import { JOBS, JOB } from './topics.js?v=0fe55227';
+import { ORDER } from './hats.js?v=0fe55227';
+import { Stage, hat, strip, calm } from './stage.js?v=0fe55227';
+import { V, cfg, citing, lesson, any, eplist, menu, qlist, icon, day, clock } from './views.js?v=0fe55227';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = $('#page'), root = document.documentElement, base = root.dataset.base; // set in the finished site, absent in the preview
