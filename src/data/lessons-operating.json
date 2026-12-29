@@ -58,7 +58,7 @@
   "a": 929,
   "s": 5,
   "w": "now",
-  "t": "Spend real money having AI read every sales call you have",
+  "t": "A year of sales calls can show which customers buy and why",
   "i": "Liu runs a year of sales transcripts through AI, in pieces and then combined, for hundreds of dollars. Out come product, positioning and customer-type insights that Liu says a consultancy would charge millions for.",
   "d": "At work, run last quarter’s call transcripts through AI in batches. Ask for objections, words customers use, and which types buy. Then combine the batch results into one page.",
   "l": "Liu sells this kind of tool. Check company rules on customer data, and spot-check the findings against real calls.",
@@ -74,7 +74,7 @@
   "t": "Ship it rough, because you cannot know yet what to polish",
   "i": "With AI products, what people do with them only shows up after release, so early polish often lands on the wrong part. Nick Turley shipped ChatGPT ten days after deciding to, without chat history.",
   "d": "Put your least finished product or tool in front of ten people this week. List what they tried to do, and polish only those parts.",
-  "l": "Turley warns this is no excuse for never making it good, and safety work is kept slow.",
+  "l": "Turley says early releases still need polish later, and safety work takes its own time.",
   "q": "You’re going to be polishing the wrong things in this space."
  },
  {
@@ -110,9 +110,9 @@
   "a": 635,
   "s": 5,
   "w": "now",
-  "t": "One head holding tech, user and money beats a handoff",
+  "t": "One person can handle design, development and costs without a handoff",
   "i": "Fewer than 1,000 of their 18,000 engineers hold a product title, because whoever is closest to the technology and the user should own it. Two people can work, but one mind with the whole context needs no coordination.",
-  "d": "Stop apologising for not being a developer. Say in pitches that one person holds the design, the build and the numbers, so there is no handoff to pay for.",
+  "d": "Stop apologizing for not being a developer. Say in pitches that one person holds the design, the build and the numbers, so there is no handoff to pay for.",
   "l": "",
   "q": "if you’re able to have that whole context in a single mind in a single person that can then deliver that vision to the team"
  },
@@ -124,7 +124,7 @@
   "s": 5,
   "w": "now",
   "t": "Write the broken things down and give yourself a fix quota",
-  "i": "Kansal screenshots everything, writes it into a standing doc per app, tags owners, and follows up. Teams carry a six month goal of 300 fix-its. Kansal says the number does not matter, having one does.",
+  "i": "Kansal screenshots everything, writes it into a standing doc per app, tags owners, and follows up. Teams carry a six-month goal of 300 fix-its. Kansal says the number does not matter, having one does.",
   "d": "Keep one file per site for things you noticed are broken, with screenshots, and commit to fixing twenty of them before the next new build starts.",
   "l": "",
   "q": "I don’t really care whether it’s 300 or 200 or 500. The number actually doesn’t matter, but the fact that there is a number is what matters"
@@ -149,8 +149,8 @@
   "a": 2149,
   "s": 5,
   "w": "customers",
-  "t": "Review at twenty percent and eighty percent, never ninety nine",
-  "i": "Two checkpoints: a strategy review on what and who it is for, and an eighty percent review when changes are still possible. A review at ninety nine percent is a rubber stamp and is worthless.",
+  "t": "Feedback helps at twenty and eighty percent. Ninety-nine percent is too late",
+  "i": "The twenty percent review covers strategy: what you’re building and who it’s for. At eighty percent, there’s still time to make changes. By ninety-nine percent, the review is a rubber stamp.",
   "d": "Book client feedback twice: once on the approach before you build, once when the page works but is not polished. Stop showing finished work for approval.",
   "l": "",
   "q": "if you come in at the 99% mark and you’re just looking for a rubber stamp of approval, and you don’t really have the slack in the system to be able to make any changes, then that review was worthless"
@@ -189,7 +189,7 @@
   "s": 5,
   "w": "now",
   "t": "Ship one thing a week that someone would come just for",
-  "i": "At Captions each engineer aims to release one marketable thing a week. That rules out expected basics nobody would switch for, and favours small new abilities worth showing. Many flop, and the hits get more effort.",
+  "i": "At Captions each engineer aims to release one marketable thing a week. That rules out expected basics nobody would switch for, and favors small new abilities worth showing. Many flop, and the hits get more effort.",
   "d": "Each Friday, publish one thing with its own headline: a feature, a tool or a new product. If you cannot write a post that makes a stranger click, pick another.",
   "l": "Captions had staff and over $100 million raised. Alone, every two weeks may be honest.",
   "q": "a marketable product is a product that you can show to users and the user might subscribe or pay for the app just for that"
@@ -203,7 +203,7 @@
   "w": "now",
   "t": "Have something working by 10% of the time you allowed",
   "i": "Linear sets a rough time budget and expects a usable rough version by the first tenth of it. That leaves the other 90% to repeat, polish or stop, so they barely estimate at all.",
-  "d": "For the next piece of work, write the total days, divide by ten, and put that date in the calendar for a rough working version. Then choose: polish, redo or drop.",
+  "d": "For your next project, count the days you’ve allowed. Mark the first tenth on your calendar as the deadline for a rough working version. Then polish, redo or drop it.",
   "l": "",
   "q": "by the time 10% of it has passed, you have a workable solution."
  },
@@ -217,7 +217,7 @@
   "t": "If a test needs over a month, skip it and ship",
   "i": "Verna’s rule: if you cannot collect enough visitors within a month, do not split-test. Release it, compare before and after at one day, 7 days and 28 days, and undo it if it got worse.",
   "d": "On your next page change, note the current numbers, ship it, and set three reminders for day 1, 7 and 28. Write in advance what would make you undo it.",
-  "l": "Before-and-after can be fooled by seasons or a busy week. Verna still wants tests on very busy pages and big bets.",
+  "l": "Seasons or a busy week can skew comparisons. Verna still wants tests on very busy pages and for big bets.",
   "q": "if we cannot collect the sample size in the month, we shouldn’t test it, period."
  },
  {
@@ -241,7 +241,7 @@
   "s": 5,
   "w": "now",
   "t": "Watch what the audience does, not what they tell you",
-  "i": "Six days before a semi-final, 50 people gave kind feedback on a speech. The video showed them checking phones and bags at the most emotional moment. The speech was thrown away, rebuilt from parts that had worked before, and won.",
+  "i": "Six days before a semifinal, 50 people gave kind feedback on a speech. The video showed them checking phones and bags at the most emotional moment. The speech was thrown away, rebuilt from parts that had worked before, and won.",
   "d": "Film people using your product or listening to your pitch, with their permission. Note the second they look away, and trust that over any compliment.",
   "l": "",
   "q": "I have 50 pieces of feedback, and all I’m getting is, “Good luck for the semi-finals. It’s going to go great. I thought it was good”"
@@ -254,8 +254,8 @@
   "s": 5,
   "w": "now",
   "t": "Automate a step only when the manual version breaks",
-  "i": "Uber onboarded drivers one at a time for up to two hours, then in small classes, then 20 to 30 with a video. Only when checking licences reached about a thousand a week did they build software for it.",
-  "d": "Write down the steps you do by hand for each order and count weekly volume. Try a template, then a batch, then a video before building any tool. Note what number would break it.",
+  "i": "Uber onboarded drivers one at a time for up to two hours, then in small classes, then 20 to 30 with a video. Only when checking licenses reached about a thousand a week did they build software for it.",
+  "d": "List the manual steps for each order and count weekly orders. Try a template, then a batch, then a video before building software. Note what volume would overwhelm you.",
   "l": "",
   "q": "we have reached the point where operational system improvements is no longer viable"
  },
@@ -346,7 +346,7 @@
   "w": "now",
   "t": "Turn each decision into a rule you never have to repeat",
   "i": "A good review ends with principles, not only an answer: who it is for, what you gave up, what risk is fine. Then the next similar choice needs no meeting.",
-  "d": "Each time you correct an AI tool or a freelancer this week, write the reason as a general rule. Add it to one short file that they read before every job.",
+  "d": "Each time you correct an AI tool or freelancer this week, write the reason as a rule. Keep those rules in one short file they read before every job.",
   "l": "",
   "q": "And then keeping it extremely short and pointed and then making sure you walk away with principles, not answers."
  },
@@ -384,8 +384,8 @@
   "s": 5,
   "w": "now",
   "t": "Look for proof that you are wrong, not a tick of approval",
-  "i": "Asking for a quick study at the end “to validate” is theatre, because it comes too late to change anything. Antin’s rule was that research should try to show where the plan is off base.",
-  "d": "Before the next page or product ships, ask three people, “What would stop you buying this?” Do it while you can still change it, and make one change from the answers.",
+  "i": "Asking for a quick study at the end “to validate” is theater, because it comes too late to change anything. Antin’s rule was that research should try to show where the plan is off base.",
+  "d": "Before shipping your next page or product, ask three people, “What would stop you buying this?” Leave time to make one change based on their answers.",
   "l": "",
   "q": "We don’t validate, we falsify. We are looking to be wrong."
  },
@@ -501,7 +501,7 @@
   "s": 5,
   "w": "now",
   "t": "Skip split tests until you have tens of thousands of users",
-  "i": "To spot a 5% lift on a shop’s sales rate you need about 200,000 users. Below tens of thousands the maths does not work for most measures, so test results will mostly mislead you.",
+  "i": "To spot a 5% lift on a shop’s sales rate you need about 200,000 users. Below tens of thousands the math does not work for most measures, so test results will mostly mislead you.",
   "d": "Stop planning split tests for your site or small client pages. Watch five people use the page instead, and make bold changes you can see without statistics.",
   "l": "",
   "q": "unless you have at least tens of thousands of users, the math, the statistics just don’t work out for most of the metrics that you’re interested in"
@@ -554,7 +554,7 @@
   "w": "now",
   "t": "Stand there with a promo code before you build the partnership",
   "i": "DoorDash built a full hotel room-service integration that flopped, because franchise owners did not care what head office agreed. One hotel with hand-run operations would have shown it.",
-  "d": "Before building for any partner, run it by hand at one place for a week, such as your product in one cafe with a paper code. Build only if codes come back.",
+  "d": "Before building for a partner, try it by hand in one place for a week. Offer your product in one cafe with a paper code. Build only if codes return.",
   "l": "",
   "q": "I should have just gone out and stood out front with a promo code, and handed it out in certain forums, and seen if that changed customer behavior"
  },
