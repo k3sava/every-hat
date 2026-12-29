@@ -1,5 +1,5 @@
 /* Every page as a string of HTML. The same functions build the finished files and run in the browser. */
-import { JOBS, JOB, STAGES, MOVES } from './topics.js?v=e66b1092';
+import { JOBS, JOB, STAGES, MOVES } from './topics.js?v=fe7f6b6e';
 
 export const cfg = { to: name => '#' + name };
 const to = n => cfg.to(n);
