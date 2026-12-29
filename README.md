@@ -1,4 +1,4 @@
-# every hat
+# wear any hat
 
 55 questions founders ask, answered, and 4,173 short lessons, all from 373 episodes of [Lenny's Podcast](https://www.lennysnewsletter.com/podcast), sorted by the fifteen jobs one founder does alone. Each job has a hat.
 
