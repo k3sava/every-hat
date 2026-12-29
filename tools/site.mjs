@@ -26,7 +26,9 @@ const cited = new Set(Q.flatMap(q => q.l)), listed = c => c.s === 5 || cited.has
 /* ---- one page ---- */
 const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'), plain = h => String(h).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 const cut = (s, n = 158) => { s = plain(s); if (s.length <= n) return s; const k = s.slice(0, n), stop = k.lastIndexOf('. '); return stop > 70 ? k.slice(0, stop + 1) : k.slice(0, k.lastIndexOf(' ')).replace(/[,;:]$/, '') + '…'; };
-const tpl = fs.readFileSync(S + 'index.html', 'utf8').replace(/<meta name="claude:search"[^>]*>\n/, '').replace('href="fonts/', `href="${base}fonts/`).replace('href="style.css"', `href="${base}style.css"`).replace('src="main.js"', `src="${base}main.js"`);
+/** One stamp for the code, the styles and the data, so a browser never mixes yesterday's file with today's. */
+const FILES = ['style.css', 'ask.css', 'main.js', 'views.js', 'topics.js', 'hats.js', 'pen.js', 'stage.js'], stamp = createHash('sha1').update(FILES.map(f => fs.readFileSync(S + f)).join('') + fs.readdirSync(S + 'data').sort().map(f => fs.readFileSync(S + 'data/' + f)).join('')).digest('hex').slice(0, 8);
+const tpl = fs.readFileSync(S + 'index.html', 'utf8').replace(/<meta name="claude:search"[^>]*>\n/, '').replace('href="fonts/', `href="${base}fonts/`).replace('href="style.css"', `href="${base}style.css?v=${stamp}"`).replace('src="main.js"', `src="${base}main.js?v=${stamp}"`);
 const was = fs.existsSync(DATES) ? JSON.parse(fs.readFileSync(DATES, 'utf8')) : {}, dates = {}, urls = [], seen = { title: {}, about: {} };
 const org = { '@type': 'Organization', '@id': full('') + '#site', name: SITE, url: full('') };
 const trail = (...a) => ({ '@type': 'BreadcrumbList', itemListElement: [['', 'Home'], ...a].map(([n, name], i, x) => ({ '@type': 'ListItem', position: i + 1, name, ...(i < x.length - 1 ? { item: full(n) } : {}) })) });
@@ -37,7 +39,7 @@ function put(name, make, about, { list = true, ld = () => [], crumb } = {}) {
   const at = path.join(O, url(name).slice(base.length)), title = `${v.title} · ${SITE}`; about = cut(about); fs.mkdirSync(at, { recursive: true });
   const graph = [...ld({ date, title: plain(v.title), about }), ...(crumb ? [trail(...crumb)] : [])];
   const head = `<meta name="description" content="${attr(about)}">\n<link rel="canonical" href="${full(name)}">${list ? '' : '\n<meta name="robots" content="noindex,follow">'}\n<meta property="og:type" content="${name ? 'article' : 'website'}">\n<meta property="og:site_name" content="${SITE}">\n<meta property="og:url" content="${full(name)}">\n<meta property="og:title" content="${attr(name ? v.title : 'You’re wearing every hat')}">\n<meta property="og:description" content="${attr(about)}">\n<meta property="og:image" content="${origin}${base}share.png">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="icon" href="${base}icon.svg">${graph.length ? `\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>` : ''}`;
-  const h = tpl.replace('<html lang="en">', `<html lang="en" data-base="${base}">`).replace(/<title>.*?<\/title>/, () => `<title>${attr(title)}</title>`).replace(/<meta name="description"[^>]*>/, () => head)
+  const h = tpl.replace('<html lang="en">', `<html lang="en" data-base="${base}" data-v="${stamp}">`).replace(/<title>.*?<\/title>/, () => `<title>${attr(title)}</title>`).replace(/<meta name="description"[^>]*>/, () => head)
     .replace('<!--shell-->', () => shell(url, ` data-on="${v.on}" data-ground="${v.ground || ''}">${v.html}`));
   fs.writeFileSync(path.join(at, 'index.html'), h);
   if (list) { urls.push([full(name), date]); for (const [k, x] of [['title', title], ['about', about]]) (seen[k][x] ||= []).push(name || 'home'); }
@@ -62,7 +64,7 @@ for (const j of JOBS) L[j.id].forEach((c, k) => { const X = L[j.id], near = by[c
 put('404', V.lost(), 'That page isn’t here.', { list: false }); fs.copyFileSync(path.join(O, '404/index.html'), O + '404.html');
 
 /* ---- everything the pages load ---- */
-for (const f of ['style.css', 'main.js', 'views.js', 'topics.js', 'hats.js', 'pen.js', 'stage.js', 'icon.svg', 'share.png']) if (fs.existsSync(S + f)) fs.copyFileSync(S + f, O + f);
+for (const f of ['style.css', 'main.js', 'views.js', 'topics.js', 'hats.js', 'pen.js', 'stage.js', 'icon.svg', 'share.png']) f.endsWith('.js') ? fs.writeFileSync(O + f, fs.readFileSync(S + f, 'utf8').replace(/(from '\.\/\w+\.js)'/g, `$1?v=${stamp}'`)) : fs.copyFileSync(S + f, O + f);
 fs.appendFileSync(O + 'style.css', '\n' + fs.readFileSync(S + 'ask.css', 'utf8'));
 for (const d of ['data', 'fonts']) fs.cpSync(S + d, O + d, { recursive: true });
 fs.writeFileSync(O + 'data/questions.json', JSON.stringify(Q));

@@ -11,7 +11,7 @@ const here = () => base ? location.pathname.slice(base.length).replace(/\/$/, ''
 
 /* ---- what the pages are made of, fetched once ---- */
 const shelf = {};
-const get = f => shelf[f] ||= fetch((base || '') + 'data/' + f + '.json').then(r => { if (!r.ok) throw Error(f); return r.json(); }).catch(e => { delete shelf[f]; throw e; });
+const get = f => shelf[f] ||= fetch((base || '') + 'data/' + f + '.json' + (root.dataset.v ? '?v=' + root.dataset.v : '')).then(r => { if (!r.ok) throw Error(f); return r.json(); }).catch(e => { delete shelf[f]; throw e; });
 const lessons = j => get('lessons-' + j);
 const ask = () => get('questions').catch(() => []);
 async function build(name) {
