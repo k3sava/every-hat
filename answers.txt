@@ -10,9 +10,9 @@ https://k3sava.github.io/every-hat/q/idea-worth-building/
 Try to sell it before you build it. If a few strangers hand over money, a login or a file for a rough version, build. If they only say nice things, don’t.
 
 Do this
-1. Write one page that makes the promise and names the price, then show it to five likely buyers and ask for a pre-order.
+1. Put the promise and price on one page. Show it to five likely buyers and ask for a pre-order.
 2. Do the job by hand for the first people who say yes, and note every step that breaks.
-3. Set a five-day limit: a rough working version by day four, five target people using it on day five.
+3. Give the test a five-day limit. Have a rough version ready by day four. Watch five likely buyers use it on day five.
 
 Who says so
 - A team planned three years and $18 million of work on more efficient data center equipment. Buyers shown only a brochure laughed, because someone else pays the running costs.
@@ -73,13 +73,13 @@ Where guests disagree
 Matt MacInnis says no amount of marketing makes people want something. Krithika Shankarraman says plenty of interest with few sales can mean you’re explaining it badly. Rewrite the explanation once before you give up on the product.
 
 Watch out
-With ten replies the score is a hint, not a measurement. It also suits one-off purchases badly.
+With ten replies, treat the score as a hint. The question also tells you little about one-off purchases.
 
 ============================================================
 How do I get my first ten customers?
 https://k3sava.github.io/every-hat/q/first-customers/
 
-By hand. Write to people you chose one by one, do the work for them yourself, and expect most messages to get no answer.
+Get your first ten customers by hand. Write to people you chose one by one, do the work for them yourself, and expect most messages to get no answer.
 
 Do this
 1. Write down ten buyers’ names, the message you’ll send and the price before you build more.
@@ -87,7 +87,7 @@ Do this
 3. On sales calls, pitch in batches of ten. Between batches, fix the one question you fumbled.
 
 Who says so
-- Serrano sends 150 to 250 personal messages to find five or six people, and that is with paid work on offer.
+- Serrano sends 150 to 250 personal messages to find five or six people, even when offering paid work.
   Hector Serrano, Nov 2026, at 31:47 (https://k3sava.github.io/every-hat/l/c0018/)
 - Companies buy services all the time, while new software scares them. Sell it as done-for-you first, then hand over the tool.
   Jen Abel, Nov 2025, at 40:13 (https://k3sava.github.io/every-hat/l/c0845/)
@@ -101,12 +101,12 @@ Your first customers can pull you off course. Before you say yes to a request, a
 How do I write a cold email that gets a reply?
 https://k3sava.github.io/every-hat/q/cold-email/
 
-Two or three lines about one thing you noticed about them, then a small ask. If the opening would fit 100 other people, delete it.
+Write two or three lines about one thing you noticed about them, then make a small ask. If the opening would fit 100 other people, delete it.
 
 Do this
 1. Replace your first line with something only this person would recognise.
 2. Test three subject lines on 60 people. Name a different painful job in each, and keep the email the same.
-3. Plan three follow-ups now, before you send the first one. Stop sooner if they ask.
+3. Plan three follow-ups before you send the first email. Stop sooner if the recipient asks.
 
 Who says so
 - A client’s AI outreach had the right name, link and facts. “Given your background” still marked it as mass mail.
@@ -120,7 +120,7 @@ Where guests disagree
 Rob Snyder opens with an odd true fact about the sender. Hector Serrano opens by praising the other person’s work. Neither starts with the pitch.
 
 Watch out
-Most cold emails fail even when they’re good. Try to find someone who can introduce you first, because someone who has ignored you once finds it easier to ignore you again.
+Look for someone who can introduce you first. Even good cold emails often go unanswered. Once someone has ignored you, it’s easier to do it again.
 
 ============================================================
 What do I do when a prospect goes quiet?
@@ -130,8 +130,8 @@ Give them an easy way to say no. Quote back what they told you mattered, ask if 
 
 Do this
 1. Send this today: “I sense this may not be the right time. Did I misread that?”
-2. Work out if they don’t see the problem or fear the choice. Show the first group what waiting costs, and offer the second a safer start.
-3. From now on, book the next call before this one ends.
+2. Ask what’s holding the buyer back. If they see no problem, show what waiting costs. If they fear a mistake, offer a safer start.
+3. Book the next call before this one ends.
 
 Who says so
 - Of deals lost to no decision, 56% of buyers wanted to buy but froze. The other 44% preferred what they already had.
@@ -148,11 +148,11 @@ Don’t add a deadline or a discount to a nervous buyer. They fear being blamed 
 Which marketing channel should I start with?
 https://k3sava.github.io/every-hat/q/which-marketing-channel/
 
-Start with one: the place your last few customers came from. If you have no customers yet, talk to people directly and leave ads and search for later.
+Focus on one channel. Start where your last few customers found you. If you have no customers yet, speak to likely buyers directly. Ads and search can wait.
 
 Do this
-1. Count where your last ten orders and last five leads came from. Put this month’s hours into the top one.
-2. If it’s a place you can post, and your buyers read it, post twice a week for four weeks: one number, one mistake, one lesson.
+1. Trace your last ten orders and last five leads to their sources. Give this month’s time to the channel that brought in the most.
+2. If buyers read posts there, publish twice a week for four weeks. Share one number, one mistake and one lesson.
 3. If nobody responds after a month, change the channel, not only the wording.
 
 Who says so
@@ -183,13 +183,13 @@ Do this
 Who says so
 - If ten people describe you ten ways, the problem is your positioning, and no logo fixes that.
   Arielle Jackson, Aug 2022, at 51:23 (https://k3sava.github.io/every-hat/l/c3892/)
-- People explain a confusing document clearly in one breath when you ask what it means. That spoken line is the text.
+- Ask someone to explain a confusing document aloud. The sentence they say in one breath can become the opening line.
   Maggie Crowley, Nov 2023, at 12:10 (https://k3sava.github.io/every-hat/l/c2745/)
 - What you find coolest about your product is usually not what customers care about.
   Georgiana Laudi, Sep 2022, at 52:06 (https://k3sava.github.io/every-hat/l/c3803/)
 
 Watch out
-A clear description and a good name are two jobs. David Placek warns that a name which only describes what you do disappears among its rivals.
+Treat the description and the name as separate jobs. David Placek warns that a purely descriptive name blends in with rivals.
 
 ============================================================
 How do I write a landing page that works?
@@ -198,7 +198,7 @@ https://k3sava.github.io/every-hat/q/landing-page/
 Make the headline and the button make sense on their own, on a phone. Take the words from what customers told you, not from a famous company’s page.
 
 Do this
-1. Ask five buyers what they get from you, then why that matters to them. Try the second answer as your headline, word for word.
+1. Ask five buyers what they get from you. Ask why it matters. Try their second answer as your headline, word for word.
 2. Open the page on your phone and cover everything but the headline and the button. If those two don’t make sense together, rewrite both.
 3. Turn the five questions buyers keep asking into answers on the page.
 
@@ -220,14 +220,14 @@ https://k3sava.github.io/every-hat/q/customers-leaving/
 Find out why the last five left and fix only that. Often it’s something dull, like a failed card or no way to pause, or they were the wrong customers to begin with.
 
 Do this
-1. Ask your last five leavers why. If the reason is temporary, offer “pause for a month” beside “cancel”.
+1. Ask your last five customers why they left. If they needed a break, put an option to pause for a month beside the cancel button.
 2. Set up automatic emails for expiring and failed cards.
 3. List who stays longest and what they share. Aim your selling at people like them.
 
 Who says so
 - Failed cards, plan length and clumsy cancelling cause about 25 to 40% of lost subscribers once a product works, by Campbell’s count.
   Patrick Campbell, Feb 2023, at 24:38 (https://k3sava.github.io/every-hat/l/c3432/)
-- A beer subscription’s customers were cancelling because they still had too much beer. A pause button cut the losses.
+- Beer subscribers cancelled because they still had too much beer. A pause button helped keep them.
   Crystal Widjaja, Jul 2022, at 38:58 (https://k3sava.github.io/every-hat/l/c3939/)
 - Add 100 customers a month and lose 5% each month, and you can never pass 2,000.
   Jason Cohen, Jan 2026, at 16:10 (https://k3sava.github.io/every-hat/l/c0668/)
@@ -242,12 +242,12 @@ Don’t hide the cancel button. Jason Lemkin says tricks and price rises you hav
 How do I get new users to stick around?
 https://k3sava.github.io/every-hat/q/new-users-stick/
 
-Get them to one small win in the first few minutes. Find the first thing that made your keenest users stay, and clear everything else out of the way.
+Find the first useful result that brought your keenest users back. Help new users reach it in their first few minutes.
 
 Do this
-1. Sit with your next ten new users on a five-minute call. Let them drive, and note what each one tries first.
+1. Join your next ten new users for a five-minute call each. Let them use the product while you note what they try first.
 2. Replace the empty first screen with one easy step that takes five seconds.
-3. Take any upsell out of your first message. Put the step to a first good result there instead.
+3. Use your first message to show how to get a useful result. Save the sales offer for later.
 
 Who says so
 - New Canva users froze at an empty page. Told to search for a monkey and drag it in, they had a design a few steps later.
@@ -292,11 +292,11 @@ People stay silent about help they’re embarrassed to need. Give them a result 
 How much should I charge?
 https://k3sava.github.io/every-hat/q/what-to-charge/
 
-Start from what the result is worth to the buyer, or what they’d spend without you. Your hours and costs are your problem, not theirs.
+Charge for what the result is worth to the buyer, or what they’d spend to get it without you. Your hours and costs are your problem, not theirs.
 
 Do this
 1. Ask ten prospects which price feels acceptable, which feels expensive and which feels absurd. Look for the number where many switch from acceptable to expensive.
-2. Quote against the cost of doing it another way, such as the hire they’d need, and say so out loud.
+2. Explain your price against the cost of an alternative, such as hiring someone to do the work.
 3. Once customers like you, raise the price once a year, starting with new customers.
 
 Who says so
@@ -308,7 +308,7 @@ Who says so
   Patrick Campbell, Feb 2023, at 20:47 (https://k3sava.github.io/every-hat/l/c3430/)
 
 Where guests disagree
-Madhavan Ramanujam and Julia Schottenstein ask buyers about prices. Karri Saarinen let beta users choose their own, and got confidence that people would pay but not a price.
+Madhavan Ramanujam and Julia Schottenstein ask buyers about specific prices. Karri Saarinen let beta users choose their own. That showed people would pay but left the price open.
 
 Watch out
 Your first price becomes the ceiling. If you give an early discount, write the full price beside it.
@@ -317,12 +317,12 @@ Your first price becomes the ceiling. If you give an early discount, write the f
 How do I decide what to build next?
 https://k3sava.github.io/every-hat/q/what-to-build-next/
 
-Build what several real customers ask for while they watch you make it. Halve the list, halve it again, and finish what’s left properly.
+Show customers work in progress. Build what several ask for. Halve your list, then halve it again so you can finish what’s left.
 
 Do this
 1. Show eight customers rough work for 15 minutes a week. Build only what several of them want.
 2. Write the launch headline and three messages first. Drop any feature that supports none of them.
-3. Plan features for 90 days. After that, write down only the problems.
+3. Plan features for 90 days. Beyond that, list just the problems customers need to solve.
 
 Who says so
 - Every Gong team shows weekly progress to about 12 customers. Requests start repeating at seven to nine people, and Gong says over 95% of what it builds gets heavy use.
@@ -342,12 +342,12 @@ Customers who help you build may love it and still not pay. Ask for money before
 What should a simple strategy say?
 https://k3sava.github.io/every-hat/q/simple-strategy/
 
-One page: the problem holding you back, the few things you’ll do about it, and what you won’t do. If nobody sensible could disagree with it, it isn’t a strategy.
+Use one page to name the problem holding you back. Set out the few things you’ll do about it and the work you’ll turn down. Make a choice someone could reasonably disagree with.
 
 Do this
 1. Finish this sentence three ways: “We don’t have enough clients because…”. Check which one your last ten leads support.
 2. Write three to five actions for the next six months. Delete every line that is a goal.
-3. Add three “we will not” lines, and read them before you accept new work.
+3. List three things you’ll turn down. Check the list before accepting new work.
 
 Who says so
 - Rumelt now tells people to drop the word strategy and write an action agenda. Mission and vision don’t have to come first.
@@ -392,10 +392,10 @@ Look outside screens too, or you’ll copy everyone else.
 When is my work good enough to ship?
 https://k3sava.github.io/every-hat/q/good-enough-to-ship/
 
-When it does what you said it would for the person you named. Write down what done means before you start, then ship when every line is true.
+Ship it when it does what you said it would for the person you named. Write down what done means before you start, then stop when every line is true.
 
 Do this
-1. Write five lines that mean done. New wishes go into the next version’s list.
+1. Write five conditions the product must meet. Save new requests for the next version.
 2. Split the list in two: things that stop someone reaching the result, and things they might ask for later. Fix only the first.
 3. Put it on a hidden link by day three and send it to two people, marked “not finished”.
 
@@ -420,7 +420,7 @@ https://k3sava.github.io/every-hat/q/ai-design-not-generic/
 Give it something of your own to start from, and ban the obvious. Left alone, AI heads for the average.
 
 Do this
-1. Name the three most common looks for that kind of page and forbid them before you ask for four directions.
+1. List the three designs you see most often on similar pages. Rule them out and ask for four alternatives.
 2. Start from your own drawings, photos or patterns, and let AI only build it.
 3. Name a documented design system, such as a transit map, and have the AI list its rules before it draws. Don’t sell a copy of a company’s own look.
 
@@ -444,7 +444,7 @@ Yes, if you plan before it codes and keep it away from the risky parts. Use esta
 Do this
 1. Start with “do not write code yet”. Have it ask you questions and explain the plan until you could explain it to a customer.
 2. Keep four short files: why and for whom, the build order, the design rules and user steps, and a task list.
-3. Before it changes stored data on a live site, export a backup and try the change on a copy.
+3. Back up live data before the AI changes it. Try the change on a copy first.
 
 Who says so
 - Cherny opens about 80% of tasks with one added sentence: do not write code yet.
@@ -467,8 +467,8 @@ https://k3sava.github.io/every-hat/q/better-ai-results/
 Show it good examples instead of writing longer instructions, and give it the facts it can’t guess. Then keep a few test requests, so you know if a change helped.
 
 Do this
-1. Save your three best pieces as “request, good answer” pairs. Paste them above every new request of that kind.
-2. Keep one file of voice, past choices and corrections for the AI to read every time.
+1. Pair your three best answers with the requests that produced them. Paste the pairs above each new request of that kind.
+2. Keep your writing style, past decisions and corrections in one file. Have the AI read it each time.
 3. Save five real requests and what a good answer looks like. Rerun them whenever the prompt or the model changes.
 
 Who says so
@@ -486,7 +486,7 @@ After a bad mistake, fix the instructions as well as the mistake. Keep a new rul
 How do I check work that AI made?
 https://k3sava.github.io/every-hat/q/check-ai-work/
 
-Check every step it took, not only the end. Test hard where a mistake would hurt someone, and have a person look last.
+Check the steps the AI took to reach its answer. Test most carefully where mistakes could hurt someone. Have a person make the final check.
 
 Do this
 1. Write five plain sentences that must always be true, such as “the order button opens checkout with the right item”. Turn them into checks that run before you publish.
@@ -505,16 +505,16 @@ Where guests disagree
 Chip Huyen describes the trade-off: test hard where many people use it, where failure hurts or where quality is the pitch, because the same effort could ship something new. Huyen also warns that an app with no clear measure can do something very dumb. Howie Liu plays with a new idea first and writes tests second.
 
 Watch out
-Never let a machine’s “looks fine” stand for facts, money or personal data. Recount those yourself.
+Check facts, money and personal data yourself.
 
 ============================================================
 What should I let an AI agent touch?
 https://k3sava.github.io/every-hat/q/ai-agent-access/
 
-Only what its one job needs. Never give one agent private data, messages from strangers and a way to send things out, all at once.
+Give each AI agent just enough access for one job. An agent that reads private data and messages from strangers should need your approval to send anything out.
 
 Do this
-1. List your agents and tick which of those three each one has. Where one has all three, take one away, usually sending without your approval.
+1. For each agent, list its access to private data, incoming messages and sending tools. If it has all three, remove one. Start with permission to send without your approval.
 2. Let agents write drafts and keep the sending for yourself. Set that in the tool’s settings, not in the prompt.
 3. Give each agent its own login with the least access possible, and run it on a copy with test keys.
 
@@ -533,11 +533,11 @@ An assistant that always asks first may one day not ask. Dan Shipper’s once se
 What is prompt injection, and how do I avoid it?
 https://k3sava.github.io/every-hat/q/prompt-injection/
 
-It’s when text that your AI reads, in an email or on a web page, gives it orders and it obeys. You can’t stop it by asking the AI to be careful, so limit what it can do.
+Prompt injection is when an AI follows instructions hidden in something it reads, such as an email or a web page. You can’t stop it by asking the AI to be careful, so limit what it can reach and send.
 
 Do this
 1. Tell each agent the one place it may take orders from. Then email it a fake order as a test.
-2. Cut what each agent can reach down to a single job.
+2. Limit each agent’s access to what its single job needs.
 3. Let only your strongest model read mail or web pages, and never let that one send files or money without your yes.
 
 Who says so
@@ -558,10 +558,10 @@ Simon Willison has predicted a disaster every six months for three years, and it
 What will clients ask about security and AI?
 https://k3sava.github.io/every-hat/q/client-security-questions/
 
-Which AI you use, whether their data trains it, who can see it and who answers for mistakes. Write half a page now and send it before they ask.
+Clients will ask which AI you use, whether their data trains it, who can see it and who answers for mistakes. Write half a page now and send it before they ask.
 
 Do this
-1. Write “how we use AI and your data”: which models, what is sent, what is kept, and whether anything trains on it. Check your suppliers’ settings first.
+1. Check your suppliers’ settings. Tell clients which models you use, what data you send, what gets kept and whether their data trains a model.
 2. Say plainly which security certificates you don’t have yet.
 3. Add five lines on what AI does, what a person checks, and that you answer for every word.
 
@@ -574,7 +574,7 @@ Who says so
   Molly Graham, Sep 2026, at 1:21:57 (https://k3sava.github.io/every-hat/l/c0284/)
 
 Watch out
-“Not yet” has a ceiling. Linear couldn’t serve Fortune 500 firms at that point.
+Some clients need the audit before they can buy. Linear couldn’t serve Fortune 500 firms at the time.
 
 ============================================================
 What do I do first when everything is my job?
@@ -585,7 +585,7 @@ Pick the one thing each project must do well this month, and let the rest be rou
 Do this
 1. Empty your head into one note tonight. Each morning, copy only three things onto a card.
 2. For the slowest project, write how you’d finish it by tomorrow. Do the two steps that everything else depends on.
-3. Name the one thing that must work this month. Every other flaw waits on a list.
+3. Name the one thing that must work this month. List the flaws that can wait.
 
 Who says so
 - Long, elaborate task systems failed for Nickels. Three important tasks and a backlog get you most of the way.
@@ -596,7 +596,7 @@ Who says so
   Tim Holley, Sep 2023, at 1:03:11 (https://k3sava.github.io/every-hat/l/c2953/)
 
 Watch out
-Don’t let new things take the whole week. Spend an hour a week on how your live products are doing. Ian McAllister says that also shows you what to build next.
+Spend an hour a week checking how your live products are doing. Ian McAllister says that can show you what to build next.
 
 ============================================================
 Why do my projects run late, and what helps?
@@ -618,7 +618,7 @@ Who says so
   Janna Bastow, Oct 2022, at 25:08 (https://k3sava.github.io/every-hat/l/c3754/)
 
 Where guests disagree
-Laura Modi makes up a deadline and treats it as real, to create momentum. Nan Yu warns that too many of those stop working. One at a time does both.
+Laura Modi sets a deadline to get work moving. Nan Yu warns that deadlines lose their force when there are too many. Keep one at a time.
 
 Watch out
 Before you blame the plan, check that you carried it out. Naomi Gleit’s guess is that 80% of stuck projects have a people or process problem.
@@ -627,7 +627,7 @@ Before you blame the plan, check that you carried it out. Naomi Gleit’s guess 
 Which numbers should I track?
 https://k3sava.github.io/every-hat/q/numbers-to-track/
 
-Two to start with: one for the value customers get, one for the money that comes back. Drop any number that wouldn’t change a decision.
+Start with two numbers. Track one measure of the value customers get and one of the money coming back. Drop any measure that wouldn’t change a decision.
 
 Do this
 1. Pick one of each. For client work, that could be pages live and working, plus revenue.
@@ -660,7 +660,7 @@ Do this
 3. At your next kickoff, ask for honesty both ways: “tell me the moment something feels off, and may I do the same?”
 
 Who says so
-- People get defensive when they hear a judgement on who they are, and then nobody discusses the actual problem.
+- People get defensive when they hear a judgment on who they are, and then nobody discusses the actual problem.
   Dr. Becky Kennedy, Feb 2026, at 19:42 (https://k3sava.github.io/every-hat/l/c0647/)
 - Agreed on day one, feedback is a shared deal. Asked for after a mistake, it’s an attack.
   Julie Zhuo, Sep 2025, at 1:01:18 (https://k3sava.github.io/every-hat/l/c0967/)
@@ -677,12 +677,12 @@ https://k3sava.github.io/every-hat/q/say-no/
 Say what it would cost and let them choose. “I can do that, and the landing page moves to Friday. Which should come first?”
 
 Do this
-1. Reply with three options, what each one delays, and the one you suggest.
+1. Give three options. Say what each would delay and which you recommend.
 2. On Monday, show your biggest client how this month’s time is spent and what won’t fit. Ask them to rank it.
 3. If it has to be a plain no, do them one visible favour first. Then give the reason and an alternative that works.
 
 Who says so
-- A designer Kao worked with never refused. The designer said yes, named what would slip, and people usually chose the original work.
+- A designer Kao worked with agreed to requests and named the work that would slip. People usually chose the original work.
   Wes Kao, Aug 2022, at 47:16 (https://k3sava.github.io/every-hat/l/c3880/)
 - Eyal calls “learn to say no” bad advice for anyone who can be fired. Ten minutes with your calendar does it instead.
   Nir Eyal, Dec 2023, at 1:06:40 (https://k3sava.github.io/every-hat/l/c2591/)
@@ -696,12 +696,12 @@ Hear a lukewarm yes as a no. “Should be fine” often becomes a missed date, s
 When should I hire my first person?
 https://k3sava.github.io/every-hat/q/first-hire/
 
-When the work is still too much after you’ve cut it, automated it and closed enough sales to pay for it. Start with a narrow contractor, not an employee.
+Hire when the work is still too much after you’ve cut it, automated it and closed enough sales to pay for it. Start with a contractor for one narrow job, not an employee.
 
 Do this
-1. Count the days your work promises this quarter against the days you have. Hire only for what is still over after two quarters.
+1. Compare the days you’ve promised this quarter with the days available. Consider hiring if the gap persists after two quarters.
 2. Spend a week trying to automate the job. Hire only for the part that fails.
-3. Give one task you dread to a freelancer who enjoys it, with examples and a clear finish line.
+3. Give one task you dread to a freelancer who enjoys it. Show examples and agree on what counts as finished.
 
 Who says so
 - One overloaded quarter means cut something. Two in a row, with the cuts already made, starts the hiring conversation.
@@ -722,7 +722,7 @@ Practise out loud, a little every day, and learn the points instead of the scrip
 
 Do this
 1. Say your talk in three minutes, then two, one and 30 seconds. Then build it back up.
-2. Learn the joins between sections, because people forget what comes next, not the section itself.
+2. Practise the transitions. It’s easy to remember a section and forget which one comes next.
 3. Speak for one minute a day for a week, first alone, then to one friendly person.
 
 Who says so
@@ -730,7 +730,7 @@ Who says so
   Paul Adams, Oct 2023, at 5:14 (https://k3sava.github.io/every-hat/l/c2786/)
 - Cain lost five pounds before every speech. A class that began with standing up, saying your name and sitting down shrank the fear.
   Susan Cain, Mar 2025, at 15:49 (https://k3sava.github.io/every-hat/l/c1440/)
-- Prohovnik welcomes the adrenaline, and runs through final notes at least ten times.
+- Prohovnik welcomes the adrenaline and rehearses the final notes at least ten times.
   Maya Prohovnik, Sep 2023, at 56:18 (https://k3sava.github.io/every-hat/l/c2877/)
 
 Where guests disagree
@@ -743,7 +743,7 @@ Prepare one line for the moment you go blank.
 How do I write so busy people read it?
 https://k3sava.github.io/every-hat/q/writing-people-read/
 
-Put the point in the first three sentences, in words you’d say out loud. Then cut everything that leads to no action.
+Put your point in the first three sentences. Use words you’d say aloud. Cut anything that doesn’t help the reader act.
 
 Do this
 1. Say it aloud to a friend in one breath, then write down exactly that.
@@ -765,12 +765,12 @@ Where your own judgment matters, write three rough sentences before you open AI.
 How do I tell a story that sells the idea?
 https://k3sava.github.io/every-hat/q/tell-a-story/
 
-Find the moment someone changed their mind, and open with the opposite of it. Everything that doesn’t lead to that moment goes.
+Find the moment someone changed their mind. Open with what they believed before. Keep the details that lead to the change.
 
 Do this
 1. Write the change in one sentence, then write its opposite as your opening.
 2. Start with a place and an action, such as “I’m in the kitchen”. Cut the greeting and the background.
-3. Pair each pain with its fix and its proof, one round at a time.
+3. Follow each problem with its fix and the evidence that it works.
 
 Who says so
 - A story is one short moment when you stopped thinking one thing and began thinking another. The rest is background.
@@ -790,11 +790,11 @@ It takes work. Petra Wille allows an hour or two a day for two weeks.
 How do I avoid burnout when I work alone?
 https://k3sava.github.io/every-hat/q/avoid-burnout/
 
-Watch for dull, chaotic or pointless work as closely as long hours. Drop what drains you and moves nothing, and act on the first small signs.
+Watch for work that feels dull, chaotic or pointless, even when your hours are manageable. Act on early signs of strain. Drop work that drains you and goes nowhere.
 
 Do this
 1. For two weeks, colour each block of work right after it ends: green gave energy, yellow neutral, red drained.
-2. Stop, finish or hand off the project with the most effort and the least movement.
+2. Find the project taking the most effort for the least progress. Stop it, finish it or hand it over.
 3. Each Sunday, score your sleep, your temper and how well you switch off. After two weeks of falling scores, cancel one commitment.
 
 Who says so
@@ -834,16 +834,16 @@ Where guests disagree
 Joe Hudson tries a new reply to the voice each day. John Mark Nickels doesn’t argue with it at all and just notices it. Try both for a week and keep the one that helps.
 
 Watch out
-Some of the doubt comes from other people’s bias, and that isn’t yours to fix inside your head. Fear that never lets up deserves a professional.
+Other people’s bias can feed self-doubt. You can’t fix their bias by changing how you think. If fear never lets up, seek professional help.
 
 ============================================================
 How do I find time for deep work?
 https://k3sava.github.io/every-hat/q/time-to-focus/
 
-Put it on a calendar before anything else, and guard about two hours in your best part of the day. Give messages two fixed slots.
+Reserve about two hours a day for focused work, at the time you’re at your best. Put it on your calendar before anything else, and give messages two fixed slots.
 
 Do this
-1. On Sunday, spend ten minutes blocking the week by kind of work. What doesn’t fit is “not this week”.
+1. On Sunday, spend ten minutes reserving time for each kind of work. Defer what won’t fit this week.
 2. Do your thinking before the first message slot, and open nothing until it ends.
 3. Name exactly what you’ll make in that time, or a new request will fill it.
 
@@ -862,11 +862,11 @@ Your calendar is what you planned, not what you did. Log your switches for five 
 How do I stand out when applying for a job?
 https://k3sava.github.io/every-hat/q/stand-out-for-a-job/
 
-Go to the person who’d be your boss, and show something you made that fits their problem. An unusual career often gets filtered out before that person sees it.
+Show the hiring manager something you made that solves a problem they face. Going directly to them can help if your career path looks unusual on paper.
 
 Do this
 1. Send the hiring manager a short note with one thing you built.
-2. Put five small projects on one page: the problem, what you made, what you learned.
+2. Put five small projects on one page. For each, show the problem, what you made and what you learned.
 3. After a couple of interviews, draft the role’s first-year goals and talk the manager through them live.
 
 Who says so
@@ -887,7 +887,7 @@ https://k3sava.github.io/every-hat/q/negotiate-salary/
 First agree on what you need to do the job well. Then ask “are you open to…” with a number.
 
 Do this
-1. Write down three things you need to hit the goals, then your number. Raise them in that order.
+1. List three things you need to meet the goals. Discuss those before you name your figure.
 2. Answer an opening offer with one specific counter: a different price, scope or date, and why it works for them too.
 3. Before you accept, ask someone who worked for the boss if they’d do it again.
 
@@ -909,10 +909,10 @@ Don’t resign before you have a signed offer.
 How do I get promoted?
 https://k3sava.github.io/every-hat/q/get-promoted/
 
-Do work that the people at the top already care about, and make sure they can see it. Find someone senior who’ll hand you bigger problems, not only advice.
+Choose work that matters to senior people and show them the result. Look for someone who trusts you with a bigger problem.
 
 Do this
-1. Learn the top five company goals. Move one of your projects next to them, and send the result to the person who owns that goal.
+1. Find the company’s top five goals. Choose one your project can help meet. Send the result to the person responsible for that goal.
 2. Write three lines on something you finished: the problem, what changed, and what others can copy.
 3. Send your boss a short note every Friday: your priorities, where you’re stuck, and what’s on your mind.
 
@@ -931,12 +931,12 @@ The next title isn’t always the best step. Nikhyl Singhal tells people to acce
 Will AI take my job?
 https://k3sava.github.io/every-hat/q/will-ai-take-my-job/
 
-Nobody knows, and the guests don’t agree. The safest bet is work that has no ceiling on quality and needs a person to judge it.
+Nobody knows if AI will take your job, and the guests don’t agree. The safest bet is work that can always be done better and needs a person to judge it.
 
 Do this
 1. Give AI one full day of your real work, and write down where it needed your judgment.
 2. Mark each thing you do as capped or open-ended. Lead with one where better work clearly pays more.
-3. Split your week into “a machine can check it” and “only people can judge it”. Hand over the first list, and build your name on the second.
+3. Sort your work by who can check the result. Hand over the tasks a machine can check. Build your reputation on the work that needs human judgment.
 
 Who says so
 - Evans calls scores of how much of a job AI will take nonsense. In 1997, taxis looked safe from the internet and newspapers looked like winners. Both guesses were wrong.
@@ -956,11 +956,11 @@ Several of these guests sell AI. And Benedict Evans says entry-level professiona
 Which skills will still matter with AI?
 https://k3sava.github.io/every-hat/q/skills-that-matter/
 
-Judgment: knowing what is worth making and what is good. AI lifts your weak skills to decent, so spend your time on the one or two where only excellent will do.
+Judgment will matter most: knowing what is worth making and what is good. AI lifts your weak skills to decent, so spend your time on the one or two where only excellent will do.
 
 Do this
-1. List your jobs and mark where decent is enough. Hand those to AI, and give your best hours to two.
-2. Show your choices, not only your output: three versions, which two you killed, and why.
+1. List the jobs where decent work is enough. Give those to AI. Pick two that need your best work and protect time for them.
+2. Show three versions of a piece of work. Explain which two you rejected and why.
 3. Before you ask for thirty options, write three rules that would make you reject one.
 
 Who says so
@@ -981,7 +981,7 @@ These are opinions, and they date fast. Check the date beside each one.
 Can one person run a company with AI agents?
 https://k3sava.github.io/every-hat/q/one-person-company/
 
-A small one, probably. A giant one is still a guess. What stops you is the odd jobs and customer support, not the building.
+One person can probably run a small company with AI agents. A giant one is still a guess. What stops you is the odd jobs and customer support, not the building.
 
 Do this
 1. For a week, log every odd job that interrupts you. Automate or drop the most common one before you add anything new.
@@ -1006,10 +1006,10 @@ It gets lonely. Even engineers on Anthropic’s Claude Code team felt it, so put
 Should I quit my job to start a company?
 https://k3sava.github.io/every-hat/q/quit-my-job/
 
-Not until you know your bare monthly number and have picked the date or income at which you’ll go. Start on the side, but give that decision a deadline.
+Don’t quit until you know the least you need each month and have picked the date or income at which you’ll go. Start on the side, but give that decision a deadline.
 
 Do this
-1. Write down the least you need each month, what the business brings in, and how many months your savings cover the gap.
+1. Write down your minimum monthly costs and business income. Calculate how many months your savings can cover the gap.
 2. Set the monthly income and the date at which you’d leave. Check it every quarter.
 3. Write one reason to do it that doesn’t mention money.
 
@@ -1031,7 +1031,7 @@ A steady small business is a fine reason too. These stories are mostly about sta
 Should I bootstrap or raise money?
 https://k3sava.github.io/every-hat/q/bootstrap-or-raise/
 
-Bootstrap, unless you honestly want something huge and can see how it gets there. Investors need the huge version, even if you don’t.
+Bootstrap, unless you want to build a very large company and can see how to get there. Investors need that scale, even if you don’t.
 
 Do this
 1. Write the yearly income that would make you happy, and the largest size this could honestly reach. Look for investors only if both are huge.
@@ -1050,7 +1050,7 @@ Where guests disagree
 Patrick Campbell skipped investors and regrets it. Jason Fried says that spending other people’s money doesn’t teach you to earn it. The question is the size you want, not which one is braver.
 
 Watch out
-Geoffrey Moore sees two good reasons to raise: the technology is very costly, or the market is moving too fast.
+Geoffrey Moore sees two reasons to raise money. The technology may cost too much to fund yourself, or the market may be moving too fast.
 
 ============================================================
 How do I build an audience or a community?
@@ -1060,8 +1060,8 @@ Start with a small group of the right people, and welcome them by name. Pick som
 
 Do this
 1. Name the 50 people who matter to your business. Send them one thing a week that you’d enjoy making anyway.
-2. Let new members in by small monthly batches, with a two-question form. Welcome each by name.
-3. Swap recommendations for a month with two people whose buyers are like yours. Count what comes of it. The idea did well in interviews but isn’t proven in sales yet.
+2. Admit a small group each month using a two-question form. Welcome each member by name.
+3. Swap recommendations for a month with two people who reach similar buyers. Track the response. People liked the idea in interviews, but sales are still unproven.
 
 Who says so
 - Lessin’s podcast has no growth plan and earns nothing, yet founders and friends in the industry bring back better ideas because of it.
