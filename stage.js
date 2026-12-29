@@ -1,7 +1,7 @@
 /* The stage: one person, a pile of hats, and a little gravity.
    Each hat leans on the one below it, so a nudge travels up the pile. */
-import HATS, { ops, person } from './hats.js';
-import { paint, Pen } from './pen.js';
+import HATS, { ops, person } from './hats.js?v=1a24bffd';
+import { paint, Pen } from './pen.js?v=1a24bffd';
 
 export const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const LIGHT = { ink: '#141414', paper: '#ffffff', skin: '#ffffff', coat: '#ffffff', gold: '#f6c437', red: '#e0362c', blue: '#2f6fd6', green: '#4fae52', black: '#141414', shine: '#ffffff' };

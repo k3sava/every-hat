@@ -1,6 +1,6 @@
 /* Fifteen jobs, fifteen hats. Each drawing sits on a head at (0, 0): up is minus.
    `top` is where the next hat rests when they are stacked. */
-import { Pen, ell } from './pen.js';
+import { Pen, ell } from './pen.js?v=1a24bffd';
 
 const HATS = {
   selling: { hat: 'fedora', felt: '#c8763f', deep: '#8f4a20', top: -56, wide: 104, draw(p) {

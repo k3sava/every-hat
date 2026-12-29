@@ -1,8 +1,8 @@
 /* Turns addresses into pages, and puts life into them. */
-import { JOBS, JOB } from './topics.js';
-import { ORDER } from './hats.js';
-import { Stage, hat, strip, calm } from './stage.js';
-import { V, cfg, citing, lesson, any, eplist, menu, qlist, icon, day, clock } from './views.js';
+import { JOBS, JOB } from './topics.js?v=1a24bffd';
+import { ORDER } from './hats.js?v=1a24bffd';
+import { Stage, hat, strip, calm } from './stage.js?v=1a24bffd';
+import { V, cfg, citing, lesson, any, eplist, menu, qlist, icon, day, clock } from './views.js?v=1a24bffd';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = $('#page'), root = document.documentElement, base = root.dataset.base; // set in the finished site, absent in the preview
@@ -11,7 +11,7 @@ const here = () => base ? location.pathname.slice(base.length).replace(/\/$/, ''
 
 /* ---- what the pages are made of, fetched once ---- */
 const shelf = {};
-const get = f => shelf[f] ||= fetch((base || '') + 'data/' + f + '.json').then(r => { if (!r.ok) throw Error(f); return r.json(); }).catch(e => { delete shelf[f]; throw e; });
+const get = f => shelf[f] ||= fetch((base || '') + 'data/' + f + '.json' + (root.dataset.v ? '?v=' + root.dataset.v : '')).then(r => { if (!r.ok) throw Error(f); return r.json(); }).catch(e => { delete shelf[f]; throw e; });
 const lessons = j => get('lessons-' + j);
 const ask = () => get('questions').catch(() => []);
 async function build(name) {
