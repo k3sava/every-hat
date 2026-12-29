@@ -36,7 +36,9 @@ ${wide && c.q ? `<blockquote>${esc(c.q)}</blockquote>` : ''}
 }
 
 const wall = (cls = '') => `<ul class="wall ${cls}">${JOBS.map(j => `<li><a href="${to(j.id)}" data-job="${j.id}" style="--g:${j.ground}">${hat(j.id, true)}<b>${j.name}</b><span>${j.line}</span></a></li>`).join('')}</ul>`;
-const row = r => `${r.b ? `<h3>${cites(r.b).replace(/[.:]$/, '')}</h3>` : ''}<div>${r.t ? `<p>${cites(r.t)}</p>` : ''}${r.d ? `<p class="do"><b>${r.k}</b> ${cites(r.d)}</p>` : ''}${(r.q || []).map(quote).join('')}</div>`;
+const doit = r => `<p class="do"><b>${r.k}</b> ${cites(r.d)}</p>`;
+/** One claim with its proof. `first` puts the action ahead of the proof. */
+const row = (r, first) => `${r.b ? `<h3>${cites(r.b).replace(/[.:]$/, '')}</h3>` : ''}<div>${first && r.d ? doit(r) : ''}${r.t ? `<p class="why">${cites(r.t)}</p>` : ''}${!first && r.d ? doit(r) : ''}${(r.q || []).map(quote).join('')}</div>`;
 const quote = q => `<figure class="q"><blockquote>${q.q}</blockquote><figcaption><a href="${to('l-' + q.id)}">${esc(q.g)}</a>, ${q.d}, at ${q.a}</figcaption></figure>`;
 
 /** The questions whose answers lean on any of these lessons. */
@@ -67,9 +69,9 @@ ${Q.length ? `<section class="band asks"><h2>Questions founders ask</h2>${qlist(
 ${face(id)}</section>
 <nav class="in" aria-label="On this page">${mine.length ? '<a href="#asks" data-go="asks">Questions</a>' : ''}<a href="#holds" data-go="holds">What holds</a><a href="#argue" data-go="argue">Where they disagree</a><a href="#use" data-go="use">Use it when</a><a href="#quotes" data-go="quotes">Quotes</a><a href="#all" data-go="all">All ${num(meta.n[id])} lessons</a></nav>
 ${mine.length ? `<section class="band asks" id="asks"><h2>Three questions, answered</h2>${qlist(mine, { short: true })}</section>` : ''}
-<section class="band rules" id="holds"><h2>What holds, whoever you ask</h2><ol>${holds.groups[0].items.map(r => `<li>${row(r)}</li>`).join('')}</ol></section>
+<section class="band rules" id="holds"><header><h2>What holds, whoever you ask</h2><div class="pills" role="group" aria-label="How much to show"><button data-short="" aria-pressed="true">With the proof</button><button data-short="1" aria-pressed="false">Just what to do</button></div></header><ol>${holds.groups[0].items.map(r => `<li>${row(r, true)}</li>`).join('')}</ol></section>
 <section class="band argue" id="argue" style="--g:${j.ground}"><h2>Where they disagree</h2><ul>${argue.groups[0].items.map(r => `<li>${row(r)}</li>`).join('')}</ul></section>
-<section class="band use" id="use"><h2>Use it when</h2><div class="cols">${use.groups.filter(g => g.items.length).map(g => `<section><h3>${g.h.replace(/^When /, '').replace(/^./, m => m.toUpperCase())}</h3><ul>${g.items.map(r => `<li>${r.b ? `<b>${cites(r.b)}</b> ` : ''}${cites(r.t || '')}${r.d ? ` ${cites(r.d)}` : ''}</li>`).join('')}</ul></section>`).join('')}</div></section>
+<section class="band use" id="use"><h2>Use it when</h2><div class="cols">${use.groups.filter(g => g.items.length).map(g => `<section><h3>${g.h.replace(/^When /, '').replace(/^./, m => m.toUpperCase())}</h3><ul>${g.items.map(r => `<li>${r.b ? `<b>${cites(r.b)}</b> ` : ''}<span${r.b ? ' class="why"' : ''}>${cites(r.t || '')}</span>${r.d ? ` ${cites(r.d)}` : ''}</li>`).join('')}</ul></section>`).join('')}</div></section>
 <section class="band quotes" id="quotes"><h2>In their own words</h2><div>${q.groups[0].items.flatMap(r => r.q || []).map(quote).join('')}</div></section>
 <section class="band list" id="all"><header><h2>All ${num(meta.n[id])} lessons</h2>${filters(id)}</header><div class="rows" data-list="${id}">${L ? L.slice(0, 20).map(c => lesson(c, E, { job: false })).join('') : ''}</div></section>
 <a class="next" href="${to(next.id)}" data-job="${next.id}" style="--g:${next.ground}"><span>Next hat</span><b>${next.name}</b>${hat(next.id, true)}</a>` }; },
@@ -125,7 +127,7 @@ ${args.map(a => `<section class="band argue" style="--g:${JOB[a.j].ground}"><h2 
 
   start: ({ text }) => { const [moves, argue, eps] = text.parts; return { title: 'Fourteen episodes of Lenny’s Podcast to start with', on: 'episodes', html: `
 ${front('#ffe45c', 'Fourteen to start with', text.lede.map(r => `<p class="lede">${cites(r.t)}</p>`).join(''), face('selling,marketing,building'))}
-<section class="band rules"><h2>${moves.h}</h2><ol>${moves.groups[0].items.map(r => `<li>${row(r)}</li>`).join('')}</ol></section>
+<section class="band rules"><h2>${moves.h}</h2><ol>${moves.groups[0].items.map(r => `<li>${row(r, true)}</li>`).join('')}</ol></section>
 <section class="band argue" style="--g:#ffe45c"><h2>${argue.h}</h2><ul>${argue.groups[0].items.map(r => `<li>${row(r)}</li>`).join('')}</ul></section>
 <section class="band use"><h2>${eps.h}</h2><p class="note">${eps.groups[0].items.map(r => cites(r.t)).join(' ')}</p><div class="cols">${eps.groups.slice(1).map(g => `<section><h3>${g.h}</h3><ul>${g.items.map(r => r.b ? `<li><b>${cites(r.b)}</b> ${cites(r.t || '')}${(r.q || []).map(quote).join('')}</li>` : `<li class="weak">${cites(r.t)}</li>`).join('')}</ul></section>`).join('')}</div></section>` }; },
 
