@@ -1,7 +1,7 @@
 {
  "lede": [
   {
-   "t": "Fund slow projects with quick-paying client work. Sell by hand first. Set a stop date. Show how you make each piece."
+   "t": "Let quick-paying client work fund the slower projects, keep fixed costs near zero, and sell by hand before you build. Gather a few real fans before you chase an audience."
   }
  ],
  "parts": [
@@ -12,58 +12,58 @@
      "h": "",
      "items": [
       {
-       "b": "Price one sale.",
-       "t": "Tom Conrad says Quibi spent about $2 billion making 70 shows in 18 months. It needed perhaps $6 to 10 billion <a class=\"cite\" data-l=\"c2697\">Nov 2023</a>. Jiaona Zhang doubts Airbnb Plus could ever afford home inspections at scale <a class=\"cite\" data-l=\"c3084\">Jul 2023</a>.",
+       "b": "Do the sums on one sale before you improve anything.",
+       "t": "Tom Conrad says Quibi made 70 shows in 18 months on about $2 billion, when the plan needed perhaps $6 to 10 billion <a class=\"cite\" data-l=\"c2697\">Nov 2023</a>. Jiaona Zhang says Airbnb Plus paid for home inspectors, hoping size would fix the cost, and believes it never could have <a class=\"cite\" data-l=\"c3084\">Jul 2023</a>.",
        "k": "Do this",
-       "d": "Deduct costs and your time from one product sale and one client fee. Reprice losses."
+       "d": "For one client job and one thing you sell, write the price minus all costs minus your hours at a fair rate. Reprice whatever loses money."
       },
       {
-       "b": "Reuse client work.",
-       "t": "Andrew Wilkinson’s $5,000 web invoices funded losing ventures <a class=\"cite\" data-l=\"c1171\">Jul 2025</a>. Sebastian Barrios says each project starts from zero <a class=\"cite\" data-l=\"c1238\">Jun 2025</a>. The dbt founders refined their tool on jobs for almost two years <a class=\"cite\" data-l=\"c3069\">Julia Schottenstein, Jul 2023</a>. Geoffrey Moore looks for repeat requests <a class=\"cite\" data-l=\"c2520\">Jan 2024</a>.",
+       "b": "Let the work that pays fast fund the work that pays slowly, and keep something from every job.",
+       "t": "Andrew Wilkinson’s web design agency could invoice $5,000 straight away, and that income carried several losing ventures <a class=\"cite\" data-l=\"c1171\">Jul 2025</a>. Sebastian Barrios warns that client work resets to zero with each project <a class=\"cite\" data-l=\"c1238\">Jun 2025</a>. The founders of dbt fixed their own tool on client jobs for almost two years <a class=\"cite\" data-l=\"c3069\">Julia Schottenstein, Jul 2023</a>. Geoffrey Moore would also start with custom projects and watch for what repeats <a class=\"cite\" data-l=\"c2520\">Jan 2024</a>.",
        "k": "Do this",
-       "d": "Review six jobs. Give work common to three or more a fixed price."
+       "d": "List your last six client jobs, mark the work that appears in three or more, and turn it into a fixed-price offer."
       },
       {
-       "b": "Sell the result first.",
-       "t": "Rob Snyder sells automation as a service <a class=\"cite\" data-l=\"c0043\">Oct 2026</a>. Vanta’s founder completed security forms by hand <a class=\"cite\" data-l=\"c2337\">Todd Jackson, Apr 2024</a>. Raaz Herzberg says founders must manage the job once before hiring <a class=\"cite\" data-l=\"c1726\">Nov 2024</a>.",
+       "b": "Sell the finished result by hand before you build the product or hire a seller.",
+       "t": "Rob Snyder says the result can be sold as a service, with the automation hidden behind it <a class=\"cite\" data-l=\"c0043\">Oct 2026</a>. Vanta began with its founder filling in security paperwork by hand <a class=\"cite\" data-l=\"c2337\">Todd Jackson, Apr 2024</a>. Raaz Herzberg has never seen a hire fix a job the founders could not do once themselves <a class=\"cite\" data-l=\"c1726\">Nov 2024</a>.",
        "k": "Do this",
-       "d": "Do one paying client’s AI task yourself for two weeks. Explain who does it. Automate repeat steps."
+       "d": "Run your next AI agent’s job by hand for one paying client for two weeks. Tell them who is doing the work, and automate only the steps that repeat."
       },
       {
-       "b": "Survive a bad quarter.",
-       "t": "Jason Fried focuses on costs he controls <a class=\"cite\" data-l=\"c2623\">Dec 2023</a>. Eric Simons credits seven years at StackBlitz to holding off hiring <a class=\"cite\" data-l=\"c1447\">Mar 2025</a>. Calm kept near ten staff and survived failing ads, says Casey Winters <a class=\"cite\" data-l=\"c3314\">Mar 2023</a>.",
+       "b": "Keep costs so low that a bad quarter cannot end you.",
+       "t": "Jason Fried says cost is the only thing you truly control <a class=\"cite\" data-l=\"c2623\">Dec 2023</a>. Eric Simons credits seven years of survival at StackBlitz to refusing to hire in the boom <a class=\"cite\" data-l=\"c1447\">Mar 2025</a>. Casey Winters points to Calm, which stayed near ten people and had time to recover when paid ads broke <a class=\"cite\" data-l=\"c3314\">Mar 2023</a>. This helps you last. It does not find customers.",
        "k": "Do this",
-       "d": "Cancel the two subscriptions you would skip today."
+       "d": "List every subscription you pay for, and cancel the two you would not buy again today."
       },
       {
-       "b": "Set a stopping rule.",
-       "t": "Annie Duke says doubts often come late <a class=\"cite\" data-l=\"c2273\">May 2024</a>. Duke and Eric Ries ask whether they would start today <a class=\"cite\" data-l=\"c2769\">Oct 2023</a>. Gergely Orosz gave his newsletter six months and planned refunds <a class=\"cite\" data-l=\"c3668\">Nov 2022</a>.",
+       "b": "Decide how you will stop before you are tired.",
+       "t": "Annie Duke says that by the time you wonder about quitting, it is probably late <a class=\"cite\" data-l=\"c2273\">May 2024</a>. Duke and Eric Ries use the same test: would you start this today <a class=\"cite\" data-l=\"c2769\">Oct 2023</a>? Gergely Orosz gave a paid newsletter six months, with refunds as the way out <a class=\"cite\" data-l=\"c3668\">Nov 2022</a>.",
        "k": "Do this",
-       "d": "Record one deadline, one target and any closing obligations."
+       "d": "Beside each venture write one date, one number and what you owe people if you close."
       },
       {
-       "b": "Agree partnership terms early.",
-       "t": "Alisa Cohn cites unexplained research attributing 65% of startup failures to founder conflict <a class=\"cite\" data-l=\"c1611\">Jan 2025</a>. Eric Ries says influence peaks early <a class=\"cite\" data-l=\"c0496\">May 2026</a>. Ada Chen Rekhi assigned decisions and reviewed them at 30, 60 and 90 days <a class=\"cite\" data-l=\"c3268\">Apr 2023</a>.",
+       "b": "Settle terms with a partner before there is money to argue over.",
+       "t": "Alisa Cohn cites research that 65% of startups fail from founder conflict, though the study is not explained <a class=\"cite\" data-l=\"c1611\">Jan 2025</a>. Eric Ries says you have the most say early, and advisers always tell you to wait <a class=\"cite\" data-l=\"c0496\">May 2026</a>. Ada Chen Rekhi gave each partner clear areas with the final word, then checked at 30, 60 and 90 days <a class=\"cite\" data-l=\"c3268\">Apr 2023</a>.",
        "k": "Do this",
-       "d": "Use one page for ownership, decisions, shares and departures."
+       "d": "Write one page with any partner covering who owns the work, who decides what, how you split, and what happens if one leaves."
       },
       {
-       "b": "Show who made it.",
-       "t": "Keith Rabois predicts a handmade premium <a class=\"cite\" data-l=\"c0536\">Apr 2026</a>. Molly Graham wonders if AI art will raise handmade prices <a class=\"cite\" data-l=\"c0279\">Sep 2026</a>. Howie Liu collects T-shirts from old Japanese machines <a class=\"cite\" data-l=\"c1024\">Aug 2025</a>.",
+       "b": "Show the human hand, because it may become the reason to pay.",
+       "t": "Keith Rabois predicts a premium for work people know a person made <a class=\"cite\" data-l=\"c0536\">Apr 2026</a>. Molly Graham asks whether endless AI art will raise the value of handmade art <a class=\"cite\" data-l=\"c0279\">Sep 2026</a>. Howie Liu runs an AI company and collects T-shirts made slowly on old Japanese machines <a class=\"cite\" data-l=\"c1024\">Aug 2025</a>. These are predictions and one buyer’s taste, not sales figures.",
        "k": "Do this",
-       "d": "Sign and number each piece. Show hours and a making photo. Test a higher price."
+       "d": "Give every handmade piece a signature, a number, the hours spent and a photo of it being made. Test a higher price on the next batch."
       },
       {
-       "b": "Make creations shareable.",
-       "t": "Camille Ricketts credits shared creations for spreading Notion, Figma and Canva <a class=\"cite\" data-l=\"c3594\">Dec 2022</a>. Anish Acharya values cassettes because anyone could assemble an album <a class=\"cite\" data-l=\"c0340\">Sep 2026</a>.",
+       "b": "Let people make something, then make it easy to show off.",
+       "t": "Camille Ricketts says Notion, Figma and Canva spread because users shared what they made, and it said something about them <a class=\"cite\" data-l=\"c3594\">Dec 2022</a>. Anish Acharya argues the cassette mattered because ordinary people could compose their own album <a class=\"cite\" data-l=\"c0340\">Sep 2026</a>.",
        "k": "Do this",
-       "d": "Add an export button with a link back to one tool. Track shares for two weeks."
+       "d": "Give one tool a save button that exports the visitor’s creation with a small link back. Count shares for two weeks."
       },
       {
-       "b": "Gather existing fans.",
-       "t": "Notion recruited its 20 loudest fans <a class=\"cite\" data-l=\"c3595\">Camille Ricketts, Dec 2022</a>. Nikhyl Singhal started a WhatsApp group of about six facing one problem <a class=\"cite\" data-l=\"c3136\">Jun 2023</a>. Alex Komoroske suggests about four who already chat <a class=\"cite\" data-l=\"c1892\">Oct 2024</a>.",
+       "b": "Start a community with people who already talk about you, and keep it small.",
+       "t": "Notion’s ambassador group began with the 20 people who were already the loudest fans <a class=\"cite\" data-l=\"c3595\">Camille Ricketts, Dec 2022</a>. Nikhyl Singhal put about six people with one shared problem in a WhatsApp group, and let it grow slowly to protect trust <a class=\"cite\" data-l=\"c3136\">Jun 2023</a>. Alex Komoroske would begin with about four who already chat <a class=\"cite\" data-l=\"c1892\">Oct 2024</a>.",
        "k": "Do this",
-       "d": "Give ten buyers or fans a preview."
+       "d": "Invite the ten people who have bought or praised your work, and show them the next piece first."
       }
      ]
     }
@@ -76,28 +76,28 @@
      "h": "",
      "items": [
       {
-       "b": "When should you stop?",
-       "t": "Matt MacInnis suggests reconsidering funded startups around year four <a class=\"cite\" data-l=\"c0725\">Dec 2025</a>. Graham Weaver needed 14 years to feel secure <a class=\"cite\" data-l=\"c1582\">Jan 2025</a>. Stewart Butterfield stops when realistic ideas run out <a class=\"cite\" data-l=\"c0815\">Nov 2025</a>.",
+       "b": "When should you give up?",
+       "t": "Matt MacInnis says reset around year four if it is not catching on, though this is about investor-funded startups <a class=\"cite\" data-l=\"c0725\">Dec 2025</a>. Graham Weaver took 14 years to be sure the firm would survive <a class=\"cite\" data-l=\"c1582\">Jan 2025</a>. Stewart Butterfield says stop when the realistic ideas run out, not the money <a class=\"cite\" data-l=\"c0815\">Nov 2025</a>.",
        "k": "For one person",
-       "d": "Use Butterfield’s test for bill-paying work. Cheap side projects can wait."
+       "d": "Use Butterfield’s test on whatever has to pay the bills, because it counts options and not stubbornness. A side project can run for years if it stays cheap."
       },
       {
-       "b": "When should you resign?",
-       "t": "Jessica Livingston saw salaried founders retreat when work got hard <a class=\"cite\" data-l=\"c2146\">Jun 2024</a>. Jason Droege favours limited losses and large gains <a class=\"cite\" data-l=\"c0924\">Oct 2025</a>. Paul Millerd approached his old salary in year five <a class=\"cite\" data-l=\"c2712\">Nov 2023</a>.",
+       "b": "Should you leave the salary to make it work?",
+       "t": "Jessica Livingston saw founders who kept a salary stay in the job once things got hard <a class=\"cite\" data-l=\"c2146\">Jun 2024</a>. Jason Droege prefers bets with a small loss and a large gain, since you have one life <a class=\"cite\" data-l=\"c0924\">Oct 2025</a>. Paul Millerd only neared the old salary in year five <a class=\"cite\" data-l=\"c2712\">Nov 2023</a>.",
        "k": "For one person",
-       "d": "Set an income target and date before resigning."
+       "d": "If you have a job, stay employed until your own income passes a written number by a set date, because no investor is asking you to jump."
       },
       {
-       "b": "Who sees unfinished work?",
-       "t": "Deb Liu tests privately <a class=\"cite\" data-l=\"c2014\">Aug 2024</a>. Varun Parmar saw a visitor code in about three hours what colleagues expected in three months <a class=\"cite\" data-l=\"c3254\">Apr 2023</a>.",
+       "b": "Build in the open or stay quiet?",
+       "t": "Deb Liu keeps new things small and out of sight so they are free to fail <a class=\"cite\" data-l=\"c2014\">Aug 2024</a>. Varun Parmar tells of a visitor who coded in about three hours what a team expected to take three months <a class=\"cite\" data-l=\"c3254\">Apr 2023</a>.",
        "k": "For one person",
-       "d": "Show ten people before announcing."
+       "d": "Show unfinished work to ten named people and announce later. You get the help without a public flop."
       },
       {
-       "b": "Season or weekly series?",
-       "t": "Chris Hutchins promised eight interviews <a class=\"cite\" data-l=\"c3573\">Dec 2022</a>. Lenny Rachitsky published weekly for nine months before charging, starting in a quieter market in 2019 <a class=\"cite\" data-l=\"c4125\">Mar 2026</a>.",
+       "b": "Promise a season or a weekly habit?",
+       "t": "Chris Hutchins promised only eight interviews, so stopping would count as finishing <a class=\"cite\" data-l=\"c3573\">Dec 2022</a>. Lenny Rachitsky published weekly for nine months, then charged, though that began in 2019 when newsletters were less crowded <a class=\"cite\" data-l=\"c4125\">Mar 2026</a>.",
        "k": "For one person",
-       "d": "Try eight pieces or episodes."
+       "d": "Run a season of eight pieces or episodes, because selling, delivery and admin already share your hours."
       }
      ]
     }
@@ -114,24 +114,24 @@
      "h": "When you have to choose what gets this week",
      "items": [
       {
-       "b": "Check abandoned projects.",
-       "t": "Gaurav Misra found $500,000 from a weekend app unsupported for a year and a half <a class=\"cite\" data-l=\"c1419\">Mar 2025</a>."
+       "b": "Look for what grows without you.",
+       "t": "Gaurav Misra found $500,000 in a forgotten account from a weekend app nobody had supported for a year and a half <a class=\"cite\" data-l=\"c1419\">Mar 2025</a>. It is a rare story, but check sales and messages on everything you have abandoned."
       },
       {
-       "b": "Picture Tuesday.",
-       "t": "Would you enjoy the daily work <a class=\"cite\" data-l=\"c1444\">Susan Cain, Mar 2025</a>?"
+       "b": "Picture an ordinary Tuesday.",
+       "t": "Wanting the result is different from wanting the work that gets you there <a class=\"cite\" data-l=\"c1444\">Susan Cain, Mar 2025</a>. Redesign any venture whose Tuesday you would hate."
       },
       {
-       "b": "Budget each round.",
-       "t": "Tony Fadell builds, improves, then seeks profit <a class=\"cite\" data-l=\"c0459\">Jun 2026</a>. Apple could fund two weak rounds."
+       "b": "Judge a new thing by its round.",
+       "t": "Tony Fadell says make it, fix it, then make it pay <a class=\"cite\" data-l=\"c0459\">Jun 2026</a>. Apple could fund two weak rounds. You need a cash limit for each."
       },
       {
-       "b": "Reassure larger clients.",
-       "t": "Maor Shlomo says large firms fear losing a one-person supplier <a class=\"cite\" data-l=\"c1163\">Jul 2025</a>. Name a backup partner."
+       "b": "Go solo where the product spreads itself.",
+       "t": "Maor Shlomo says big companies hesitate to buy from one person who might vanish <a class=\"cite\" data-l=\"c1163\">Jul 2025</a>. Small tools that people share pass that test. For larger clients, show a named partner and a backup plan."
       },
       {
-       "b": "Make one business transferable.",
-       "t": "Orosz says one-person businesses are hard to sell <a class=\"cite\" data-l=\"c3669\">Nov 2022</a>. Document one task someone else could do."
+       "b": "Pick which business could run without you.",
+       "t": "Orosz says a business tied to one person is hard to sell or walk away from <a class=\"cite\" data-l=\"c3669\">Nov 2022</a>. Give that venture a brand name and write down one task someone else could do."
       }
      ]
     },
@@ -139,32 +139,32 @@
      "h": "When money gets tight or something has to end",
      "items": [
       {
-       "b": "Cut spending early.",
-       "t": "Halve costs with six months’ cash and you get twelve. Wait three months and you get nine overall <a class=\"cite\" data-l=\"c1513\">Uri Levine, Feb 2025</a>."
+       "b": "Cut on the day you see trouble.",
+       "t": "With six months of cash, halving spending now gives you twelve. Wait three months and the same cut gives nine in total <a class=\"cite\" data-l=\"c1513\">Uri Levine, Feb 2025</a>."
       },
       {
-       "b": "Check client concentration.",
-       "t": "Uri Levine warns against losing half your income with one customer <a class=\"cite\" data-l=\"c1514\">Feb 2025</a>. Start pitching above a third."
+       "b": "Know your largest client’s share.",
+       "t": "Uri Levine calls a crisis losing something big you already had, like the customer who brings half your income <a class=\"cite\" data-l=\"c1514\">Feb 2025</a>. This needs clients first. Above a third, start pitching this week."
       },
       {
-       "b": "List five fallback ideas.",
-       "t": "Dalton Caldwell says founders usually exhaust ideas before cash <a class=\"cite\" data-l=\"c2311\">Apr 2024</a>."
+       "b": "Write your next moves before a dead month.",
+       "t": "Dalton Caldwell says companies usually end when the founder runs out of ideas, not cash <a class=\"cite\" data-l=\"c2311\">Apr 2024</a>. List five things you would still try."
       },
       {
-       "b": "Ask your three happiest clients what comes next.",
-       "t": "Jason Lemkin values happy customers over fresh ideas <a class=\"cite\" data-l=\"c0723\">Jan 2026</a>."
+       "b": "Keep happy clients and change what you sell them.",
+       "t": "Jason Lemkin thinks happy customers are harder to find again than a new idea <a class=\"cite\" data-l=\"c0723\">Jan 2026</a>. Ask your three happiest what they would buy next."
       },
       {
-       "b": "Send bad news monthly.",
-       "t": "Amol Avasare’s closure came as no surprise to investors <a class=\"cite\" data-l=\"c0550\">Apr 2026</a>."
+       "b": "Send the update when the news is bad.",
+       "t": "Amol Avasare’s startup closed, yet its investors were never surprised <a class=\"cite\" data-l=\"c0550\">Apr 2026</a>. Send clients a short monthly note, bad months included."
       },
       {
-       "b": "Offer a refund.",
-       "t": "Sean Ellis offered two lukewarm clients refunds. Their introducers later made the first offers for Ellis’s company <a class=\"cite\" data-l=\"c1985\">Sep 2024</a>."
+       "b": "Offer the refund.",
+       "t": "Sean Ellis offered two lukewarm clients their full fee back. The investors who had introduced them later made the first offers for Ellis’s own company <a class=\"cite\" data-l=\"c1985\">Sep 2024</a>."
       },
       {
-       "b": "Find a new owner.",
-       "t": "Describe the project, its users and the buyer you need <a class=\"cite\" data-l=\"c3073\">Julia Schottenstein, Jul 2023</a>. Contact a dozen people."
+       "b": "Ask openly for a new home.",
+       "t": "When time is out, say what you built, who uses it and that you want a buyer or owner <a class=\"cite\" data-l=\"c3073\">Julia Schottenstein, Jul 2023</a>. Send that note to a dozen people before you shut a project."
       }
      ]
     },
@@ -172,32 +172,32 @@
      "h": "Before you sell things you make",
      "items": [
       {
-       "b": "Make three before thirty.",
-       "t": "Donna Lichaw shelved a desk-toy gift box after weighing production, sales and tax <a class=\"cite\" data-l=\"c2451\">Feb 2024</a>. Check costs after three units."
+       "b": "Make three before you make thirty.",
+       "t": "Donna Lichaw loved making a gift box of desk toys, then looked at mass production, selling and tax, and stopped <a class=\"cite\" data-l=\"c2451\">Feb 2024</a>. List packing, tax and returns after three units."
       },
       {
-       "b": "Sell ten samples first.",
-       "t": "Dmitry Zlokazov’s ticket startup exhausted its cash on steel scanners <a class=\"cite\" data-l=\"c1303\">May 2025</a>. Cap spending at the first ten sales."
+       "b": "Sell ten from a sample before buying fixtures.",
+       "t": "Dmitry Zlokazov’s ticket startup spent all its money on handsome steel scanners before enough people bought <a class=\"cite\" data-l=\"c1303\">May 2025</a>. Cap spending at what the first ten sales bring in."
       },
       {
-       "b": "Include a story card.",
-       "t": "Jessica Hische says stories make objects harder to discard <a class=\"cite\" data-l=\"c1821\">Oct 2024</a>. Include one odd detail."
+       "b": "Give every piece a story card.",
+       "t": "Jessica Hische says objects without a story are easy to throw away <a class=\"cite\" data-l=\"c1821\">Oct 2024</a>. Print why it exists, how it was made and one odd detail."
       },
       {
-       "b": "Sell to makers.",
-       "t": "Etsy’s first craft-fair sellers became buyers <a class=\"cite\" data-l=\"c2950\">Tim Holley, Sep 2023</a>. Swap cards."
+       "b": "Sell to other makers.",
+       "t": "Etsy found its first sellers at craft fairs, and they became buyers too <a class=\"cite\" data-l=\"c2950\">Tim Holley, Sep 2023</a>. Offer a maker’s price and swap cards at the next fair."
       },
       {
-       "b": "Try an open mic approach.",
-       "t": "Aparna Chennapragada values instant stand-up feedback <a class=\"cite\" data-l=\"c1296\">May 2025</a>. Display three pieces. Change one thing hourly and count stops."
+       "b": "Treat selling in person like an open mic.",
+       "t": "Aparna Chennapragada likes stand-up because the room answers at once <a class=\"cite\" data-l=\"c1296\">May 2025</a>. Bring three rough pieces, change one thing an hour, and tally who stops and who walks off."
       },
       {
-       "b": "Plan one backup per risk.",
-       "t": "Janna Bastow saw a venue fold three weeks before an event and prints go wrong <a class=\"cite\" data-l=\"c3760\">Oct 2022</a>."
+       "b": "Write one backup beside each risk.",
+       "t": "Janna Bastow has seen a venue go bust three weeks before an event, and prints come out wrong <a class=\"cite\" data-l=\"c3760\">Oct 2022</a>. Cover power, printing, payments, weather and stock."
       },
       {
        "b": "Say great to see you.",
-       "t": "It works for strangers and familiar faces <a class=\"cite\" data-l=\"c4157\">Sam Lessin, Jan 2026</a>."
+       "t": "It works whether or not you have met, so nobody is embarrassed <a class=\"cite\" data-l=\"c4157\">Sam Lessin, Jan 2026</a>."
       }
      ]
     },
@@ -205,28 +205,28 @@
      "h": "When you want creative work to earn",
      "items": [
       {
-       "b": "Credit paying fans.",
-       "t": "Camille Hearst says patrons take pride in supporting artists <a class=\"cite\" data-l=\"c2980\">Aug 2023</a>. Hearst helps artists earn."
+       "b": "Give fans a way to pay.",
+       "t": "Camille Hearst says patrons treat paying as a badge of honour <a class=\"cite\" data-l=\"c2980\">Aug 2023</a>. Hearst works in helping artists earn, so is not neutral. Add a small patron option with names in the credits."
       },
       {
-       "b": "Explain AI use.",
-       "t": "Simon Willison notes games draw bad reviews on suspicion of AI use <a class=\"cite\" data-l=\"c0191\">Nov 2026</a>. Write one sentence explaining yours."
+       "b": "Say plainly what AI did.",
+       "t": "Simon Willison notes that some games get mass bad reviews over a hint of AI, and advises respect over boasting <a class=\"cite\" data-l=\"c0191\">Nov 2026</a>. Keep one honest sentence ready for your site and for anyone who asks."
       },
       {
-       "b": "Test one personal gift.",
-       "t": "Julie Zhuo’s family loved joke songs and a talking stuffed raccoon <a class=\"cite\" data-l=\"c0969\">Sep 2025</a>. Ask five questions to make one gift."
+       "b": "Try a made-to-order gift.",
+       "t": "Julie Zhuo’s hits at home were songs full of family jokes and a talking stuffed raccoon <a class=\"cite\" data-l=\"c0969\">Sep 2025</a>. No guest has shown that strangers will pay, so test one: five questions about a friend, one personal gift."
       },
       {
-       "b": "Reserve two mornings for making.",
-       "t": "Dan Shipper stopped writing to manage. Growth stalled for years <a class=\"cite\" data-l=\"c1144\">Jul 2025</a>."
+       "b": "Put the making at the centre.",
+       "t": "Dan Shipper stopped writing to act like a proper boss, and the company stayed flat for years <a class=\"cite\" data-l=\"c1144\">Jul 2025</a>. Block two mornings a week for the making you keep postponing."
       },
       {
-       "b": "Sell by the season.",
-       "t": "Yearly subscriptions promise another year’s work <a class=\"cite\" data-l=\"c2981\">Camille Hearst, Aug 2023</a>."
+       "b": "Sell items or seasons, not yearly plans.",
+       "t": "Every yearly subscriber commits you to another year of work <a class=\"cite\" data-l=\"c2981\">Camille Hearst, Aug 2023</a>. Choose a pace you could keep in a bad month."
       },
       {
-       "b": "Record ownership.",
-       "t": "Ben Horowitz says early rappers missed their share <a class=\"cite\" data-l=\"c1003\">Sep 2025</a>. Date pieces and credit contributors."
+       "b": "Put your name on the rights.",
+       "t": "Ben Horowitz says people who invent an art form rarely get their share, as with early rappers <a class=\"cite\" data-l=\"c1003\">Sep 2025</a>. Date every piece, note who owns it, and credit work you built on."
       }
      ]
     },
@@ -234,24 +234,24 @@
      "h": "When you plan the next side project",
      "items": [
       {
-       "b": "Design for background use.",
-       "t": "Workers left Ustream’s puppy camera running <a class=\"cite\" data-l=\"c0305\">Peter Sellis, Sep 2026</a>. Ustream still failed."
+       "b": "Make one people leave open.",
+       "t": "Ustream’s hit was a camera on a litter of puppies, kept on in the background while people worked <a class=\"cite\" data-l=\"c0305\">Peter Sellis, Sep 2026</a>. Try slow, soft sound and nothing to win. The company still failed, so expect affection before income."
       },
       {
-       "b": "Change the mood.",
-       "t": "Emmanuel Ameisen liked a film that made romantic comedy spooky <a class=\"cite\" data-l=\"c0252\">Oct 2026</a>. Try a greeting card."
+       "b": "Flip the mood of something sweet.",
+       "t": "Emmanuel Ameisen’s favourite film took romantic comedy habits and made them spooky <a class=\"cite\" data-l=\"c0252\">Oct 2026</a>. Do that to a greeting card."
       },
       {
-       "b": "Let visitors invent a shop.",
-       "t": "Dylan Field praises websim for turning imaginary addresses into sites <a class=\"cite\" data-l=\"c2142\">Jun 2024</a>. Field invested in it."
+       "b": "Let the visitor invent the world.",
+       "t": "Dylan Field praises websim, where any made-up web address becomes a full site <a class=\"cite\" data-l=\"c2142\">Jun 2024</a>. Field had invested in it. Your version: type a name, get a strange little shop to share."
       },
       {
-       "b": "Name three releases on one theme.",
-       "t": "WordPress names releases after jazz musicians <a class=\"cite\" data-l=\"c1480\">Matt Mullenweg, Mar 2025</a>. Invite fan suggestions."
+       "b": "Give the set a belief and a theme.",
+       "t": "WordPress says code is poetry and names releases after jazz musicians <a class=\"cite\" data-l=\"c1480\">Matt Mullenweg, Mar 2025</a>. Name your next three releases on one theme, and let fans submit ideas."
       },
       {
-       "b": "Invite ten past users to test.",
-       "t": "Etsy sellers disliked surprise changes <a class=\"cite\" data-l=\"c3984\">Nickey Skarstad, Jul 2022</a>. Credit testers."
+       "b": "Let fans test it unfinished.",
+       "t": "Etsy learned that surprise changes landed badly with sellers who cared <a class=\"cite\" data-l=\"c3984\">Nickey Skarstad, Jul 2022</a>. Send the next version to ten past users and credit them by name."
       }
      ]
     },
@@ -259,28 +259,28 @@
      "h": "When you gather people",
      "items": [
       {
-       "b": "Set the tone.",
-       "t": "Guests need to know whether to expect a bar crawl or formal dinner <a class=\"cite\" data-l=\"c3370\">Sriram Krishnan and Aarthi Ramamurthy, Mar 2023</a>. Post one line. Repeat one weekly ritual."
+       "b": "Say what kind of party it is.",
+       "t": "Guests need the host to tell them if this is a bar crawl or a formal dinner <a class=\"cite\" data-l=\"c3370\">Sriram Krishnan and Aarthi Ramamurthy, Mar 2023</a>. Post one line on tone, introduce everyone, and repeat one small weekly ritual."
       },
       {
-       "b": "Try show and tell.",
-       "t": "Singhal’s members competed to show their builds <a class=\"cite\" data-l=\"c0116\">Apr 2026</a>. Give five makers five minutes each."
+       "b": "Swap talks for show and tell.",
+       "t": "Singhal’s members showed things they had built, and tried to outdo each other <a class=\"cite\" data-l=\"c0116\">Apr 2026</a>. Ask five people who build for five minutes each, live screen only."
       },
       {
-       "b": "Invite six or eight.",
-       "t": "Luc Levesque found friends and hires over single-topic dinners at home <a class=\"cite\" data-l=\"c3123\">Jun 2023</a>."
+       "b": "Keep the table to six or eight.",
+       "t": "Luc Levesque’s home dinners on one topic, with food ordered in, became a main source of friends and hires <a class=\"cite\" data-l=\"c3123\">Jun 2023</a>."
       },
       {
-       "b": "Choose the guest list.",
-       "t": "Lemkin lets clients sell to prospects <a class=\"cite\" data-l=\"c2473\">Feb 2024</a>. Sahil Mansuri warns this turns dinner into a pitch <a class=\"cite\" data-l=\"c3627\">Dec 2022</a>."
+       "b": "Do not mix clients and prospects by default.",
+       "t": "Lemkin mixes them, because customers do the selling <a class=\"cite\" data-l=\"c2473\">Feb 2024</a>. Sahil Mansuri says mixing turns the evening into a pitch <a class=\"cite\" data-l=\"c3627\">Dec 2022</a>. Start with clients only, and ask each who shares their problem."
       },
       {
-       "b": "Meet monthly before selling tickets.",
-       "t": "Bastow’s meetups promote the conference <a class=\"cite\" data-l=\"c3759\">Oct 2022</a>. Set three dates."
+       "b": "Turn up monthly for years, then sell tickets.",
+       "t": "Bastow says the regular meetup is the marketing for the later conference <a class=\"cite\" data-l=\"c3759\">Oct 2022</a>. Fix three dates for an open hour."
       },
       {
-       "b": "Share weekly jobs.",
-       "t": "Petra Wille says groups relying on one to three people fade <a class=\"cite\" data-l=\"c3649\">Nov 2022</a>. Delegate one task."
+       "b": "Hand out the jobs.",
+       "t": "Petra Wille says a group resting on one to three people does not last <a class=\"cite\" data-l=\"c3649\">Nov 2022</a>. Give one weekly task to a member."
       }
      ]
     },
@@ -288,24 +288,24 @@
      "h": "Before you link makers with buyers",
      "items": [
       {
-       "b": "Fix one problem first.",
-       "t": "UrbanSitter offered card payments before matching babysitters <a class=\"cite\" data-l=\"c2736\">Ramesh Johari, Nov 2023</a>. What works with three users?"
+       "b": "Fix one annoying thing first.",
+       "t": "UrbanSitter began by letting parents pay babysitters by card, and matching came later <a class=\"cite\" data-l=\"c2736\">Ramesh Johari, Nov 2023</a>. Name the job your idea does well with only three users."
       },
       {
-       "b": "Test demand for another seller.",
-       "t": "Winters says Eventbrite generated 25% of ticket sales and needed about 50% <a class=\"cite\" data-l=\"c3320\">Mar 2023</a>. Ask ten buyers about alternatives."
+       "b": "Check that buyers want a second seller.",
+       "t": "Winters says Eventbrite brought 25% of ticket sales itself and needed about 50% to work as a marketplace <a class=\"cite\" data-l=\"c3320\">Mar 2023</a>. Ask ten buyers when they last wanted another supplier."
       },
       {
-       "b": "Swap referrals.",
-       "t": "Two founders based their recommendation on interviews alone <a class=\"cite\" data-l=\"c1155\">Jake Knapp and John Zeratsky, Jul 2025</a>. Try a month with two makers."
+       "b": "Trade recommendations before you build a directory.",
+       "t": "Two founders bet that makers grow faster by sending buyers to each other, but had only interviews as proof <a class=\"cite\" data-l=\"c1155\">Jake Knapp and John Zeratsky, Jul 2025</a>. Try it for a month with two other makers."
       },
       {
-       "b": "Interview reluctant contributors.",
-       "t": "Designers who declined to join Behance agreed to interviews <a class=\"cite\" data-l=\"c1771\">Alistair Croll, Nov 2024</a>. Get permission to show work."
+       "b": "Fill an empty platform with interviews.",
+       "t": "Famous designers refused to join Behance but agreed to be interviewed <a class=\"cite\" data-l=\"c1771\">Alistair Croll, Nov 2024</a>. Get clear permission before showing their work."
       },
       {
-       "b": "Recruit ten makers first.",
-       "t": "Advertising brings buyers who need stock immediately <a class=\"cite\" data-l=\"c2989\">Camille Hearst, Aug 2023</a>."
+       "b": "Stock the shelves before you advertise.",
+       "t": "Marketing means nothing if a buyer arrives and finds no supply <a class=\"cite\" data-l=\"c2989\">Camille Hearst, Aug 2023</a>. Sign up ten makers who can deliver first."
       }
      ]
     }

@@ -1,7 +1,7 @@
 {
  "lede": [
   {
-   "t": "Find a buyer with a stalled project. Show one detail a prompt would miss. Sell a small piece of finished work. Use the same approach when applying for jobs."
+   "t": "Making things is now cheap, so making more of them is not your edge. Find someone who is already stuck, show them the one thing a prompt could not give them, and charge for a small finished piece. Use the same proof of work, not a CV, if you want to get hired."
   }
  ],
  "parts": [
@@ -12,46 +12,46 @@
      "h": "",
      "items": [
       {
-       "b": "Find one stuck buyer.",
-       "t": "Snyder checks four things: project, urgency, alternatives and their flaws <a class=\"cite\" data-l=\"c0031\">Oct 2026</a>. Serrano reconsiders the audience when growth stalls <a class=\"cite\" data-l=\"c0023\">Nov 2026</a>. Abel asks what buyers could promise their board <a class=\"cite\" data-l=\"c0051\">Aug 2026</a>.",
+       "b": "Sell only to people whose project is already stuck.",
+       "t": "Snyder wants four things true of one named person <a class=\"cite\" data-l=\"c0031\">Oct 2026</a>. They have a project, a reason it cannot wait, options they looked at, and a flaw in each. Serrano adds that if growth has to be forced, go back to who it is for <a class=\"cite\" data-l=\"c0023\">Nov 2026</a>. Abel wants to know what the buyer could tell their board it lets them do <a class=\"cite\" data-l=\"c0051\">Aug 2026</a>.",
        "k": "Do this",
-       "d": "Check one job post against the four questions. Explain why hiring falls short <a class=\"cite\" data-l=\"c0032\">Rob Snyder, Oct 2026</a>. Skip prospects without urgency."
+       "d": "If you sell to businesses, take one job post and fill in the four boxes. A job post shows they chose hiring, so prove why the hire is not enough <a class=\"cite\" data-l=\"c0032\">Rob Snyder, Oct 2026</a>. If you cannot say why now, skip them."
       },
       {
-       "b": "Film someone using it.",
-       "t": "One parent demonstrated Muse after its ad puzzled families. Two downloaded it, says Sarantakos <a class=\"cite\" data-l=\"c0001\">Nov 2026</a>. Verna rates influencer work ten times bigger for Lovable than paid social ads. Ten seconds shows the product <a class=\"cite\" data-l=\"c0746\">Dec 2025</a>. Acquisition costs are unknown.",
+       "b": "Let people watch someone like them use it.",
+       "t": "At a school gathering, everyone had seen the Muse ad and nobody knew what to do with it. One parent passed round a phone and two people downloaded it, says Sarantakos <a class=\"cite\" data-l=\"c0001\">Nov 2026</a>. Verna says influencer work is ten times bigger for Lovable than paid social ads, because ten seconds of use explains it <a class=\"cite\" data-l=\"c0746\">Dec 2025</a>. That is Lovable’s own account, with no cost per customer.",
        "k": "Do this",
-       "d": "Film one person using one item. Show hands and face. Link to the item."
+       "d": "Film one real person using one thing you made, hands and face in shot. Post it in place of the polished demo, linked to that exact thing."
       },
       {
-       "b": "Find what AI missed.",
-       "t": "Shipper expects generic landing pages to lose value <a class=\"cite\" data-l=\"c0091\">May 2026</a>. Abel says AI gifts feel like pitches <a class=\"cite\" data-l=\"c0047\">Aug 2026</a>. Ambrosino sees AI designs converging <a class=\"cite\" data-l=\"c0065\">Jun 2026</a>.",
+       "b": "Put in the part AI could not have made.",
+       "t": "Shipper says whatever models make by default soon loses its value, and names landing pages <a class=\"cite\" data-l=\"c0091\">May 2026</a>. Abel says AI-made gifts to prospects now feel salesy <a class=\"cite\" data-l=\"c0047\">Aug 2026</a>. Ambrosino says AI design drifts to sameness, so the new part must come from you <a class=\"cite\" data-l=\"c0065\">Jun 2026</a>.",
        "k": "Do this",
-       "d": "Lead your email with one mismatch between a prospect’s reviews and their website."
+       "d": "Hold the next sample page for a prospect until it has one finding a prompt would miss. A gap between their reviews and their site is one. Write that finding by hand as the first line of the email."
       },
       {
-       "b": "Test demand before building.",
-       "t": "Zynga counted clicks on locked FarmVille previews. Pincus reports $19 million in early-access keys <a class=\"cite\" data-l=\"c0075\">Jun 2026</a>. Verna tests rough versions <a class=\"cite\" data-l=\"c0750\">Dec 2025</a>. Serrano tests messages with small ads <a class=\"cite\" data-l=\"c0022\">Nov 2026</a>.",
+       "b": "Test whether people want it before you finish it.",
+       "t": "Zynga showed locked pictures of a FarmVille expansion and counted clicks before paying for ads. Pincus says early-access keys then made $19 million <a class=\"cite\" data-l=\"c0075\">Jun 2026</a>. Verna builds a rough version first and often finds the magic is gone <a class=\"cite\" data-l=\"c0750\">Dec 2025</a>. Serrano uses small paid ads to learn which message works on strangers <a class=\"cite\" data-l=\"c0022\">Nov 2026</a>.",
        "k": "Do this",
-       "d": "Offer reservations on two pieces. Order the one clearly ahead. FarmVille had millions of daily players."
+       "d": "If you run a shop, post two pieces as the next batch, ask people to message to reserve, and order only the one people reserve. FarmVille had millions of players a day, so trust only a clear gap."
       },
       {
-       "b": "Sell one defined job.",
-       "t": "Abel sees budgets for services <a class=\"cite\" data-l=\"c0059\">Aug 2026</a>. Snyder delivers by hand to learn what to build <a class=\"cite\" data-l=\"c0043\">Oct 2026</a>. Kramer says specific offers travel further <a class=\"cite\" data-l=\"c3847\">Sep 2022</a>.",
+       "b": "Sell one small paid job with a finish line.",
+       "t": "Abel says companies always have a budget for services <a class=\"cite\" data-l=\"c0059\">Aug 2026</a>. Snyder sells the result first, delivers it partly by hand, and learns what to build <a class=\"cite\" data-l=\"c0043\">Oct 2026</a>. Kramer says a plain offer is easy to pass on, while “I can help” is not <a class=\"cite\" data-l=\"c3847\">Sep 2022</a>.",
        "k": "Do this",
-       "d": "Send five contacts one task with a price and start and end dates. Ask who needs it."
+       "d": "Write one offer as a single task with a price, a start date and an end date. Send it to five people who know you and ask who needs exactly that."
       },
       {
-       "b": "Prove you can do one job.",
-       "t": "Jovanovic says a couple of applicants won Lovable jobs with custom apps <a class=\"cite\" data-l=\"c0120\">Feb 2026</a>. Singhal hears interviews cover tools and judgement <a class=\"cite\" data-l=\"c0105\">Apr 2026</a>. Terry says friends remember specific job searches <a class=\"cite\" data-l=\"c1953\">Sep 2024</a>.",
+       "b": "Get hired by showing the work, aimed at one narrow job.",
+       "t": "A couple of people were hired at Lovable after sending a small app made for it, says Jovanovic <a class=\"cite\" data-l=\"c0120\">Feb 2026</a>. Singhal hears that interviews now test which tools you use and how you decide <a class=\"cite\" data-l=\"c0105\">Apr 2026</a>. Terry says friends remember a narrow search and stretch it for you <a class=\"cite\" data-l=\"c1953\">Sep 2024</a>.",
        "k": "Do this",
-       "d": "Send five founders one screen showing a problem, working fix and first 30 days."
+       "d": "Pick five firms you want to work with. Send each founder one screen: the problem you see, a working fix, and your first 30 days."
       },
       {
-       "b": "Explain who benefits.",
-       "t": "Kramer finds candidates struggle to explain their company <a class=\"cite\" data-l=\"c3848\">Sep 2022</a>. Sarantakos credits Muse’s progress to focusing on personal goals <a class=\"cite\" data-l=\"c0007\">Nov 2026</a>. Placek favours concrete names for AI products <a class=\"cite\" data-l=\"c1190\">Jun 2025</a>.",
+       "b": "Say what it is, who it is for and why it is better, in plain words.",
+       "t": "Kramer asks this of job candidates about their own company, and many cannot answer <a class=\"cite\" data-l=\"c3848\">Sep 2022</a>. Sarantakos says Muse moved forward once its purpose was people’s goals, not task completion <a class=\"cite\" data-l=\"c0007\">Nov 2026</a>. Placek found ordinary people wary of AI, so prefers product names they can picture <a class=\"cite\" data-l=\"c1190\">Jun 2025</a>.",
        "k": "Do this",
-       "d": "Show your homepage for five seconds. Ask three questions. What is it? Who needs it? Why choose it?"
+       "d": "Show the top of your main page to someone for five seconds. Ask the three questions and rewrite whichever one they miss."
       }
      ]
     }
@@ -64,40 +64,40 @@
      "h": "",
      "items": [
       {
-       "b": "When should buyers see a demo?",
-       "t": "Snyder waits for a named need <a class=\"cite\" data-l=\"c0038\">Oct 2026</a>. Abel wants a 15-minute call <a class=\"cite\" data-l=\"c0049\">Aug 2026</a>. Jovanovic leads with a demo internally <a class=\"cite\" data-l=\"c0131\">Feb 2026</a>.",
+       "b": "Show the work before or after they ask?",
+       "t": "Snyder makes the mock-up only after a buyer names the need <a class=\"cite\" data-l=\"c0038\">Oct 2026</a>. Abel adds a 15-minute call before any demo <a class=\"cite\" data-l=\"c0049\">Aug 2026</a>. Jovanovic would open with a working demo, though inside a company <a class=\"cite\" data-l=\"c0131\">Feb 2026</a>.",
        "k": "For one person",
-       "d": "Test for two weeks. Half get a sample immediately. The other half get a call, then a sample within 48 hours."
+       "d": "Split your prospects for two weeks. Half get a page sent cold. The other half get a short message, a call, then a page within 48 hours. A page costs you little, so only a test can settle it."
       },
       {
-       "b": "Offer a free trial?",
-       "t": "Abel offers two or three days free or one or two months paid <a class=\"cite\" data-l=\"c0046\">Aug 2026</a>. Snyder has seen no unpaid advisers become buyers <a class=\"cite\" data-l=\"c0042\">Oct 2026</a>. Verna budgets free use as marketing <a class=\"cite\" data-l=\"c0744\">Dec 2025</a>.",
+       "b": "Are free trials worth it?",
+       "t": "Abel uses a free one of two or three days, or a paid one of one or two months <a class=\"cite\" data-l=\"c0046\">Aug 2026</a>. Snyder has yet to see unpaid advisers turn into buyers <a class=\"cite\" data-l=\"c0042\">Oct 2026</a>. Verna treats free product as marketing spend <a class=\"cite\" data-l=\"c0744\">Dec 2025</a>.",
        "k": "For one person",
-       "d": "Finish one free page in three days. Charge for further work."
+       "d": "One free page, finished in three days, then everything is paid. It proves value without a free month."
       },
       {
-       "b": "What can you borrow?",
-       "t": "Pincus copies proven features and invents one thing <a class=\"cite\" data-l=\"c0076\">Jun 2026</a>. Placek finds descriptive names blend together <a class=\"cite\" data-l=\"c1182\">Jun 2025</a>. Serrano sees similar ads attract little spend <a class=\"cite\" data-l=\"c0021\">Nov 2026</a>.",
+       "b": "Copy what works, or be different?",
+       "t": "Pincus copies the proven part and invents one thing <a class=\"cite\" data-l=\"c0076\">Jun 2026</a>. Placek says a name that describes what you do disappears among rivals <a class=\"cite\" data-l=\"c1182\">Jun 2025</a>. Serrano says near-identical ads get little spend <a class=\"cite\" data-l=\"c0021\">Nov 2026</a>.",
        "k": "For one person",
-       "d": "Borrow familiar controls. Keep your own name, look and idea."
+       "d": "Borrow the opening, controls and sharing. Keep the look, the name and the idea yours, because that is what people come to you for."
       },
       {
-       "b": "How rough is acceptable?",
-       "t": "Pincus favours cheap experiments <a class=\"cite\" data-l=\"c0078\">Jun 2026</a>. Sarantakos held Muse for safety <a class=\"cite\" data-l=\"c0009\">Nov 2026</a>. Verna wants a product people love <a class=\"cite\" data-l=\"c0748\">Dec 2025</a>.",
+       "b": "Ship it rough, or hold it back?",
+       "t": "Pincus wants many cheap, wrong versions <a class=\"cite\" data-l=\"c0078\">Jun 2026</a>. Sarantakos held Muse until it was safe, since one early mess ends trust <a class=\"cite\" data-l=\"c0009\">Nov 2026</a>. Verna says working is not enough and it must be lovable <a class=\"cite\" data-l=\"c0748\">Dec 2025</a>.",
        "k": "For one person",
-       "d": "Test rough clips and ads. Wait on anything handling customer data."
+       "d": "Rough is fine for clips and ads. Hold back anything that touches a client’s or customer’s data."
       },
       {
-       "b": "Who writes the copy?",
-       "t": "Serrano rules out AI <a class=\"cite\" data-l=\"c0030\">Nov 2026</a>. Jovanovic skips AI-sounding text <a class=\"cite\" data-l=\"c0132\">Feb 2026</a>. Shipper accepts it with human accountability <a class=\"cite\" data-l=\"c0093\">May 2026</a>.",
+       "b": "Can AI write the words people see?",
+       "t": "Serrano says no <a class=\"cite\" data-l=\"c0030\">Nov 2026</a>, and Jovanovic stops reading once text sounds like AI <a class=\"cite\" data-l=\"c0132\">Feb 2026</a>. Shipper allows it if you stand behind each line <a class=\"cite\" data-l=\"c0093\">May 2026</a>.",
        "k": "For one person",
-       "d": "Write the headline, opening and ending. AI can draft the middle."
+       "d": "Write the headline, first lines and last line yourself. Strangers judge you there, and AI can draft the middle."
       },
       {
        "b": "Specialist or builder?",
-       "t": "Singhal sees demand for builders <a class=\"cite\" data-l=\"c0110\">Apr 2026</a>. Ambrosino values specialists’ knowledge of past failures <a class=\"cite\" data-l=\"c0067\">Jun 2026</a>.",
+       "t": "Singhal says builders are wanted and information movers are not <a class=\"cite\" data-l=\"c0110\">Apr 2026</a>. Ambrosino warns that dropping specialists throws away what they know fails <a class=\"cite\" data-l=\"c0067\">Jun 2026</a>.",
        "k": "For one person",
-       "d": "Name one trade and what you build."
+       "d": "Name one trade and say that you also build, such as a designer who builds. It keeps a title people search for and shows the rarer half."
       }
      ]
     }
@@ -110,7 +110,7 @@
      "h": "",
      "items": [
       {
-       "t": "Thirteen transcripts were read in full. Suno’s needs a subscription. Its section uses free episode notes and two news reports."
+       "t": "Thirteen were read in full. The Suno transcript is only for paying subscribers, so that part comes from the free episode notes and two news reports."
       }
      ]
     },
@@ -118,12 +118,12 @@
      "h": "Jen Abel",
      "items": [
       {
-       "b": "Listen before showing slides.",
-       "t": "Ask what must change next year. Reserve the last ten minutes for samples <a class=\"cite\" data-l=\"c0048\">Jen Abel, Aug 2026</a>. Keep yours closed for 20 minutes."
+       "b": "Keep the first call free of slides.",
+       "t": "Ask what needs to change next year, and save about the last ten minutes for your work <a class=\"cite\" data-l=\"c0048\">Jen Abel, Aug 2026</a>. On the next sales call, keep the sample page closed for 20 minutes."
       },
       {
-       "b": "Reduce scope before price.",
-       "t": "Ask what price the buyer can defend <a class=\"cite\" data-l=\"c0053\">Jen Abel, Aug 2026</a>. Decide which task to remove.",
+       "b": "Do not cut the price when they balk.",
+       "t": "Ask what they feel able to defend inside <a class=\"cite\" data-l=\"c0053\">Jen Abel, Aug 2026</a>. For your own quotes, decide beforehand which piece of work you would remove instead.",
        "q": [
         {
          "id": "c0053",
@@ -135,15 +135,15 @@
        ]
       },
       {
-       "b": "Revive two quiet deals.",
-       "t": "Repeat the buyer’s reason for acting. Ask what changed <a class=\"cite\" data-l=\"c0056\">Jen Abel, Aug 2026</a>."
+       "b": "Bring quiet deals back with their own words.",
+       "t": "Remind them how important they said it was, and ask if that changed <a class=\"cite\" data-l=\"c0056\">Jen Abel, Aug 2026</a>. Send this to two silent prospects today."
       },
       {
-       "b": "Sign first.",
-       "t": "Send an editable Word contract <a class=\"cite\" data-l=\"c0055\">Jen Abel, Aug 2026</a>. Draft a two-page agreement."
+       "b": "Sign before you start.",
+       "t": "Send the contract as a Word file, because clients always edit <a class=\"cite\" data-l=\"c0055\">Jen Abel, Aug 2026</a>. Make a two-page agreement this week."
       },
       {
-       "t": "These were $100,000 software deals. A 25 to 35 percent win rate needs a few dozen deals to judge <a class=\"cite\" data-l=\"c0052\">Jen Abel, Aug 2026</a>."
+       "t": "Weak spot: the advice was built on $100,000 software deals. The healthy win rate of 25 to 35 percent needs a few dozen real deals before it means anything <a class=\"cite\" data-l=\"c0052\">Jen Abel, Aug 2026</a>."
       }
      ]
     },
@@ -151,8 +151,8 @@
      "h": "Rob Snyder",
      "items": [
       {
-       "b": "Ask what they would pay to delegate.",
-       "t": "One startup won its first contract that way <a class=\"cite\" data-l=\"c0036\">Rob Snyder, Oct 2026</a>. Record possible offers.",
+       "b": "When a call goes flat, ask what they would pay to hand over.",
+       "t": "One startup found its first contract that way <a class=\"cite\" data-l=\"c0036\">Rob Snyder, Oct 2026</a>. End every lukewarm call with this question, and log the answers as possible offers.",
        "q": [
         {
          "id": "c0036",
@@ -164,15 +164,15 @@
        ]
       },
       {
-       "b": "Price against hiring.",
-       "t": "Compare your fee with monthly salary while the role stays vacant <a class=\"cite\" data-l=\"c0039\">Rob Snyder, Oct 2026</a>."
+       "b": "Price against what they would spend without you.",
+       "t": "Compare your quote with the salary of the person they would hire instead, for each month the seat stays empty <a class=\"cite\" data-l=\"c0039\">Rob Snyder, Oct 2026</a>."
       },
       {
-       "b": "Check requests from sales calls.",
-       "t": "One leader traced every successful idea to extra buyer requests, Snyder reports <a class=\"cite\" data-l=\"c0045\">Rob Snyder, Oct 2026</a>. Test the top three."
+       "b": "Mine sales calls for extra requests.",
+       "t": "One product leader told Snyder that every idea that worked came from buyers asking for one more thing <a class=\"cite\" data-l=\"c0045\">Rob Snyder, Oct 2026</a>. Search last quarter’s call notes and test the top three as offers."
       },
       {
-       "t": "The four questions came from business software. They can fit almost any outcome in hindsight."
+       "t": "Weak spot: the four boxes can explain any result afterwards, so they are hard to prove wrong. They come from business software, not shops or creative work."
       }
      ]
     },
@@ -180,23 +180,23 @@
      "h": "Dan Shipper",
      "items": [
       {
-       "b": "Control the send button.",
-       "t": "Shipper’s assistant once emailed an investor unprompted <a class=\"cite\" data-l=\"c0094\">Dan Shipper, May 2026</a>. Require your click in the tool’s settings."
+       "b": "Take the send button away from your agents first.",
+       "t": "Shipper’s assistant usually asks, but once emailed an investor without asking <a class=\"cite\" data-l=\"c0094\">Dan Shipper, May 2026</a>. Let agents draft and only your click send. Set this in the tool, not in the prompt."
       },
       {
-       "b": "Offer agent upkeep.",
-       "t": "Every employs someone for this <a class=\"cite\" data-l=\"c0090\">Dan Shipper, May 2026</a>. Set up one launch or competitor-tracking agent and check it weekly."
+       "b": "Sell the person who looks after the agent.",
+       "t": "At Every that is a full role <a class=\"cite\" data-l=\"c0090\">Dan Shipper, May 2026</a>. If you serve clients, offer a monthly service: one agent set up for launches or competitor tracking, corrected by you each week."
       },
       {
-       "b": "Ask each team the same questions.",
-       "t": "One Every agent challenged weak answers <a class=\"cite\" data-l=\"c0092\">Dan Shipper, May 2026</a>. Show where founder, sales and support disagree."
+       "b": "Interview the client’s team with the same questions.",
+       "t": "One agent did this at Every and pushed back on weak answers <a class=\"cite\" data-l=\"c0092\">Dan Shipper, May 2026</a>. On client work, your first deliverable is where the founder, sales and support disagree."
       },
       {
-       "b": "Question the brief.",
-       "t": "AI kept patching Shipper’s failing app <a class=\"cite\" data-l=\"c0095\">Dan Shipper, May 2026</a>. Buy two hours of engineering review before launching logins or payments."
+       "b": "Ask whether the request itself is wrong.",
+       "t": "AI kept patching Shipper’s failing app and never said to start over <a class=\"cite\" data-l=\"c0095\">Dan Shipper, May 2026</a>. Pay an engineer for two hours before you launch anything with logins or payments."
       },
       {
-       "t": "Shipper sells AI consulting. Evidence covers one firm of about 30 enthusiasts, without prices or client results."
+       "t": "Weak spot: Shipper sells AI consulting, and the evidence is one firm of about 30 AI fans. No price or client result is given."
       }
      ]
     },
@@ -204,19 +204,19 @@
      "h": "Mark Pincus",
      "items": [
       {
-       "b": "Test uncertain projects.",
-       "t": "Doubt signals a project falls short of an A <a class=\"cite\" data-l=\"c0077\">Mark Pincus, Jun 2026</a>. Make three lists: requested, hopeful and personal. Give each hopeful project one test and a deadline."
+       "b": "Doubt is the answer.",
+       "t": "If you have to ask whether something is an A, it is not <a class=\"cite\" data-l=\"c0077\">Mark Pincus, Jun 2026</a>. Sort all your projects into three lists: people ask for it, I hope, I make it for me. Give each “I hope” one test and an end date."
       },
       {
-       "b": "Invite someone to finish.",
-       "t": "At Zynga, a friend playing back went with an 80 percent chance of returning within a month <a class=\"cite\" data-l=\"c0080\">Mark Pincus, Jun 2026</a>. Let one person finish a friend’s drawing."
+       "b": "Replace “share this” with “your turn”.",
+       "t": "At Zynga, a friend who played back went with an 80 percent chance of a return within a month <a class=\"cite\" data-l=\"c0080\">Mark Pincus, Jun 2026</a>. In a game or creative tool, let one person start a drawing and a friend finish it."
       },
       {
-       "b": "Start somewhere familiar.",
-       "t": "Zynga offered familiar games in three clicks <a class=\"cite\" data-l=\"c0083\">Mark Pincus, Jun 2026</a>. Make your demo playable in a minute."
+       "b": "Go where people already are and ask for little.",
+       "t": "Zynga chose games people knew, three clicks from starting <a class=\"cite\" data-l=\"c0083\">Mark Pincus, Jun 2026</a>. For a quick demo, pick something strangers know at a glance and can finish in a minute."
       },
       {
-       "t": "Facebook gave Zynga almost free reach in 2007. Art and trust grow slowly."
+       "t": "Weak spot: Facebook gave Zynga almost free reach in 2007, and that is gone. The method suits mass hits, while art and trust build slowly."
       }
      ]
     },
@@ -224,19 +224,19 @@
      "h": "Mona Sarantakos",
      "items": [
       {
-       "b": "Offer a starting point.",
-       "t": "Muse offered suggestions people could accept <a class=\"cite\" data-l=\"c0002\">Mona Sarantakos, Nov 2026</a>. Try three WhatsApp messages, including one stock enquiry."
+       "b": "Make the first move for them.",
+       "t": "People freeze at an empty box, so Muse added starts that need only a yes <a class=\"cite\" data-l=\"c0002\">Mona Sarantakos, Nov 2026</a>. For a shop, swap the plain contact line for three ready WhatsApp messages, such as one asking if a piece is in stock."
       },
       {
-       "b": "Keep one character for one reason.",
-       "t": "A placeholder stuffed animal stayed because the team felt it belonged to users <a class=\"cite\" data-l=\"c0003\">Mona Sarantakos, Nov 2026</a>. Wake one character on first touch."
+       "b": "Defend one odd character with one written reason.",
+       "t": "A placeholder stuffed animal survived because the team had a rule: this belongs to the user <a class=\"cite\" data-l=\"c0003\">Mona Sarantakos, Nov 2026</a>. On your own site, pick one character and have it wake on first touch."
       },
       {
-       "b": "Separate client accounts.",
-       "t": "One assistant disclosed a private appointment in a shared chat <a class=\"cite\" data-l=\"c0010\">Mona Sarantakos, Nov 2026</a>. Give each client separate storage, login and agent."
+       "b": "Keep every client apart.",
+       "t": "In a shared chat, one person’s assistant told another about a private doctor’s appointment, with no attack involved <a class=\"cite\" data-l=\"c0010\">Mona Sarantakos, Nov 2026</a>. If you serve clients, give each one a separate agent, folder and login."
       },
       {
-       "t": "Meta advertised heavily before referrals spread. Audience, retention and revenue figures are missing."
+       "t": "Weak spot: no user, retention or revenue figures are given. Heavy advertising by Meta came before the word of mouth."
       }
      ]
     },
@@ -244,19 +244,19 @@
      "h": "Hector Serrano",
      "items": [
       {
-       "b": "Assess outreach after 150 messages. Ten tell you little.",
-       "t": "Finding five or six creators took 150 to 250 personal messages weekly <a class=\"cite\" data-l=\"c0018\">Hector Serrano, Nov 2026</a>. Send 150 before revising. Paid offers may fare better."
+       "b": "Judge outreach on 150 messages, not ten.",
+       "t": "Finding five or six very good creators took 150 to 250 personal messages in a week <a class=\"cite\" data-l=\"c0018\">Hector Serrano, Nov 2026</a>. Do not change your offer until you have sent 150 hand-picked ones. That was an offer of paid work, so expect less."
       },
       {
-       "b": "Record a real task.",
-       "t": "Plain recordings rank among Wispr’s best ads <a class=\"cite\" data-l=\"c0024\">Hector Serrano, Nov 2026</a>. Test a 45-second clip against yours."
+       "b": "Try a plain screen recording.",
+       "t": "Some of Wispr’s best ads are its dullest <a class=\"cite\" data-l=\"c0024\">Hector Serrano, Nov 2026</a>. Film a real task in 45 seconds and test it against your current best ad."
       },
       {
-       "b": "Count enquiries.",
-       "t": "About 500 million views brought few paying users <a class=\"cite\" data-l=\"c0017\">Hector Serrano, Nov 2026</a>. Drop formats that deliver only views."
+       "b": "Count something past views.",
+       "t": "About 500 million views brought few paying users <a class=\"cite\" data-l=\"c0017\">Hector Serrano, Nov 2026</a>. Count enquiries for each post and drop the format that only wins views."
       },
       {
-       "t": "Serrano had growth and an ad budget already. Creator percentages and paid-post labels went unmentioned."
+       "t": "Weak spot: the product was already growing and the team had a real ad budget. Serrano never says what percentage creators earn, and never mentions labelling paid videos."
       }
      ]
     },
@@ -264,19 +264,19 @@
      "h": "Andrew Ambrosino",
      "items": [
       {
-       "b": "Label the draft.",
-       "t": "Polish can suggest unfinished thinking is complete <a class=\"cite\" data-l=\"c0061\">Andrew Ambrosino, Jun 2026</a>. Add one line explaining the sample uses public pages."
+       "b": "Say what stage the work is at.",
+       "t": "Polish used to mean the thinking was done, and now it misleads <a class=\"cite\" data-l=\"c0061\">Andrew Ambrosino, Jun 2026</a>. Put one line on each sample page: a first look, made from your public pages."
       },
       {
-       "b": "Retry technical failures.",
-       "t": "Ambrosino thinks Codex would have failed three months earlier with weaker models <a class=\"cite\" data-l=\"c0063\">Andrew Ambrosino, Jun 2026</a>. Revisit ideas buyers wanted."
+       "b": "Keep failed ideas on a shelf.",
+       "t": "Ambrosino believes the Codex app would have failed three months earlier with weaker models <a class=\"cite\" data-l=\"c0063\">Andrew Ambrosino, Jun 2026</a>. Retry only the ideas that AI could not build. Leave the ones nobody wanted."
       },
       {
-       "b": "Show three finished projects.",
-       "t": "Codex values people who finish unasked <a class=\"cite\" data-l=\"c0069\">Andrew Ambrosino, Jun 2026</a>. Pick three you started yourself."
+       "b": "Tell three founder-shaped stories.",
+       "t": "The Codex team likes people who start and finish things unasked <a class=\"cite\" data-l=\"c0069\">Andrew Ambrosino, Jun 2026</a>. If you are looking for a role, use three things you started and finished yourself."
       },
       {
-       "t": "OpenAI encourages staff to use its product without a cost limit."
+       "t": "Weak spot: the view is from inside OpenAI, where staff have no cost limit and are encouraged to use their own product."
       }
      ]
     },
@@ -284,19 +284,19 @@
      "h": "Nikhyl Singhal",
      "items": [
       {
-       "b": "Show experience and recent work.",
-       "t": "Singhal’s members hear founders want both <a class=\"cite\" data-l=\"c0106\">Nikhyl Singhal, Apr 2026</a>. Write one line on experience. Show three things built this month."
+       "b": "Say you have the wisdom and still do the work.",
+       "t": "Members of Singhal’s group say founders want both halves <a class=\"cite\" data-l=\"c0106\">Nikhyl Singhal, Apr 2026</a>. If you are looking for a role, open with one line on your experience. Then show three things you built this month."
       },
       {
-       "b": "Demonstrate a better process.",
-       "t": "Singhal expects marketing and sales demand about a year after product teams <a class=\"cite\" data-l=\"c0107\">Nikhyl Singhal, Apr 2026</a>. Automate one task and compare results."
+       "b": "Look for the job of changing how a department works.",
+       "t": "Singhal forecasts that marketing and sales will want this about a year after product teams <a class=\"cite\" data-l=\"c0107\">Nikhyl Singhal, Apr 2026</a>. For a client or employer, automate one repeated task and write down before and after."
       },
       {
-       "b": "Seek introductions.",
-       "t": "Singhal worries small teams hire in their own image <a class=\"cite\" data-l=\"c0109\">Nikhyl Singhal, Apr 2026</a>. Make one useful thing for each of five firms."
+       "b": "Win through seen work, not cold applications.",
+       "t": "Singhal says smaller teams hire people like themselves, and is worried by it <a class=\"cite\" data-l=\"c0109\">Nikhyl Singhal, Apr 2026</a>. Make five firms one useful thing each and ask past clients for introductions."
       },
       {
-       "t": "The estimate that half of product managers face trouble is anecdotal. Examples are mostly senior roles near San Francisco."
+       "t": "Weak spot: the claim that half of product managers are in trouble is an impression, and no company is named for the new role. Most examples are senior jobs near San Francisco."
       }
      ]
     },
@@ -304,19 +304,19 @@
      "h": "Lazar Jovanovic",
      "items": [
       {
-       "b": "Try four fixes once each.",
-       "t": "Ask the tool to retry, supply logs, consult a second AI, then restore an earlier version <a class=\"cite\" data-l=\"c0125\">Lazar Jovanovic, Feb 2026</a>."
+       "b": "Try four different fixes, once each.",
+       "t": "Let the tool fix itself, paste it the logs, ask a second AI to diagnose, then go back a few versions <a class=\"cite\" data-l=\"c0125\">Lazar Jovanovic, Feb 2026</a>. Put this in the rules file for your main project."
       },
       {
-       "b": "Publish failures too.",
-       "t": "Months of posts led to the Lovable job <a class=\"cite\" data-l=\"c0121\">Lazar Jovanovic, Feb 2026</a>. Share weekly builds, failures and decisions."
+       "b": "Share what broke.",
+       "t": "Months of public posts, failures included, led to the Lovable job <a class=\"cite\" data-l=\"c0121\">Lazar Jovanovic, Feb 2026</a>. Post weekly: what I built, what broke, what I decided."
       },
       {
-       "b": "Sell judgement.",
-       "t": "Within about a year the tool absorbed most tricks from a popular course <a class=\"cite\" data-l=\"c0134\">Lazar Jovanovic, Feb 2026</a>. Advise clients what to say and to whom."
+       "b": "Do not sell tool tricks.",
+       "t": "A popular course of workarounds was nearly all built into the tool about a year later <a class=\"cite\" data-l=\"c0134\">Lazar Jovanovic, Feb 2026</a>. Move your promise to clients to judgment: what to say, to whom, and why."
       },
       {
-       "t": "Jovanovic joined early and works for the supplier. Logins, payments and customer data need code review."
+       "t": "Weak spot: Jovanovic works for the company that sells the tool, and started early with little competition. Logins, payments and customer data still need someone who reads code."
       }
      ]
     },
@@ -324,23 +324,23 @@
      "h": "Elena Verna",
      "items": [
       {
-       "b": "Post one change.",
-       "t": "Lovable wins back users with updates more effectively than newsletters <a class=\"cite\" data-l=\"c0745\">Elena Verna, Dec 2025</a>. Show before, after and one reason for 14 days."
+       "b": "Post one small change often.",
+       "t": "Steady updates bring lapsed users back better than newsletters at Lovable <a class=\"cite\" data-l=\"c0745\">Elena Verna, Dec 2025</a>. Post a before, an after and one line on why, for 14 days."
       },
       {
-       "b": "Use your speaking voice.",
-       "t": "Buyers back teams they like <a class=\"cite\" data-l=\"c0747\">Elena Verna, Dec 2025</a>. Dictate three posts, including one mistake."
+       "b": "Sound like a person.",
+       "t": "Buyers pick a team they want to see win <a class=\"cite\" data-l=\"c0747\">Elena Verna, Dec 2025</a>. Speak three posts as voice notes, including one mistake, and fix only typos."
       },
       {
-       "b": "Propose part-time work.",
-       "t": "Lovable’s full-time AI builder started part-time without technical training <a class=\"cite\" data-l=\"c0751\">Elena Verna, Dec 2025</a>. Send a working sample."
+       "b": "Offer a paid trial.",
+       "t": "Lovable’s full-time AI builder began part-time and had no technical training <a class=\"cite\" data-l=\"c0751\">Elena Verna, Dec 2025</a>. For a role or a big client, send a working piece and propose the same start."
       },
       {
-       "b": "Review offers quarterly.",
-       "t": "Verna says Lovable must regain customers every three months <a class=\"cite\" data-l=\"c0749\">Elena Verna, Dec 2025</a>. Drop services buyers can now do free."
+       "b": "Recheck the offer every quarter.",
+       "t": "Verna says even Lovable must win its customers again every three months <a class=\"cite\" data-l=\"c0749\">Elena Verna, Dec 2025</a>. Rerun your samples with the newest model and drop what buyers can now do free."
       },
       {
-       "t": "Lovable has investor funding and immediate appeal. Handmade goods and local services change more slowly."
+       "t": "Weak spot: Lovable amazes people at once and has investor money. Handmade goods and local services change far more slowly."
       }
      ]
     },
@@ -348,8 +348,8 @@
      "h": "Phyl Terry",
      "items": [
       {
-       "b": "Ask for advice.",
-       "t": "Consult ten to fifteen people before applying <a class=\"cite\" data-l=\"c1954\">Phyl Terry, Sep 2024</a>. Book three conversations this week.",
+       "b": "Ask what they would do in your shoes.",
+       "t": "Put it to ten to fifteen people before you apply anywhere <a class=\"cite\" data-l=\"c1954\">Phyl Terry, Sep 2024</a>. If you are looking for a role, book three talks this week and ask for a view, not a job.",
        "q": [
         {
          "id": "c1954",
@@ -361,15 +361,15 @@
        ]
       },
       {
-       "b": "Draft the role’s goals.",
-       "t": "After a couple of interviews, discuss expected results live <a class=\"cite\" data-l=\"c1955\">Phyl Terry, Sep 2024</a>. Try this with clients too."
+       "b": "Write the job’s goals yourself.",
+       "t": "After a couple of interviews, share a draft of results for the role, live and not by email <a class=\"cite\" data-l=\"c1955\">Phyl Terry, Sep 2024</a>. It works as a client pitch too."
       },
       {
-       "b": "Send monthly updates.",
-       "t": "People forget within weeks <a class=\"cite\" data-l=\"c1962\">Phyl Terry, Sep 2024</a>. Keep one list of prospects and employers."
+       "b": "Send a short update each month.",
+       "t": "People forget you within weeks <a class=\"cite\" data-l=\"c1962\">Phyl Terry, Sep 2024</a>. Use one list for roles and client leads."
       },
       {
-       "t": "In 2024 Terry said 87 percent of people asking for more got it. Terry expects less in weak markets <a class=\"cite\" data-l=\"c1956\">Phyl Terry, Sep 2024</a>."
+       "t": "Weak spot: this is from 2024. Terry says 87 percent of people who ask for more get it, but expects less in a weak market <a class=\"cite\" data-l=\"c1956\">Phyl Terry, Sep 2024</a>."
       }
      ]
     },
@@ -377,19 +377,19 @@
      "h": "David Placek",
      "items": [
       {
-       "b": "Test a rival’s launch.",
-       "t": "Presenting a name as a rival’s reveals what people imagine <a class=\"cite\" data-l=\"c1180\">David Placek, Jun 2025</a>. Ask five friends, record answers, then explain."
+       "b": "Test a name as if a rival had launched it.",
+       "t": "Asking for opinions invites criticism, while this shows what people imagine <a class=\"cite\" data-l=\"c1180\">David Placek, Jun 2025</a>. For your next product or offer, ask five friends, write down their words, then tell them the truth."
       },
       {
-       "b": "Avoid rivals’ wording.",
-       "t": "Microsoft’s Azure stood apart from other cloud names <a class=\"cite\" data-l=\"c1182\">David Placek, Jun 2025</a>. Check 20 rivals for repeated words."
+       "b": "Ban the words rivals share.",
+       "t": "Microsoft’s Azure avoided drowning among cloud names <a class=\"cite\" data-l=\"c1182\">David Placek, Jun 2025</a>. List 20 rivals and mark the words they share. Add a plain line saying what you do."
       },
       {
-       "b": "Hold advice hours.",
-       "t": "Placek still does this to build relationships <a class=\"cite\" data-l=\"c1191\">David Placek, Jun 2025</a>. Offer two 20-minute slots weekly: one page, three fixes."
+       "b": "Hold short advice hours.",
+       "t": "Placek still does, as a long game <a class=\"cite\" data-l=\"c1191\">David Placek, Jun 2025</a>. Offer two 20-minute slots a week: bring one page, leave with three fixes."
       },
       {
-       "t": "A naming firm funded the private research. Use letter sounds to break ties <a class=\"cite\" data-l=\"c1187\">David Placek, Jun 2025</a>."
+       "t": "Weak spot: the research is private and paid for by a naming firm. Use its letter-sound findings to break ties, not to decide <a class=\"cite\" data-l=\"c1187\">David Placek, Jun 2025</a>."
       }
      ]
     },
@@ -397,19 +397,19 @@
      "h": "Emily Kramer",
      "items": [
       {
-       "b": "Check where posts went.",
-       "t": "Unseen posts need distribution <a class=\"cite\" data-l=\"c3841\">Emily Kramer, Sep 2022</a>. Trace your last ten before writing more."
+       "b": "Ask whether you lack something to say or a way to spread it.",
+       "t": "Good posts nobody sees need spreading, not more making <a class=\"cite\" data-l=\"c3841\">Emily Kramer, Sep 2022</a>. Check where your last ten pieces went before you write another."
       },
       {
-       "b": "Agree five points first.",
-       "t": "Cover goal, audience, angle, channels and approvers <a class=\"cite\" data-l=\"c3843\">Emily Kramer, Sep 2022</a>. Get agreement before drafting."
+       "b": "Write five lines before any big piece.",
+       "t": "Goals, audience, creative angle, channels and who must agree <a class=\"cite\" data-l=\"c3843\">Emily Kramer, Sep 2022</a>. On client work, get a yes on these before AI drafts anything."
       },
       {
-       "b": "Picture 50 orders tomorrow.",
-       "t": "Fix what would break before buying ads <a class=\"cite\" data-l=\"c3849\">Emily Kramer, Sep 2022</a>."
+       "b": "Picture the rush first.",
+       "t": "If you run a shop, imagine 50 orders tomorrow, and fix what would fail before you buy ads <a class=\"cite\" data-l=\"c3849\">Emily Kramer, Sep 2022</a>."
       },
       {
-       "t": "The 2022 examples predate current AI tools and mostly concern business sales."
+       "t": "Weak spot: this is from 2022, before today’s AI tools, and draws mostly on companies that sell to other companies."
       }
      ]
     },
@@ -417,19 +417,19 @@
      "h": "Jack Brody, Suno (not read in full)",
      "items": [
       {
-       "b": "Invite fan remixes.",
-       "t": "Brody told Axios artists could opt into paid remixes (<a href=\"https://axios.com/2026/09/09/suno-v6-ai-music-warner-bmg\">Axios, September 2026</a>). Let visitors recolour one signed piece and buy it."
+       "b": "Let fans change the work, not only look at it.",
+       "t": "Brody told Axios that artists will be able to opt in to fan remixes and get paid for them (<a href=\"https://axios.com/2026/09/09/suno-v6-ai-music-warner-bmg\">Axios, September 2026</a>). If you make visual work, let visitors recolour or remix one piece, then sell the result back to them with your name on it."
       },
       {
-       "b": "Record your sources.",
-       "t": "Suno shares revenue with Warner Music, BMG and Believe. Universal and Sony sued again in September (<a href=\"https://www.musicbusinessworldwide.com/suno-is-far-beyond-2m-subscribers-and-300m-in-revenue-says-mikey-shulman-who-argues-its-good-that-ai-music-has-no-firm-rules-of-the-road-yet/\">Music Business Worldwide, October 2026</a>). Record each piece’s materials."
+       "b": "Know where your material comes from before it takes off.",
+       "t": "Suno now shares revenue with Warner Music, BMG and Believe, while Universal and Sony sued it again in September (<a href=\"https://www.musicbusinessworldwide.com/suno-is-far-beyond-2m-subscribers-and-300m-in-revenue-says-mikey-shulman-who-argues-its-good-that-ai-music-has-no-firm-rules-of-the-road-yet/\">Music Business Worldwide, October 2026</a>). Keep a short record of what each thing you publish was made from."
       },
       {
-       "b": "How narrow an audience?",
-       "t": "The <a href=\"https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new\">episode notes</a> say Brody questions choosing a narrow audience first. Snyder and Terry favour it. Brody’s full reasoning was unavailable."
+       "b": "The narrow audience rule is being questioned.",
+       "t": "The <a href=\"https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new\">episode notes</a> say Brody no longer believes you must pick a narrow audience first. Snyder and Terry say the opposite. The reasons are in the part we could not read, so stay narrow for client work and open for side projects."
       },
       {
-       "t": "Suno faces a lawsuit. The free episode covers music rights from 9:45."
+       "t": "Weak spot: this is a company under lawsuit describing itself. The episode is free to listen to, and the part on music rights starts at 9:45."
       }
      ]
     }

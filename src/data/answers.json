@@ -3,7 +3,7 @@
   "id": "idea-worth-building",
   "j": "demand",
   "q": "How do I know if my idea is worth building?",
-  "short": "Try selling a rough version before you build it. If a few strangers pay, share a login or send a file to try it, start building. Compliments alone can wait.",
+  "short": "Try to sell it before you build it. If a few strangers hand over money, a login or a file for a rough version, build. If they only say nice things, don’t.",
   "steps": [
    {
     "t": "Put the promise and price on one page. Show it to five likely buyers and ask for a pre-order.",
@@ -12,7 +12,7 @@
     ]
    },
    {
-    "t": "Do the job by hand for the first buyers. Note where each step breaks down.",
+    "t": "Do the job by hand for the first people who say yes, and note every step that breaks.",
     "l": [
      "c2610",
      "c3936"
@@ -28,7 +28,7 @@
   "evidence": [
    {
     "l": "c2766",
-    "t": "A team planned three years and $18 million of work on more efficient data centre equipment. Buyers shown only a brochure laughed, because someone else pays the running costs."
+    "t": "A team planned three years and $18 million of work on more efficient data center equipment. Buyers shown only a brochure laughed, because someone else pays the running costs."
    },
    {
     "l": "c3936",
@@ -39,8 +39,8 @@
     "t": "Wealthfront heard strong yeses to its prototypes of automatic money management. After launch it helped existing customers save more, but few people came for it."
    }
   ],
-  "split": "Eric Ries and Tara Seshan test the promise with a brochure or pitch. Elena Verna builds a rough version to see whether the idea still appeals. If it takes an hour, build it. If it takes a month, try selling it first.",
-  "watch": "Count deposits, logins and files people share. If buyers care about look or feel, let them try the product first.",
+  "split": "Eric Ries and Tara Seshan test the promise first, with a brochure or a pitch. Elena Verna builds a rough version first, because an idea that sounds brilliant often loses its magic once you can see it. If it takes an hour to build, build it. If it takes a month, sell it first.",
+  "watch": "Compliments aren’t demand. Count deposits, logins and files handed over. If people buy your thing for its look or feel, let them touch it or try it first.",
   "related": [
    "customer-interview-questions",
    "product-market-fit",
@@ -56,10 +56,10 @@
   "id": "customer-interview-questions",
   "j": "demand",
   "q": "What should I ask in a customer interview?",
-  "short": "Ask about the last time the customer did the job. Keep asking what happened next. A real example tells you more than a polite guess about what they might buy.",
+  "short": "Ask about the last time they did the thing, then keep asking what happened next. Skip “would you use this?”, because people are polite and bad at guessing.",
   "steps": [
    {
-    "t": "Ask them to describe the last time they did the job. Keep asking what happened next until they finish.",
+    "t": "Open with “tell me about the last time you…”, then ask only “what happened next?” for as long as they’ll talk.",
     "l": [
      "c4018",
      "c4072"
@@ -72,7 +72,7 @@
     ]
    },
    {
-    "t": "Ask what else you should have asked. Give them ten seconds to answer.",
+    "t": "Finish with “what should I have asked you?” and stay quiet for ten seconds.",
     "l": [
      "c3362"
     ]
@@ -81,7 +81,7 @@
   "evidence": [
    {
     "l": "c4018",
-    "t": "People can give a quick answer about what they like. A recent example shows where they got stuck."
+    "t": "Asked what they like, people make up a quick answer. Asked for the last real time, they show you where they got stuck."
    },
    {
     "l": "c4072",
@@ -107,10 +107,10 @@
   "id": "product-market-fit",
   "j": "demand",
   "q": "How do I know if I have product-market fit?",
-  "short": "Ask recent users how they’d feel if they lost access. Around 40% saying “very disappointed” is an early sign of demand. Check how many actually come back.",
+  "short": "Ask recent users how they’d feel if they could no longer use it. Around 40% saying “very disappointed” is a good early sign. People coming back is the real proof.",
   "steps": [
    {
-    "t": "Ask everyone who used the product at least twice in the last two weeks. Aim for 30 replies.",
+    "t": "Send that one question to everyone who used it at least twice in the last two weeks. Aim for 30 replies.",
     "l": [
      "c1975"
     ]
@@ -160,7 +160,7 @@
   "id": "first-customers",
   "j": "selling",
   "q": "How do I get my first ten customers?",
-  "short": "Choose your first customers one by one. Write to each personally and offer to do the work yourself. Expect most messages to go unanswered.",
+  "short": "Get your first ten customers by hand. Write to people you chose one by one, do the work for them yourself, and expect most messages to get no answer.",
   "steps": [
    {
     "t": "Write down ten buyers’ names, the message you’ll send and the price before you build more.",
@@ -175,7 +175,7 @@
     ]
    },
    {
-    "t": "Group your sales calls in batches of ten. After each batch, improve your answer to one question you struggled with.",
+    "t": "On sales calls, pitch in batches of ten. Between batches, fix the one question you fumbled.",
     "l": [
      "c3584"
     ]
@@ -210,7 +210,7 @@
   "id": "cold-email",
   "j": "selling",
   "q": "How do I write a cold email that gets a reply?",
-  "short": "Write two or three lines about one thing you noticed about the recipient. Finish with a small request. Cut any opening that would fit 100 other people.",
+  "short": "Write two or three lines about one thing you noticed about them, then make a small ask. If the opening would fit 100 other people, delete it.",
   "steps": [
    {
     "t": "Replace your first line with something only this person would recognise.",
@@ -263,7 +263,7 @@
   "id": "prospect-went-quiet",
   "j": "selling",
   "q": "What do I do when a prospect goes quiet?",
-  "short": "Give the buyer an easy way to say no. Remind them what they said mattered. Ask whether that has changed. Offer a smaller first step.",
+  "short": "Give them an easy way to say no. Quote back what they told you mattered, ask if that has changed, and offer a smaller first step.",
   "steps": [
    {
     "t": "Send this today: “I sense this may not be the right time. Did I misread that?”",
@@ -367,7 +367,7 @@
   "id": "explain-what-you-do",
   "j": "marketing",
   "q": "How do I explain what my product does?",
-  "short": "Describe your business in your customers’ words. Explain it aloud to a friend. Write down what you said and trim it to one sentence.",
+  "short": "Use your customers’ words, not yours. Say it out loud to a friend, write down exactly what you said, and cut until it’s one sentence.",
   "steps": [
    {
     "t": "Ask ten people who know your business: “In one sentence, what do I do?” Compare the answers.",
@@ -417,7 +417,7 @@
   "id": "landing-page",
   "j": "marketing",
   "q": "How do I write a landing page that works?",
-  "short": "Write a headline and button that make sense together on a phone. Borrow the words your customers use to describe what they get.",
+  "short": "Make the headline and the button make sense on their own, on a phone. Take the words from what customers told you, not from a famous company’s page.",
   "steps": [
    {
     "t": "Ask five buyers what they get from you. Ask why it matters. Try their second answer as your headline, word for word.",
@@ -432,7 +432,7 @@
     ]
    },
    {
-    "t": "Answer the five questions buyers keep asking.",
+    "t": "Turn the five questions buyers keep asking into answers on the page.",
     "l": [
      "c1271"
     ]
@@ -464,7 +464,7 @@
   "id": "customers-leaving",
   "j": "growth",
   "q": "How do I stop customers leaving?",
-  "short": "Ask why your last five customers left. Start with that reason. A card may have failed, a subscriber may have needed a pause, or the product may have suited other customers better.",
+  "short": "Find out why the last five left and fix only that. Often it’s something dull, like a failed card or no way to pause, or they were the wrong customers to begin with.",
   "steps": [
    {
     "t": "Ask your last five customers why they left. If they needed a break, put an option to pause for a month beside the cancel button.",
@@ -566,7 +566,7 @@
   "id": "word-of-mouth",
   "j": "growth",
   "q": "How do I get customers to tell other people?",
-  "short": "Ask your happiest customers which detail they tell friends about. Improve it or give them a surprise worth sharing. Referral rewards help once people already talk about you.",
+  "short": "Make one part of it surprising enough to mention, then make your happiest customers happier. A referral reward only speeds up talk that is already happening.",
   "steps": [
    {
     "t": "Ask your last ten customers how they heard of you and what words were used. Improve the detail they repeat.",
@@ -581,7 +581,7 @@
     ]
    },
    {
-    "t": "Add a small surprise you haven’t promised on the box. If nobody mentions it, try another.",
+    "t": "Add a small surprise that isn’t on the box, and see if people mention it. If not, try another.",
     "l": [
      "c3187"
     ]
@@ -594,7 +594,7 @@
    },
    {
     "l": "c1983",
-    "t": "Dropbox customers already recommended it before it offered a reward. A reward alone gives people little to talk about."
+    "t": "Dropbox already had strong word of mouth before its famous reward. Copycats add rewards to products nobody talks about."
    },
    {
     "l": "c3187",
@@ -618,7 +618,7 @@
   "id": "what-to-charge",
   "j": "strategy",
   "q": "How much should I charge?",
-  "short": "Price the result your buyer gets. Ask what it’s worth to them or what they’d spend to get it another way.",
+  "short": "Charge for what the result is worth to the buyer, or what they’d spend to get it without you. Your hours and costs are your problem, not theirs.",
   "steps": [
    {
     "t": "Ask ten prospects which price feels acceptable, which feels expensive and which feels absurd. Look for the number where many switch from acceptable to expensive.",
@@ -703,7 +703,7 @@
    },
    {
     "l": "c2976",
-    "t": "Technology changes can date a feature plan. Customer problems can last for years."
+    "t": "Feature plans break when technology shifts. The struggles people have last for years."
    }
   ],
   "split": "Simon Willison builds three versions and picks one, since rough versions are now almost free. Crystal Widjaja sells the feature by hand first and builds nothing. Sell first if you doubt anyone wants it. Build three if you doubt how it should work.",
@@ -726,7 +726,7 @@
   "short": "Use one page to name the problem holding you back. Set out the few things you’ll do about it and the work you’ll turn down. Make a choice someone could reasonably disagree with.",
   "steps": [
    {
-    "t": "Write three possible reasons you don’t have enough clients. Which does the evidence from your last ten leads support?",
+    "t": "Finish this sentence three ways: “We don’t have enough clients because…”. Check which one your last ten leads support.",
     "l": [
      "c2526"
     ]
@@ -775,7 +775,7 @@
   "id": "develop-taste",
   "j": "design",
   "q": "How do I develop good taste?",
-  "short": "Rank examples of work you love. Explain why your favourites deserve their place. That practice helps you develop taste.",
+  "short": "Look closely at work you love, rank it, and say why. Taste grows from having opinions you can explain, and it can be learned.",
   "steps": [
    {
     "t": "Pick one thing you love, such as book covers. Collect 30 examples, rank them, and write blunt reasons for the top five.",
@@ -790,7 +790,7 @@
     ]
    },
    {
-    "t": "Sort your last 20 pieces into two piles by quality. Give each piece a line explaining your choice.",
+    "t": "Sort your last 20 pieces into great and not great, with one line on why.",
     "l": [
      "c3250"
     ]
@@ -811,7 +811,7 @@
    }
   ],
   "split": "Alex Komoroske calls taste the gap between your work and what AI would write. Melvin Johnson says words like taste improve nothing until you turn them into checks you can score. Start with the pile you love, then write the checks from it.",
-  "watch": "Look beyond screens for examples to avoid copying the same work as everyone else.",
+  "watch": "Look outside screens too, or you’ll copy everyone else.",
   "related": [
    "good-enough-to-ship",
    "ai-design-not-generic",
@@ -828,7 +828,7 @@
   "id": "good-enough-to-ship",
   "j": "design",
   "q": "When is my work good enough to ship?",
-  "short": "Ship when the product delivers what you promised the person you built it for. Write down what counts as finished before you start.",
+  "short": "Ship it when it does what you said it would for the person you named. Write down what done means before you start, then stop when every line is true.",
   "steps": [
    {
     "t": "Write five conditions the product must meet. Save new requests for the next version.",
@@ -864,7 +864,7 @@
    }
   ],
   "split": "Nabeel S. Qureshi measures work against the best ever made, because without a great example you settle in the middle. Use that to learn, and Seth Godin’s rule to finish: once it meets the spec, you’re done.",
-  "watch": "Dylan Field says physical goods need to meet the quality standard from day one. You can’t update them later.",
+  "watch": "Physical goods are different. Dylan Field says they need quality from day one, because you can’t update them later.",
   "related": [
    "develop-taste",
    "what-to-build-next",
@@ -880,7 +880,7 @@
   "id": "ai-design-not-generic",
   "j": "design",
   "q": "How do I stop AI designs looking generic?",
-  "short": "Start your AI design with a drawing, photo or pattern of your own. Tell the model which familiar designs to avoid.",
+  "short": "Give it something of your own to start from, and ban the obvious. Left alone, AI heads for the average.",
   "steps": [
    {
     "t": "List the three designs you see most often on similar pages. Rule them out and ask for four alternatives.",
@@ -912,7 +912,7 @@
    },
    {
     "l": "c1728",
-    "t": "Security shows usually trade on fear, with red and black booths. Wiz spent the same money on a bright Wizard of Oz booth. Five times as many people stopped as the year before."
+    "t": "Security shows are red, black and fear. Wiz spent the same money on a bright Wizard of Oz booth, and five times as many people stopped as the year before."
    }
   ],
   "watch": "Don’t sell polish alone. Andrew Ambrosino expects models to get pretty good at design, and Karri Saarinen says looks earn you a glance but never win on their own.",
@@ -930,10 +930,10 @@
   "id": "build-app-without-coding",
   "j": "building",
   "q": "Can I build an app with AI if I can’t code?",
-  "short": "You can build an app with AI if you plan the work before it writes code. Use established services for payments, logins and customer data.",
+  "short": "Yes, if you plan before it codes and keep it away from the risky parts. Use established services for payments, logins and customer data.",
   "steps": [
    {
-    "t": "Ask the AI to hold off writing code. Have it ask questions until you can explain the plan to a customer.",
+    "t": "Start with “do not write code yet”. Have it ask you questions and explain the plan until you could explain it to a customer.",
     "l": [
      "c0612",
      "c0680"
@@ -984,7 +984,7 @@
   "id": "better-ai-results",
   "j": "building",
   "q": "How do I get better results from AI?",
-  "short": "Give the AI examples of good work and the facts it needs for this request. Save a few test requests to see whether a change improves the answers.",
+  "short": "Show it good examples instead of writing longer instructions, and give it the facts it can’t guess. Then keep a few test requests, so you know if a change helped.",
   "steps": [
    {
     "t": "Pair your three best answers with the requests that produced them. Paste the pairs above each new request of that kind.",
@@ -1043,13 +1043,13 @@
     ]
    },
    {
-    "t": "Ask what stops the AI checking its own work. Have it fix that until it can open the page and test it.",
+    "t": "Ask it “why can’t you verify your own work here? Fix that.” Repeat until it opens the page and tests it.",
     "l": [
      "c0755"
     ]
    },
    {
-    "t": "In a fresh message, ask which three claims look doubtful without redoing the work. Check those first.",
+    "t": "When it’s done, ask in a new message: “Without redoing the work, which three claims look off?” Check those first. It’s a quick filter, not proof.",
     "l": [
      "c0246"
     ]
@@ -1095,7 +1095,7 @@
     ]
    },
    {
-    "t": "Let agents draft messages and keep sending in your hands. Enforce that in the tool settings.",
+    "t": "Let agents write drafts and keep the sending for yourself. Set that in the tool’s settings, not in the prompt.",
     "l": [
      "c0094"
     ]
@@ -1134,7 +1134,7 @@
   "id": "prompt-injection",
   "j": "security",
   "q": "What is prompt injection, and how do I avoid it?",
-  "short": "Prompt injection happens when an AI follows instructions hidden in something it reads, such as an email or a web page. Limit what the AI can access and send.",
+  "short": "Prompt injection is when an AI follows instructions hidden in something it reads, such as an email or a web page. You can’t stop it by asking the AI to be careful, so limit what it can reach and send.",
   "steps": [
    {
     "t": "Tell each agent the one place it may take orders from. Then email it a fake order as a test.",
@@ -1150,7 +1150,7 @@
     ]
    },
    {
-    "t": "Use your strongest model to read mail or web pages. Require your approval before it can send files or money.",
+    "t": "Let only your strongest model read mail or web pages, and never let that one send files or money without your yes.",
     "l": [
      "c0198"
     ]
@@ -1186,7 +1186,7 @@
   "id": "client-security-questions",
   "j": "security",
   "q": "What will clients ask about security and AI?",
-  "short": "Send clients half a page before they ask. Name the AI you use. Explain who can see their data, whether it trains the model and who answers for mistakes.",
+  "short": "Clients will ask which AI you use, whether their data trains it, who can see it and who answers for mistakes. Write half a page now and send it before they ask.",
   "steps": [
    {
     "t": "Check your suppliers’ settings. Tell clients which models you use, what data you send, what gets kept and whether their data trains a model.",
@@ -1221,7 +1221,7 @@
     "t": "Graham praises Clay’s public AI writing policy because it is about owning what you ship, not about hiding or banning AI."
    }
   ],
-  "watch": "Some clients need the audit before they can buy. At that point Linear couldn’t serve Fortune 500 firms.",
+  "watch": "Some clients need the audit before they can buy. Linear couldn’t serve Fortune 500 firms at the time.",
   "related": [
    "ai-agent-access",
    "prompt-injection",
@@ -1233,7 +1233,7 @@
   "id": "too-much-to-do",
   "j": "operating",
   "q": "What do I do first when everything is my job?",
-  "short": "Choose the one thing each project must do well this month. Let other flaws wait. Schedule three tasks a day instead of thirty.",
+  "short": "Pick the one thing each project must do well this month, and let the rest be rough. Each day, carry three tasks, not thirty.",
   "steps": [
    {
     "t": "Empty your head into one note tonight. Each morning, copy only three things onto a card.",
@@ -1283,7 +1283,7 @@
   "id": "missed-deadlines",
   "j": "operating",
   "q": "Why do my projects run late, and what helps?",
-  "short": "Set a time limit before you estimate the work. Define the smallest version that solves the problem within that time.",
+  "short": "You’re guessing the size of something you haven’t defined. Decide how much time it deserves first, then cut the work until it fits.",
   "steps": [
    {
     "t": "Write three versions of the job: two days, four days, eight days. Pick the smallest that still solves the whole problem.",
@@ -1292,7 +1292,7 @@
     ]
    },
    {
-    "t": "Decide which two you’ll hold fixed before you start the work. Choose among quality, features and deadline.",
+    "t": "Of quality, features and deadline, pick the two you’re keeping before you start.",
     "l": [
      "c2137"
     ]
@@ -1338,7 +1338,7 @@
   "short": "Start with two numbers. Track one measure of the value customers get and one of the money coming back. Drop any measure that wouldn’t change a decision.",
   "steps": [
    {
-    "t": "For client work, one measure could be pages live and working. The other could be revenue.",
+    "t": "Pick one of each. For client work, that could be pages live and working, plus revenue.",
     "l": [
      "c2896"
     ]
@@ -1372,7 +1372,7 @@
    }
   ],
   "split": "Mike Krieger says obsessing over a dashboard is often a way to convince yourself, and admits to having no good answer yet for what to use instead. Keep the two numbers, and keep listening to customers.",
-  "watch": "Track a number only if you can explain why an increase would be good.",
+  "watch": "If you can’t finish the sentence “up means better because…”, don’t track it.",
   "related": [
    "simple-strategy",
    "customers-leaving",
@@ -1388,7 +1388,7 @@
   "id": "hard-feedback",
   "j": "people",
   "q": "How do I give hard feedback?",
-  "short": "Agree early that you’ll give each other honest feedback. When something goes wrong, remind them you’re on the same side. Describe what happened and ask what’s going on.",
+  "short": "Say you’re on the same side, name the behaviour and not the person, then ask what is going on. It goes better if you agreed to be honest before anything went wrong.",
   "steps": [
    {
     "t": "Write four lines first: the bare fact, how you feel, the need behind it, and one small request.",
@@ -1397,13 +1397,13 @@
     ]
    },
    {
-    "t": "Start by saying you’re on the same team. Then state the fact. The invoice, for example, is three weeks late.",
+    "t": "Open with “we’re on the same team”, then the fact: “the invoice is three weeks late”.",
     "l": [
      "c0647"
     ]
    },
    {
-    "t": "At the start of your next project, ask them to tell you when something feels wrong. Ask if you can do the same.",
+    "t": "At your next kickoff, ask for honesty both ways: “tell me the moment something feels off, and may I do the same?”",
     "l": [
      "c0967"
     ]
@@ -1412,7 +1412,7 @@
   "evidence": [
    {
     "l": "c0647",
-    "t": "People get defensive when they hear a judgement on who they are, and then nobody discusses the actual problem."
+    "t": "People get defensive when they hear a judgment on who they are, and then nobody discusses the actual problem."
    },
    {
     "l": "c0967",
@@ -1438,7 +1438,7 @@
   "id": "say-no",
   "j": "people",
   "q": "How do I say no without burning a bridge?",
-  "short": "Show what the extra work would delay. If it pushes the landing page back to Friday, let the client choose which comes first.",
+  "short": "Say what it would cost and let them choose. “I can do that, and the landing page moves to Friday. Which should come first?”",
   "steps": [
    {
     "t": "Give three options. Say what each would delay and which you recommend.",
@@ -1488,7 +1488,7 @@
   "id": "first-hire",
   "j": "people",
   "q": "When should I hire my first person?",
-  "short": "Cut unnecessary work and automate what you can. If there’s still too much to do and sales can cover the cost, hire a contractor for a specific task.",
+  "short": "Hire when the work is still too much after you’ve cut it, automated it and closed enough sales to pay for it. Start with a contractor for one narrow job, not an employee.",
   "steps": [
    {
     "t": "Compare the days you’ve promised this quarter with the days available. Consider hiring if the gap persists after two quarters.",
@@ -1535,7 +1535,7 @@
   "id": "public-speaking",
   "j": "speaking",
   "q": "How do I get better at public speaking?",
-  "short": "Practise your talk aloud each day. Learn the points well enough to put them in your own words. You can use nervous energy while you speak.",
+  "short": "Practise out loud, a little every day, and learn the points instead of the script. Nerves don’t have to go away. You learn to use them.",
   "steps": [
    {
     "t": "Say your talk in three minutes, then two, one and 30 seconds. Then build it back up.",
@@ -1586,7 +1586,7 @@
   "short": "Put your point in the first three sentences. Use words you’d say aloud. Cut anything that doesn’t help the reader act.",
   "steps": [
    {
-    "t": "Explain the point to a friend in one breath. Write down the words you used.",
+    "t": "Say it aloud to a friend in one breath, then write down exactly that.",
     "l": [
      "c2745",
      "c2395"
@@ -1619,7 +1619,7 @@
     "t": "Yien judges writing by whether it moves someone to do something. Even sentence lengths make the brain tune out."
    }
   ],
-  "watch": "When the work needs your judgement, write three rough sentences before using AI. Give it routine updates and check the facts.",
+  "watch": "Where your own judgment matters, write three rough sentences before you open AI. Let it do the routine updates, and check the facts.",
   "related": [
    "explain-what-you-do",
    "tell-a-story",
@@ -1670,7 +1670,7 @@
    }
   ],
   "split": "For a story, Matthew Dicks saves the point for the end. For a pitch, Megan Cook says what you want from the room first. If they’re busy, ask first and then tell the story.",
-  "watch": "Allow time to rehearse. Petra Wille sets aside an hour or two a day for two weeks.",
+  "watch": "It takes work. Petra Wille allows an hour or two a day for two weeks.",
   "related": [
    "public-speaking",
    "writing-people-read",
@@ -1689,7 +1689,7 @@
   "short": "Watch for work that feels dull, chaotic or pointless, even when your hours are manageable. Act on early signs of strain. Drop work that drains you and goes nowhere.",
   "steps": [
    {
-    "t": "For two weeks, mark each block of work as soon as it ends. Use green if it gave you energy, yellow if you felt neutral and red if it drained you.",
+    "t": "For two weeks, colour each block of work right after it ends: green gave energy, yellow neutral, red drained.",
     "l": [
      "c3976"
     ]
@@ -1737,7 +1737,7 @@
   "id": "imposter-syndrome",
   "j": "self",
   "q": "How do I stop feeling like an impostor?",
-  "short": "Give your inner critic a name. Write down what it says before the next pitch. You can go ahead while you still feel doubt.",
+  "short": "You don’t have to silence the voice. Give it a name, write down what it says, and do the thing anyway.",
   "steps": [
    {
     "t": "Name your critic. Before the next pitch, write down its line, thank it, and go ahead.",
@@ -1765,7 +1765,7 @@
    },
    {
     "l": "c1581",
-    "t": "Weaver puts each fear on paper. Worry about funding then becomes a practical task, such as making a funding plan."
+    "t": "On paper, says Weaver, “I could never fund this” becomes “make a funding plan”, an ordinary problem like others you’ve solved."
    },
    {
     "l": "c0970",
@@ -1789,7 +1789,7 @@
   "id": "time-to-focus",
   "j": "self",
   "q": "How do I find time for deep work?",
-  "short": "Reserve about two hours for focused work when you’re at your best. Put that time on your calendar first. Give messages two fixed slots.",
+  "short": "Reserve about two hours a day for focused work, at the time you’re at your best. Put it on your calendar before anything else, and give messages two fixed slots.",
   "steps": [
    {
     "t": "On Sunday, spend ten minutes reserving time for each kind of work. Defer what won’t fit this week.",
@@ -1798,7 +1798,7 @@
     ]
    },
    {
-    "t": "Finish your thinking time before opening messages for the first time that day.",
+    "t": "Do your thinking before the first message slot, and open nothing until it ends.",
     "l": [
      "c2590"
     ]
@@ -1845,7 +1845,7 @@
     ]
    },
    {
-    "t": "Put five small projects on one page. For each, show the problem, what you made and what you learnt.",
+    "t": "Put five small projects on one page. For each, show the problem, what you made and what you learned.",
     "l": [
      "c1734"
     ]
@@ -1860,7 +1860,7 @@
   "evidence": [
    {
     "l": "c3202",
-    "t": "Omojola asked to see candidates who had been founders. Screening had already ruled them out."
+    "t": "Omojola asked for candidates who had been founders and never got any. The screening had removed them."
    },
    {
     "l": "c1955",
@@ -1886,7 +1886,7 @@
   "id": "negotiate-salary",
   "j": "careers",
   "q": "How do I negotiate a better offer?",
-  "short": "Agree on what you need to do the job well. Then name your salary figure and ask whether they’re open to it.",
+  "short": "First agree on what you need to do the job well. Then ask “are you open to…” with a number.",
   "steps": [
    {
     "t": "List three things you need to meet the goals. Discuss those before you name your figure.",
@@ -1895,7 +1895,7 @@
     ]
    },
    {
-    "t": "Counter the opening offer with one change to the price, scope or date. Explain how it helps them too.",
+    "t": "Answer an opening offer with one specific counter: a different price, scope or date, and why it works for them too.",
     "l": [
      "c0926"
     ]
@@ -1948,7 +1948,7 @@
     ]
    },
    {
-    "t": "Write three lines about finished work. Cover the problem, what changed and what others can copy.",
+    "t": "Write three lines on something you finished: the problem, what changed, and what others can copy.",
     "l": [
      "c2011"
     ]
@@ -1989,10 +1989,10 @@
   "id": "will-ai-take-my-job",
   "j": "future",
   "q": "Will AI take my job?",
-  "short": "Nobody knows which jobs AI will replace. Focus on work that can keep improving and needs a person to judge its quality.",
+  "short": "Nobody knows if AI will take your job, and the guests don’t agree. The safest bet is work that can always be done better and needs a person to judge it.",
   "steps": [
    {
-    "t": "Give AI one full day of your real work, and write down where it needed your judgement.",
+    "t": "Give AI one full day of your real work, and write down where it needed your judgment.",
     "l": [
      "c0479"
     ]
@@ -2004,7 +2004,7 @@
     ]
    },
    {
-    "t": "Sort your work by who can check the result. Hand over the tasks a machine can check. Build your reputation on the work that needs human judgement.",
+    "t": "Sort your work by who can check the result. Hand over the tasks a machine can check. Build your reputation on the work that needs human judgment.",
     "l": [
      "c1456"
     ]
@@ -2025,7 +2025,7 @@
    }
   ],
   "split": "Ben Mann expects jobs with a ceiling to be replaced. Dan Shipper expects jobs to shift, not vanish. Jason Lemkin has seen them go quietly: SaaStr fired nobody, but when two salespeople quit, agents took their desks. Lemkin still expects more sales jobs overall.",
-  "watch": "Several guests sell AI. Benedict Evans says the future of entry-level professional jobs is still unclear.",
+  "watch": "Several of these guests sell AI. And Benedict Evans says entry-level professional jobs are a real open question.",
   "related": [
    "skills-that-matter",
    "one-person-company",
@@ -2040,7 +2040,7 @@
   "id": "skills-that-matter",
   "j": "future",
   "q": "Which skills will still matter with AI?",
-  "short": "Practise judging what’s worth making and how good it needs to be. Let AI help with tasks where decent work is enough. Give your time to the one or two skills where you need to excel.",
+  "short": "Judgment will matter most: knowing what is worth making and what is good. AI lifts your weak skills to decent, so spend your time on the one or two where only excellent will do.",
   "steps": [
    {
     "t": "List the jobs where decent work is enough. Give those to AI. Pick two that need your best work and protect time for them.",
@@ -2072,7 +2072,7 @@
    },
    {
     "l": "c0784",
-    "t": "Cohen keeps five things for people: vision, empathy, communication, creativity and, above all, judgement."
+    "t": "Cohen keeps five things for people: vision, empathy, communication, creativity and, above all, judgment."
    }
   ],
   "split": "Karina Nguyen said in early 2025 that taste is hard to teach a model, while working on teaching it. Eric Ries says nobody can forecast AI well, so choose moves that make sense in many futures. Ries meant ethical choices, but the same test works for skills.",
@@ -2091,7 +2091,7 @@
   "id": "one-person-company",
   "j": "future",
   "q": "Can one person run a company with AI agents?",
-  "short": "A small one-person company looks possible. A giant one is still a guess. Customer support and odd jobs can take more of your time than building the product.",
+  "short": "One person can probably run a small company with AI agents. A giant one is still a guess. What stops you is the odd jobs and customer support, not the building.",
   "steps": [
    {
     "t": "For a week, log every odd job that interrupts you. Automate or drop the most common one before you add anything new.",
@@ -2100,7 +2100,7 @@
     ]
    },
    {
-    "t": "Before launch, use the page to answer the ten questions buyers will ask.",
+    "t": "Answer the ten questions buyers will ask on the page, before you launch.",
     "l": [
      "c0637"
     ]
@@ -2123,7 +2123,7 @@
    },
    {
     "l": "c0564",
-    "t": "An agent doing every job can lose track as its memory fills. Vo runs nine."
+    "t": "One agent that handles everything gets muddled as its memory fills up. Vo runs nine."
    }
   ],
   "split": "Claire Vo splits the work across nine agents. Tibo Sottiaux finds that a better model often lets one agent do it all, and the team of agents shrinks again. So start with one.",
@@ -2143,7 +2143,7 @@
   "id": "quit-my-job",
   "j": "founder",
   "q": "Should I quit my job to start a company?",
-  "short": "Work out the least you need each month. Start the business on the side and set a deadline for deciding. Choose the date or income that would let you leave.",
+  "short": "Don’t quit until you know the least you need each month and have picked the date or income at which you’ll go. Start on the side, but give that decision a deadline.",
   "steps": [
    {
     "t": "Write down your minimum monthly costs and business income. Calculate how many months your savings can cover the gap.",
@@ -2179,7 +2179,7 @@
    }
   ],
   "split": "Gergely Orosz worked out that a $1 billion startup might leave about $50 million after ten years, then asked “and then what?” The answer was to write and make videos, which was already possible, so Orosz skipped the startup. Savings from Uber and income from a book helped.",
-  "watch": "A steady small business is a reason to leave too. Most of these stories concern start-ups that raise money.",
+  "watch": "A steady small business is a fine reason too. These stories are mostly about startups that raise money.",
   "related": [
    "bootstrap-or-raise",
    "idea-worth-building",
@@ -2194,7 +2194,7 @@
   "id": "bootstrap-or-raise",
   "j": "founder",
   "q": "Should I bootstrap or raise money?",
-  "short": "Fund the business yourself unless you want to build a very large company and can see how to get there. Investors need that scale.",
+  "short": "Bootstrap, unless you want to build a very large company and can see how to get there. Investors need that scale, even if you don’t.",
   "steps": [
    {
     "t": "Write the yearly income that would make you happy, and the largest size this could honestly reach. Look for investors only if both are huge.",
@@ -2209,7 +2209,7 @@
     ]
    },
    {
-    "t": "Choose a sales target before discussing investment. It might be 50 sales this month.",
+    "t": "Set a number of sales, such as 50 this month, before you talk about raising money.",
     "l": [
      "c2622"
     ]
@@ -2242,7 +2242,7 @@
   "id": "build-a-community",
   "j": "founder",
   "q": "How do I build an audience or a community?",
-  "short": "Start with a small group of people who share an interest. Welcome each by name. Choose something you’d still enjoy making with no audience so you’ll keep going.",
+  "short": "Start with a small group of the right people, and welcome them by name. Pick something you’d keep making with no listeners, because the big danger is quitting.",
   "steps": [
    {
     "t": "Name the 50 people who matter to your business. Send them one thing a week that you’d enjoy making anyway.",

@@ -1,7 +1,7 @@
 {
  "lede": [
   {
-   "t": "Fix the first 30 seconds. Earn repeat visits before buying ads. Build your own list through one channel."
+   "t": "Fix the first 30 seconds, then give people a reason to return, and only then look for more visitors. Leave ads until something free is already selling."
   }
  ],
  "parts": [
@@ -12,58 +12,58 @@
      "h": "",
      "items": [
       {
-       "b": "Watch a stranger start.",
-       "t": "At LogMeIn, 95% never tried the product, says Sean Ellis. Three months’ work raised use from 5% to 50%. Monthly ads grew from $10,000 to $1 million <a class=\"cite\" data-l=\"c1979\">Sep 2024</a>. Grant Lee redesigned Gamma’s first 30 seconds. Daily sign-ups rose from hundreds to about 20,000 alongside its AI launch <a class=\"cite\" data-l=\"c0828\">Nov 2025</a>. Nikita Bier allows three seconds <a class=\"cite\" data-l=\"c2002\">Aug 2024</a>.",
+       "b": "Fix the first use before you chase more visitors.",
+       "t": "Sean Ellis says 95% of LogMeIn sign-ups never used it once. Three months on that alone, with other plans frozen, took use from 5% to 50%. The same ads then grew from $10,000 to $1 million a month <a class=\"cite\" data-l=\"c1979\">Sep 2024</a>. Grant Lee rebuilt only Gamma’s first 30 seconds and sign-ups went from hundreds a day to about 20,000. The same relaunch added AI, which drew crowds by itself <a class=\"cite\" data-l=\"c0828\">Nov 2025</a>. Nikita Bier gives you three seconds <a class=\"cite\" data-l=\"c2002\">Aug 2024</a>.",
        "k": "Do this",
-       "d": "Watch a stranger start on a phone. Cut delays."
+       "d": "Record a stranger opening your best page or product on a phone, and cut whatever comes before the good part."
       },
       {
-       "b": "Count returns.",
-       "t": "Kayvon Beykpour saw Periscope surge, lose users and close <a class=\"cite\" data-l=\"c2278\">Apr 2024</a>. Jason Cohen’s example adds 100 customers monthly. Losing 5% monthly caps it at 2,000 <a class=\"cite\" data-l=\"c0668\">Jan 2026</a>. Uri Levine counts returns <a class=\"cite\" data-l=\"c1516\">Feb 2025</a>.",
+       "b": "If people do not come back, more reach only hides it.",
+       "t": "Kayvon Beykpour watched Periscope surge in country after country while users quietly left, and it was shut <a class=\"cite\" data-l=\"c2278\">Apr 2024</a>. Jason Cohen’s sum is blunt: add 100 customers a month, lose 5% a month, and you never pass 2,000 <a class=\"cite\" data-l=\"c0668\">Jan 2026</a>. Uri Levine counts only returns, not praise or press <a class=\"cite\" data-l=\"c1516\">Feb 2025</a>.",
        "k": "Do this",
-       "d": "Count repeat projects or, for rare purchases, referrals."
+       "d": "Count second visits for a site, second projects for client work, and referrals for things people buy rarely."
       },
       {
-       "b": "Sign your work.",
-       "t": "Annie Pearl attributes 70% of Calendly sign-ups to booking links <a class=\"cite\" data-l=\"c3409\">Feb 2023</a>. Elena Verna credits shared files for over half of Dropbox’s new users <a class=\"cite\" data-l=\"c1570\">Jan 2025</a>. Snyk signed automatic fixes <a class=\"cite\" data-l=\"c3695\">Ben Williams, Nov 2022</a>.",
+       "b": "Let each finished thing introduce you to the next person.",
+       "t": "Annie Pearl says 70% of Calendly sign-ups came from people who received a booking link <a class=\"cite\" data-l=\"c3409\">Feb 2023</a>. Elena Verna saw over half of Dropbox’s new users come from a shared file <a class=\"cite\" data-l=\"c1570\">Jan 2025</a>. Snyk signed every automatic fix it posted in front of a whole team <a class=\"cite\" data-l=\"c3695\">Ben Williams, Nov 2022</a>.",
        "k": "Do this",
-       "d": "Sign files and parcels with one linked line. Ask clients first."
+       "d": "Add one line and a link to every saved picture, file and parcel. On client pages, ask first."
       },
       {
-       "b": "Reward sharing.",
-       "t": "Seth Godin asks who benefits from sharing <a class=\"cite\" data-l=\"c1672\">Dec 2024</a>. Embarrassed musicians kept quiet, found Nesrine Changuel <a class=\"cite\" data-l=\"c0948\">Sep 2025</a>. Albert Cheng says Duolingo polished popular screenshot moments <a class=\"cite\" data-l=\"c0931\">Oct 2025</a>.",
+       "b": "People share what makes them look good, not what helps you.",
+       "t": "Seth Godin asks whether the user gains by telling someone <a class=\"cite\" data-l=\"c1672\">Dec 2024</a>. Nesrine Changuel found that musicians who felt embarrassed to need help told nobody <a class=\"cite\" data-l=\"c0948\">Sep 2025</a>. Albert Cheng says Duolingo tracked what people already screenshot and made those moments beautiful <a class=\"cite\" data-l=\"c0931\">Oct 2025</a>.",
        "k": "Do this",
-       "d": "Ask ten users which screen they saved. Sign that one for phones."
+       "d": "Ask ten users which screen they saved, then make that one bigger, sized for a phone and signed."
       },
       {
-       "b": "Show real use.",
-       "t": "One mother showed puzzled parents a month of Muse use. Two downloaded it <a class=\"cite\" data-l=\"c0001\">Mona Sarantakos, Nov 2026</a>. Verna rates creator videos ten times bigger for Lovable than paid social ads <a class=\"cite\" data-l=\"c0746\">Dec 2025</a>. Lee favours 40 small creators. Under 10% delivered over 90% of reach <a class=\"cite\" data-l=\"c0831\">Nov 2025</a>.",
+       "b": "Show a real person using it.",
+       "t": "A room of parents had seen the Muse ad and none knew what to do with it. Then one mother passed round a phone with a month of real use on it, and two people downloaded it <a class=\"cite\" data-l=\"c0001\">Mona Sarantakos, Nov 2026</a>. Verna says creator videos are ten times bigger for Lovable than paid social ads <a class=\"cite\" data-l=\"c0746\">Dec 2025</a>. Lee would split a budget across 40 small creators, since under 10% of them brought over 90% of the reach <a class=\"cite\" data-l=\"c0831\">Nov 2025</a>.",
        "k": "Do this",
-       "d": "Gift five creators the product. Request unscripted, labelled posts."
+       "d": "Offer your product to five small creators, give no script, and ask them to label the post as gifted."
       },
       {
-       "b": "Test one or two channels.",
-       "t": "Melissa Tan expects 80% of sign-ups from one or two <a class=\"cite\" data-l=\"c3107\">Jun 2023</a>. LinkedIn converted four to five times better for Gamma <a class=\"cite\" data-l=\"c0833\">Grant Lee, Nov 2025</a>. Yuriy Timen sets thresholds upfront <a class=\"cite\" data-l=\"c3864\">Sep 2022</a>. Adam Grenier caps tests at one quarter <a class=\"cite\" data-l=\"c3831\">Sep 2022</a>.",
+       "b": "Expect one or two channels to do nearly all the work, and set the pass mark first.",
+       "t": "Melissa Tan’s rule of thumb is 80% of sign-ups from one or two <a class=\"cite\" data-l=\"c3107\">Jun 2023</a>. For Gamma, LinkedIn turned viewers into users four to five times better than other platforms <a class=\"cite\" data-l=\"c0833\">Grant Lee, Nov 2025</a>. Yuriy Timen writes the pass and quit numbers before starting <a class=\"cite\" data-l=\"c3864\">Sep 2022</a>, and Adam Grenier gives a test one quarter at most <a class=\"cite\" data-l=\"c3831\">Sep 2022</a>.",
        "k": "Do this",
-       "d": "Set one target and deadline."
+       "d": "Write one line for your next test with the number to beat and the stop date."
       },
       {
-       "b": "Keep your own contact list.",
-       "t": "Brian Balfour saw Facebook, Google, Apple and LinkedIn cut free reach and sell ads <a class=\"cite\" data-l=\"c1055\">Aug 2025</a>. A Google change cut Digg’s traffic and income <a class=\"cite\" data-l=\"c2573\">Will Larson, Jan 2024</a>. Thumbtack fell from triple-digit growth into decline <a class=\"cite\" data-l=\"c2404\">Noam Lovinsky, Mar 2024</a>. Sachin Monga keeps contacts on his own list <a class=\"cite\" data-l=\"c3718\">Oct 2022</a>.",
+       "b": "Free reach is a phase, so move people to something you own.",
+       "t": "Brian Balfour shows Facebook, Google, Apple and LinkedIn each opening up, then cutting free reach and selling ads <a class=\"cite\" data-l=\"c1055\">Aug 2025</a>. A Google change cut Digg’s traffic and money together <a class=\"cite\" data-l=\"c2573\">Will Larson, Jan 2024</a>, and pushed Thumbtack from triple-digit growth into decline <a class=\"cite\" data-l=\"c2404\">Noam Lovinsky, Mar 2024</a>. Sachin Monga’s answer is to be found on big platforms but kept on your own list <a class=\"cite\" data-l=\"c3718\">Oct 2022</a>.",
        "k": "Do this",
-       "d": "Link bios and parcels to one email or WhatsApp sign-up. Explain the benefit."
+       "d": "Put one link in every bio and parcel that collects an email or WhatsApp opt-in, with a clear reason to join."
       },
       {
-       "b": "Wait for unpaid sales.",
-       "t": "Ad buyer Jonathan Becker wants proven demand <a class=\"cite\" data-l=\"c3212\">May 2023</a>. Kunal Shah sees silence as weak demand <a class=\"cite\" data-l=\"c2381\">Mar 2024</a>. Gokul Rajaram aims for 40 to 50% unpaid customers <a class=\"cite\" data-l=\"c4071\">Jun 2022</a>.",
+       "b": "Buy ads only for something that already sells without them.",
+       "t": "Jonathan Becker runs ads for a living and still says so <a class=\"cite\" data-l=\"c3212\">May 2023</a>. Kunal Shah reads silence among users as too small a gain, not weak promotion <a class=\"cite\" data-l=\"c2381\">Mar 2024</a>. Gokul Rajaram wants 40 to 50% of new customers to arrive unpaid <a class=\"cite\" data-l=\"c4071\">Jun 2022</a>.",
        "k": "Do this",
-       "d": "Survey your last 20 buyers. Delay ads if under half came free."
+       "d": "Ask your last 20 buyers how they heard of you, and hold the ad money if under half came free."
       },
       {
-       "b": "Answer buying questions.",
-       "t": "Ethan Smith says repeated mentions help in ChatGPT <a class=\"cite\" data-l=\"c0982\">Sep 2025</a>. Robby Stein says Google’s AI splits one query into perhaps dozens and values original sources <a class=\"cite\" data-l=\"c0907\">Oct 2025</a>. Eli Schwartz writes for buyers choosing between options <a class=\"cite\" data-l=\"c1931\">Sep 2024</a>.",
+       "b": "For search and AI answers, be specific, original and mentioned elsewhere.",
+       "t": "Ethan Smith says ChatGPT blends many sources, so the name seen most often usually wins <a class=\"cite\" data-l=\"c0982\">Sep 2025</a>. Robby Stein says Google’s AI splits one question into maybe dozens and still values original, sourced pages <a class=\"cite\" data-l=\"c0907\">Oct 2025</a>. Eli Schwartz would skip what-is articles and serve people about to choose <a class=\"cite\" data-l=\"c1931\">Sep 2024</a>.",
        "k": "Do this",
-       "d": "Try ten ChatGPT queries. Approach the three easiest sources."
+       "d": "Ask ChatGPT ten buyer questions, list the sources it cites, and get mentioned on the three easiest."
       }
      ]
     }
@@ -76,28 +76,28 @@
      "h": "",
      "items": [
       {
-       "b": "How many channels?",
-       "t": "Timen backs one proven channel <a class=\"cite\" data-l=\"c3865\">Sep 2022</a>. Balfour saw firms fail juggling several <a class=\"cite\" data-l=\"c1057\">Aug 2025</a>. Christopher Miller warns against one outside source <a class=\"cite\" data-l=\"c3008\">Aug 2023</a>. Verna reserves 20 to 25% of the year for another channel needing 6 to 18 months <a class=\"cite\" data-l=\"c1571\">Jan 2025</a>.",
+       "b": "One channel or several:",
+       "t": "Timen says to push the one that works and spread out later <a class=\"cite\" data-l=\"c3865\">Sep 2022</a>, and Balfour saw small firms fail by trying several at once <a class=\"cite\" data-l=\"c1057\">Aug 2025</a>. Christopher Miller warns never to depend on one source you do not control <a class=\"cite\" data-l=\"c3008\">Aug 2023</a>. Verna keeps 20 to 25% of the year for the next channel, which takes 6 to 18 months to pay <a class=\"cite\" data-l=\"c1571\">Jan 2025</a>.",
        "k": "For one person",
-       "d": "Focus on one channel for 90 days. Test another one day in five."
+       "d": "One main channel for 90 days and one day in five on the next, because your list is the real safety net."
       },
       {
-       "b": "When should you ask questions?",
-       "t": "Sam Schillace let users type immediately <a class=\"cite\" data-l=\"c2556\">Jan 2024</a>. Maor Shlomo removed an early delay <a class=\"cite\" data-l=\"c1162\">Jul 2025</a>. Amol Avasare saw identity questions lift completion at three firms <a class=\"cite\" data-l=\"c0541\">Apr 2026</a>. Adam Fishman accepts losing poor fits <a class=\"cite\" data-l=\"c3766\">Oct 2022</a>.",
+       "b": "Fewer steps or more questions:",
+       "t": "Sam Schillace let people type before asking for anything <a class=\"cite\" data-l=\"c2556\">Jan 2024</a>, and Maor Shlomo cut a helpful step that delayed the first surprise <a class=\"cite\" data-l=\"c1162\">Jul 2025</a>. Amol Avasare found that asking who you are raised completion at three companies <a class=\"cite\" data-l=\"c0541\">Apr 2026</a>, and Adam Fishman accepts losing a few poor fits <a class=\"cite\" data-l=\"c3766\">Oct 2022</a>.",
        "k": "For one person",
-       "d": "Open tools immediately. Ask three questions before custom quotes."
+       "d": "Ask nothing before a free tool, and three easy questions before a custom order or client enquiry, because there the answers shape what you offer."
       },
       {
-       "b": "When is search worthwhile?",
-       "t": "Smith’s rough 2022 threshold: 1,000 daily outside visits and about 1,000 linking sites <a class=\"cite\" data-l=\"c3628\">Dec 2022</a>. Sri Batchu prioritises direct sales and events <a class=\"cite\" data-l=\"c3095\">Jun 2023</a>. Meltem Kuran Berkowitz targets buying phrases <a class=\"cite\" data-l=\"c2958\">Aug 2023</a>. Smith now recommends narrow AI queries <a class=\"cite\" data-l=\"c0983\">Sep 2025</a>.",
+       "b": "Whether a small site should work on search now:",
+       "t": "Smith’s rough 2022 bar was 1,000 daily visits from elsewhere and about 1,000 linking sites <a class=\"cite\" data-l=\"c3628\">Dec 2022</a>. Sri Batchu puts direct selling, community and small events first <a class=\"cite\" data-l=\"c3095\">Jun 2023</a>. Meltem Kuran Berkowitz lists phrases early and writes the ones most likely to buy <a class=\"cite\" data-l=\"c2958\">Aug 2023</a>. Smith now adds that new sites can win odd, narrow questions in AI chats <a class=\"cite\" data-l=\"c0983\">Sep 2025</a>.",
        "k": "For one person",
-       "d": "Write three pages, then pitch."
+       "d": "Write three narrow pages and stop there, because outreach will bring clients sooner."
       },
       {
-       "b": "Contact former buyers?",
-       "t": "Dan Hockenmaier improves the welcome <a class=\"cite\" data-l=\"c3781\">Oct 2022</a>. Gustaf Alströmer says most forgot. Show them something better <a class=\"cite\" data-l=\"c3401\">Mar 2023</a>. Facebook departures and returns outnumbered sign-ups <a class=\"cite\" data-l=\"c1793\">Naomi Gleit, Oct 2024</a>.",
+       "b": "Whether to chase people who left:",
+       "t": "Dan Hockenmaier says they tried it and decided no, so improve the welcome instead <a class=\"cite\" data-l=\"c3781\">Oct 2022</a>. Gustaf Alströmer says most simply forgot you, so return with something better <a class=\"cite\" data-l=\"c3401\">Mar 2023</a>. Facebook found leavers and returners outnumbered new sign-ups <a class=\"cite\" data-l=\"c1793\">Naomi Gleit, Oct 2024</a>.",
        "k": "For one person",
-       "d": "Write once with news."
+       "d": "Write once to old buyers and quiet leads, with something new to show, because your list is short enough to do by hand."
       }
      ]
     }
@@ -114,28 +114,28 @@
      "h": "When a stranger opens your product",
      "items": [
       {
-       "b": "Start with one playful action.",
-       "t": "Canva got beginners past a blank page by asking them to drag in a monkey <a class=\"cite\" data-l=\"c2197\">Cameron Adams, Jun 2024</a>."
+       "b": "Start with one silly, easy move.",
+       "t": "New Canva users froze at a blank page. Being told to search for a monkey and drag it in got them making <a class=\"cite\" data-l=\"c2197\">Cameron Adams, Jun 2024</a>."
       },
       {
-       "b": "Teach through use.",
-       "t": "Merci Grace likes a to-do list that starts by asking you to tick a box <a class=\"cite\" data-l=\"c4001\">Jul 2022</a>."
+       "b": "Make the first move the lesson.",
+       "t": "Merci Grace likes a to-do app whose first item says to tick the box, not a tour pasted on top <a class=\"cite\" data-l=\"c4001\">Jul 2022</a>."
       },
       {
-       "b": "Show the best move.",
-       "t": "Chess.com highlighted good moves after defeats. It reported reviews up 25% and subscriptions up 20% <a class=\"cite\" data-l=\"c0929\">Albert Cheng, Oct 2025</a>."
+       "b": "Show what went well after a loss.",
+       "t": "Chess.com began showing players their best moves after a defeat. Its own numbers say reviews rose 25% and subscriptions 20% <a class=\"cite\" data-l=\"c0929\">Albert Cheng, Oct 2025</a>."
       },
       {
-       "b": "Show the result quickly.",
-       "t": "A red sleep score after drinking changed Whoop members’ habits <a class=\"cite\" data-l=\"c1220\">Hilary Gridley, Jun 2025</a>."
+       "b": "Put the reward on screen at once.",
+       "t": "Whoop members knew that drinking hurt their sleep. A red score the next morning changed what they did <a class=\"cite\" data-l=\"c1220\">Hilary Gridley, Jun 2025</a>."
       },
       {
-       "b": "Choose one first action.",
-       "t": "On Pinterest, over 90% who saved a pin returned next week <a class=\"cite\" data-l=\"c2597\">Sarah Tavel, Dec 2023</a>."
+       "b": "Lead to one action.",
+       "t": "On Pinterest, over 90% of people who saved a pin came back the next week <a class=\"cite\" data-l=\"c2597\">Sarah Tavel, Dec 2023</a>. Clear the first screen of anything that does not lead to yours."
       },
       {
-       "b": "Test on a basic phone.",
-       "t": "Adriel Frederick spotted fixes watching someone on a slow network <a class=\"cite\" data-l=\"c3746\">Oct 2022</a>."
+       "b": "Test on the worst phone you can find.",
+       "t": "Adriel Frederick watched someone with a basic phone and slow network, and got the whole list of fixes <a class=\"cite\" data-l=\"c3746\">Oct 2022</a>."
       }
      ]
     },
@@ -143,28 +143,28 @@
      "h": "When you want people to pass it on",
      "items": [
       {
-       "b": "Invite a reply.",
-       "t": "Zynga players with one friend who played back had an 80% chance of returning next month <a class=\"cite\" data-l=\"c0080\">Mark Pincus, Jun 2026</a>. Let one person finish a friend’s drawing."
+       "b": "Count replies, not shares.",
+       "t": "At Zynga, players with one friend who played back had an 80% chance of returning next month <a class=\"cite\" data-l=\"c0080\">Mark Pincus, Jun 2026</a>. Keen players may simply have more such friends. Let one person start a drawing and a friend finish it."
       },
       {
-       "b": "Design for one friend.",
-       "t": "Snapchat connected partners and best friends <a class=\"cite\" data-l=\"c0505\">Evan Spiegel, Apr 2026</a>. Give one person a WhatsApp sharing button."
+       "b": "Aim at one named person.",
+       "t": "Snapchat grew by linking best friends and partners, not crowds <a class=\"cite\" data-l=\"c0505\">Evan Spiegel, Apr 2026</a>. Make something for one person, with a WhatsApp button."
       },
       {
-       "b": "Reward invitations.",
-       "t": "More entrants dilute prize odds. Alistair Croll formed two teams and drew from the bigger one <a class=\"cite\" data-l=\"c1774\">Nov 2024</a>."
+       "b": "Check that telling a friend does not cost anything.",
+       "t": "A prize draw keeps people quiet, because each entry lowers their odds. Alistair Croll split entrants into two teams and drew from the bigger one <a class=\"cite\" data-l=\"c1774\">Nov 2024</a>."
       },
       {
-       "b": "Surprise the buyer.",
-       "t": "Scott Belsky says expected results rarely prompt conversation <a class=\"cite\" data-l=\"c3187\">May 2023</a>. Tuck a handmade extra into the parcel."
+       "b": "Hide something they did not expect.",
+       "t": "Scott Belsky says nobody talks about a product doing exactly what it promised <a class=\"cite\" data-l=\"c3187\">May 2023</a>. Slip a small handmade extra into an order."
       },
       {
-       "b": "Serve one keen group.",
-       "t": "Coda’s most viewed staff document served one gym chain’s Reddit fans <a class=\"cite\" data-l=\"c3907\">Shishir Mehrotra, Aug 2022</a>."
+       "b": "Pick a tiny, obsessive group.",
+       "t": "Coda’s most viewed staff document served fans of one gym chain on Reddit <a class=\"cite\" data-l=\"c3907\">Shishir Mehrotra, Aug 2022</a>. Build one thing that only a group like that would love."
       },
       {
-       "b": "Check invitation rates.",
-       "t": "Bier saw social app invitations fall about 20% per year from 13 to 18 <a class=\"cite\" data-l=\"c2004\">Aug 2024</a>."
+       "b": "Do not rely on adults to invite friends.",
+       "t": "Bier says invitations fall about 20% with each year of age from 13 to 18 <a class=\"cite\" data-l=\"c2004\">Aug 2024</a>. That comes from social apps, so things shown in person may differ."
       }
      ]
     },
@@ -172,28 +172,28 @@
      "h": "When a buyer asks a search box or an AI",
      "items": [
       {
-       "b": "Explain the hard parts.",
-       "t": "Stripe explained becoming a payment facilitator before offering its product <a class=\"cite\" data-l=\"c1270\">Krithika Shankarraman, May 2025</a>."
+       "b": "Publish the honest guide to doing it without you.",
+       "t": "Stripe explained in full how to become a payment facilitator, said how onerous it was, then offered its own product <a class=\"cite\" data-l=\"c1270\">Krithika Shankarraman, May 2025</a>."
       },
       {
-       "b": "Film a business question.",
-       "t": "Smith sees little YouTube competition on dry business questions. AI cites videos <a class=\"cite\" data-l=\"c0986\">Sep 2025</a>."
+       "b": "Film the dull question.",
+       "t": "Smith says YouTube is nearly empty on dry business questions, and AI answers cite videos <a class=\"cite\" data-l=\"c0986\">Sep 2025</a>."
       },
       {
-       "b": "Explain compatibility.",
-       "t": "List 20 compatibility questions buyers ask chatbots <a class=\"cite\" data-l=\"c0987\">Ethan Smith, Sep 2025</a>."
+       "b": "Write plain help pages.",
+       "t": "Buyers ask chatbots what works with what. List 20 such questions that have no page <a class=\"cite\" data-l=\"c0987\">Ethan Smith, Sep 2025</a>."
       },
       {
-       "b": "Offer free checks.",
-       "t": "HubSpot’s Website Grader identified problems HubSpot could solve <a class=\"cite\" data-l=\"c3007\">Christopher Miller, Aug 2023</a>. Suggest three fixes per page."
+       "b": "Give away a one-trick checker.",
+       "t": "HubSpot’s Website Grader scored any site free, which raised the question HubSpot sold the answer to <a class=\"cite\" data-l=\"c3007\">Christopher Miller, Aug 2023</a>. Yours: paste a page address, get three fixes."
       },
       {
-       "b": "Use search terms.",
-       "t": "Etsy won buyers on narrow searches <a class=\"cite\" data-l=\"c2949\">Tim Holley, Sep 2023</a>. List material, size, room, occasion."
+       "b": "Name products the way people type it.",
+       "t": "Etsy won new buyers on narrow searches that big shops cannot serve <a class=\"cite\" data-l=\"c2949\">Tim Holley, Sep 2023</a>. Use material, size, room and occasion."
       },
       {
-       "b": "Test agent shopping.",
-       "t": "Tibo Sottiaux predicts AI agents will handle most online actions <a class=\"cite\" data-l=\"c4166\">Oct 2026</a>. Ask one to find a price."
+       "b": "Send an agent to your own shop.",
+       "t": "Tibo Sottiaux predicts that most online actions will be done by AI agents <a class=\"cite\" data-l=\"c4166\">Oct 2026</a>. Ask one to get a price, and fix where it sticks."
       }
      ]
     },
@@ -201,28 +201,28 @@
      "h": "When nobody knows you yet",
      "items": [
       {
-       "b": "Ask for opinions.",
-       "t": "Figma asked influential designers for feedback <a class=\"cite\" data-l=\"c2938\">Claire Butler, Sep 2023</a>. Without Twitter data, list 20 by hand."
+       "b": "Ask for feedback, never a sale.",
+       "t": "Figma mapped who designers listened to and messaged those people for opinions only. That ended up winning users <a class=\"cite\" data-l=\"c2938\">Claire Butler, Sep 2023</a>. The Twitter data behind the map has likely gone, so build your list of 20 by hand."
       },
       {
-       "b": "Answer before pitching.",
-       "t": "On day one at Deel, Kuran Berkowitz tracked Reddit questions. Full answers mentioning Deel brought perhaps 15% of early leads <a class=\"cite\" data-l=\"c2956\">Aug 2023</a>."
+       "b": "Answer the whole question first.",
+       "t": "On day one at Deel, Kuran Berkowitz set alerts for questions on Reddit. The team answered in full, then named the product. Early on that brought maybe 15% of new leads <a class=\"cite\" data-l=\"c2956\">Aug 2023</a>."
       },
       {
-       "b": "Teach one trade for one free hour.",
-       "t": "Constant Contact grew through workshops for restaurant owners and dentists <a class=\"cite\" data-l=\"c0676\">Jason Cohen, Jan 2026</a>. Try WhatsApp ordering."
+       "b": "Teach one free hour to buyers in one trade.",
+       "t": "Constant Contact restarted growth with workshops for restaurant owners and dentists <a class=\"cite\" data-l=\"c0676\">Jason Cohen, Jan 2026</a>. Yours could be taking orders by WhatsApp."
       },
       {
-       "b": "Invite prospects to meet clients.",
-       "t": "Carilu Dietrich saw prospects listen to clients chatting <a class=\"cite\" data-l=\"c3228\">Apr 2023</a>. Invite two happy clients."
+       "b": "Put past clients and prospects in one room.",
+       "t": "Carilu Dietrich found that prospects listened while customers talked to each other <a class=\"cite\" data-l=\"c3228\">Apr 2023</a>. This needs two happy clients first."
       },
       {
-       "b": "Find advisers.",
-       "t": "Deel worked with investors who advised founders <a class=\"cite\" data-l=\"c2963\">Meltem Kuran Berkowitz, Aug 2023</a>. Consider accountants or consultants."
+       "b": "Find who your buyers ask for advice.",
+       "t": "Deel’s best partners were investors, because founders ask them what to use <a class=\"cite\" data-l=\"c2963\">Meltem Kuran Berkowitz, Aug 2023</a>. Yours may be accountants or consultants."
       },
       {
-       "b": "Check LinkedIn replies.",
-       "t": "LinkedIn prioritises relevant viewers, says its product chief <a class=\"cite\" data-l=\"c1969\">Tomer Cohen, Sep 2024</a>."
+       "b": "Judge LinkedIn by who replies.",
+       "t": "LinkedIn’s own product chief says it favours the right viewers over many viewers <a class=\"cite\" data-l=\"c1969\">Tomer Cohen, Sep 2024</a>."
       }
      ]
     },
@@ -230,24 +230,24 @@
      "h": "Before you pay for an ad",
      "items": [
       {
-       "b": "Check search demand.",
-       "t": "Display ads worked for a hotel room decorator after search ads failed <a class=\"cite\" data-l=\"c2065\">Timothy Davis, Jul 2024</a>."
+       "b": "Check whether people search for it.",
+       "t": "A hotel room decorating firm failed on search ads because nobody was looking. Display ads, where people could see it, worked <a class=\"cite\" data-l=\"c2065\">Timothy Davis, Jul 2024</a>."
       },
       {
        "b": "Picture 50 orders tomorrow.",
-       "t": "Emily Kramer asks what breaks first <a class=\"cite\" data-l=\"c3849\">Sep 2022</a>. Check stock and packing."
+       "t": "Emily Kramer asks what would break first <a class=\"cite\" data-l=\"c3849\">Sep 2022</a>. If it is stock, replies or packing, fix that before the ad."
       },
       {
-       "b": "Measure payback in weeks.",
-       "t": "Hockenmaier prefers this to estimating lifetime value <a class=\"cite\" data-l=\"c3778\">Oct 2022</a>. Include events."
+       "b": "Count weeks until the money returns.",
+       "t": "Hockenmaier prefers this to guessing what a customer is worth over a lifetime <a class=\"cite\" data-l=\"c3778\">Oct 2022</a>. Use it on event fees too."
       },
       {
-       "b": "Set an end date.",
-       "t": "Gina Gotthilf warns cheap customers eventually run out <a class=\"cite\" data-l=\"c2800\">Oct 2023</a>."
+       "b": "Give it an end date.",
+       "t": "Gina Gotthilf warns that the cheap customers run out just as you come to need them <a class=\"cite\" data-l=\"c2800\">Oct 2023</a>."
       },
       {
-       "b": "Trace your ten biggest deals.",
-       "t": "Becker pays more for a lead likely to become a big customer <a class=\"cite\" data-l=\"c3213\">May 2023</a>."
+       "b": "Chase buyers, not cheap leads.",
+       "t": "Becker would pay more for a lead likely to become a big customer <a class=\"cite\" data-l=\"c3213\">May 2023</a>. Trace your ten biggest deals back to their source."
       }
      ]
     },
@@ -255,24 +255,24 @@
      "h": "Right after someone says yes",
      "items": [
       {
-       "b": "Welcome clients before day one.",
-       "t": "Adam Ward treats waiting as a stage <a class=\"cite\" data-l=\"c0382\">Aug 2026</a>. Offer one win. Ask one question."
+       "b": "Fill the silence before you start.",
+       "t": "Adam Ward treats the gap between yes and day one as its own stage <a class=\"cite\" data-l=\"c0382\">Aug 2026</a>. Send a welcome, one early win and one question."
       },
       {
-       "b": "Show the saving.",
-       "t": "Sharing tripled when Wise added a shareable bank-versus-Wise graph <a class=\"cite\" data-l=\"c2880\">Nilan Peiris, Sep 2023</a>."
+       "b": "Show the gain as a picture.",
+       "t": "Wise put a simple bank-versus-Wise graph on its success page, with a share button, and sharing tripled <a class=\"cite\" data-l=\"c2880\">Nilan Peiris, Sep 2023</a>."
       },
       {
-       "b": "Send shareable results.",
-       "t": "Zoelle Egner tracked Airtable users’ promotions. Big deals followed <a class=\"cite\" data-l=\"c3493\">Jan 2023</a>. Send a one-page result."
+       "b": "Help your client look good at work.",
+       "t": "Zoelle Egner tallied customers promoted for using Airtable, and big deals followed <a class=\"cite\" data-l=\"c3493\">Jan 2023</a>. Send a one-page result they can forward."
       },
       {
-       "b": "Review two poor first orders.",
-       "t": "Ride apps guarantee first-week earnings to protect drivers against one unlucky week <a class=\"cite\" data-l=\"c3779\">Dan Hockenmaier, Oct 2022</a>."
+       "b": "Repair the roughest start.",
+       "t": "Ride apps guarantee first-week earnings so one unlucky week does not lose a driver <a class=\"cite\" data-l=\"c3779\">Dan Hockenmaier, Oct 2022</a>. Find your two worst first orders and add a safeguard."
       },
       {
-       "b": "Ask one Friday question.",
-       "t": "Dr. Becky Kennedy asks children for one change a parent could make <a class=\"cite\" data-l=\"c0653\">Feb 2026</a>. Ask clients."
+       "b": "Ask one small question every Friday.",
+       "t": "Dr. Becky Kennedy asks children what one thing a parent could do better this week <a class=\"cite\" data-l=\"c0653\">Feb 2026</a>. Send clients the same question, and reply even when you decline."
       }
      ]
     },
@@ -280,28 +280,28 @@
      "h": "When a customer goes quiet or wants out",
      "items": [
       {
-       "b": "Enable one-reply reordering.",
-       "t": "Instacart needed seven or eight taps despite baskets staying about 90% alike after five orders <a class=\"cite\" data-l=\"c2221\">Bangaly Kaba, May 2024</a>."
+       "b": "Make the repeat order one reply.",
+       "t": "At Instacart, reordering took seven or eight taps, although about 90% of the basket was the same after five orders <a class=\"cite\" data-l=\"c2221\">Bangaly Kaba, May 2024</a>. One-off goods need a matching piece or a gift to repeat."
       },
       {
        "b": "Offer a pause.",
-       "t": "Beer subscribers cancelled when bottles piled up. Pausing reduced cancellations <a class=\"cite\" data-l=\"c3939\">Crystal Widjaja, Jul 2022</a>."
+       "t": "A beer subscription learned that people cancelled because they still had too much. A pause button cut the losses <a class=\"cite\" data-l=\"c3939\">Crystal Widjaja, Jul 2022</a>."
       },
       {
        "b": "Ask what they liked.",
-       "t": "Patrick Campbell says this buys time during the 18 to 30 seconds available at cancellation <a class=\"cite\" data-l=\"c3433\">Feb 2023</a>."
+       "t": "Patrick Campbell says you have 18 to 30 seconds when someone cancels, and this question slows them down <a class=\"cite\" data-l=\"c3433\">Feb 2023</a>."
       },
       {
-       "b": "Follow up on saved items.",
-       "t": "Etsy flags discounts and low stock <a class=\"cite\" data-l=\"c2948\">Tim Holley, Sep 2023</a>. Record interests with permission."
+       "b": "Tell them when their item changes.",
+       "t": "Etsy messages people when a thing they saved is on sale or nearly gone <a class=\"cite\" data-l=\"c2948\">Tim Holley, Sep 2023</a>. Keep a sheet of who asked about what, and get their permission."
       },
       {
-       "b": "Let readers drop one topic.",
-       "t": "Amazon offered topic-specific unsubscribe links <a class=\"cite\" data-l=\"c3038\">Ronny Kohavi, Jul 2023</a>. Keep a full opt-out."
+       "b": "Let them drop one topic.",
+       "t": "Amazon made unsubscribe stop one kind of email, not all <a class=\"cite\" data-l=\"c3038\">Ronny Kohavi, Jul 2023</a>. Split product news from event dates, and keep leaving everything just as easy."
       },
       {
-       "b": "Find loyal buyers.",
-       "t": "Madhavan Ramanujam says a last-minute discount buys about six months. Look for traits your longest-standing customers share <a class=\"cite\" data-l=\"c1121\">Jul 2025</a>."
+       "b": "Choose better customers next time.",
+       "t": "Madhavan Ramanujam says a discount for someone leaving buys about six months. Study who stayed longest and look for more like them <a class=\"cite\" data-l=\"c1121\">Jul 2025</a>."
       }
      ]
     }

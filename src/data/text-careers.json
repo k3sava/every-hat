@@ -1,7 +1,7 @@
 {
  "lede": [
   {
-   "t": "Pick five small companies working with AI. Send each founder a working fix for one visible problem. Offer a paid trial."
+   "t": "Stop competing on CVs. Pick five small companies working close to AI, and send each founder a working fix for one problem you can see from outside. Then offer a paid trial."
   }
  ],
  "parts": [
@@ -12,58 +12,58 @@
      "h": "",
      "items": [
       {
-       "b": "Look for customer-facing builder roles.",
-       "t": "Lenny’s data shows about 1,500 forward deployed engineer vacancies, up 400% in a year <a class=\"cite\" data-l=\"c0178\">Jack Gaul, Dec 2026</a>. Gaul sees strategists hired from consulting and product. Adam Ward sees demand for builders who can explain products to executives <a class=\"cite\" data-l=\"c0381\">Aug 2026</a>.",
+       "b": "Aim at jobs that need someone who sells, explains and builds.",
+       "t": "Lenny’s job data shows about 1,500 open forward deployed engineer jobs, up 400% in a year <a class=\"cite\" data-l=\"c0178\">Jack Gaul, Dec 2026</a>. These people set a product up for a customer and fix what is missing. Gaul says the strategist version hires from product and consulting, so code is not the main test. Adam Ward says firms struggle to find people who know the product and can also explain it to executives <a class=\"cite\" data-l=\"c0381\">Aug 2026</a>. Two limits: some of these are renamed support jobs, and some want you in an office.",
        "k": "Do this",
-       "d": "Search for deployment strategist, go-to-market engineer, AI operations and product builder. Filter by location."
+       "d": "Set job alerts for deployment strategist, go-to-market engineer, AI operations and product builder, filtered to where you can work."
       },
       {
-       "b": "Build a sample.",
-       "t": "Lazar Jovanovic saw Lovable hire a couple of applicants who sent apps <a class=\"cite\" data-l=\"c0120\">Feb 2026</a>. Farhan Thawar favours trying company tools over ten CVs daily <a class=\"cite\" data-l=\"c1649\">Dec 2024</a>. Aman Khan sees prototypes as proof of skill and interest <a class=\"cite\" data-l=\"c1734\">Nov 2024</a>.",
+       "b": "Send something made for that company, not a list of past jobs.",
+       "t": "Lazar Jovanovic saw a couple of people hired at Lovable after sending a small app about why they fit <a class=\"cite\" data-l=\"c0120\">Feb 2026</a>. Farhan Thawar says a tiny build on a company’s own tools teaches you something even if it fails, unlike ten CVs a day <a class=\"cite\" data-l=\"c1649\">Dec 2024</a>. Aman Khan adds that working prototypes prove you can do it and that you care, before anyone calls <a class=\"cite\" data-l=\"c1734\">Nov 2024</a>.",
        "k": "Do this",
-       "d": "For five companies, show one screen covering the problem, fix and first 30 days."
+       "d": "For each of five companies, make one screen: the problem, a working fix and your first 30 days."
       },
       {
-       "b": "Contact the hiring manager.",
-       "t": "Screening excluded the former founders Ayo Omojola wanted <a class=\"cite\" data-l=\"c3202\">May 2023</a>. Keith Rabois sees filters miss unusual applicants <a class=\"cite\" data-l=\"c0533\">Apr 2026</a>. Amol Avasare emailed a product chief about a missing growth team and got hired <a class=\"cite\" data-l=\"c0539\">Apr 2026</a>.",
+       "b": "Go around the filter and write to the person with the problem.",
+       "t": "Ayo Omojola asked for former founders and never got any, because screening had removed them <a class=\"cite\" data-l=\"c3202\">May 2023</a>. Keith Rabois says big hiring systems misread anyone unusual <a class=\"cite\" data-l=\"c0533\">Apr 2026</a>. Amol Avasare got hired by emailing the product chief about a missing growth team, with no job listed <a class=\"cite\" data-l=\"c0539\">Apr 2026</a>.",
        "k": "Do this",
-       "d": "Send one live example with each application."
+       "d": "Never send an application alone. Pair each one with a short note to the founder or hiring manager and one live link."
       },
       {
-       "b": "Offer a paid trial.",
-       "t": "Michael Truell rates Cursor’s two-day project highest <a class=\"cite\" data-l=\"c1347\">May 2025</a>. Karri Saarinen pays candidates for a few days’ work <a class=\"cite\" data-l=\"c2842\">Oct 2023</a>. Anton Osika tries a day to a week alongside colleagues <a class=\"cite\" data-l=\"c1462\">Mar 2025</a>.",
+       "b": "Offer a short paid trial.",
+       "t": "Michael Truell calls a two-day project Cursor’s strongest hiring step <a class=\"cite\" data-l=\"c1347\">May 2025</a>. Karri Saarinen’s team pays candidates to work a few days on a vague real problem <a class=\"cite\" data-l=\"c2842\">Oct 2023</a>. Anton Osika’s company has people work alongside the team for a day to a week <a class=\"cite\" data-l=\"c1462\">Mar 2025</a>. A trial judges the work, which helps anyone with an unusual background.",
        "k": "Do this",
-       "d": "Add one paid three-day proposal to your next five applications. Agree scope, pay and ownership."
+       "d": "Add one line to your next five applications offering a paid three-day project, and name the problem you would take. Agree scope, pay and who owns the result first."
       },
       {
-       "b": "Ask what needs fixing.",
-       "t": "Jacob Warwick asks what failed <a class=\"cite\" data-l=\"c4116\">Mar 2026</a>. Nan Yu asks about quarterly goals <a class=\"cite\" data-l=\"c1551\">Jan 2025</a>. April Dunford won seven startup marketing jobs by diagnosing weak positioning <a class=\"cite\" data-l=\"c4090\">Jun 2022</a>.",
+       "b": "Turn the interview towards their problem.",
+       "t": "Jacob Warwick asks why they are in the room, what they have tried and what failed <a class=\"cite\" data-l=\"c4116\">Mar 2026</a>. Nan Yu asks about this quarter’s goals, so that hiring you becomes hiring the fix <a class=\"cite\" data-l=\"c1551\">Jan 2025</a>. April Dunford won seven startup marketing jobs by diagnosing weak positioning out loud <a class=\"cite\" data-l=\"c4090\">Jun 2022</a>. Do not promise a fix before you know the real problem.",
        "k": "Do this",
-       "d": "Keep one page of questions for interviews and client calls."
+       "d": "Keep one page of questions, for job interviews and client calls alike."
       },
       {
-       "b": "Measure your contribution.",
-       "t": "Ethan Evans interviewed over 2,500 people. Most omitted results <a class=\"cite\" data-l=\"c2543\">Jan 2024</a>. Tom Verrilli’s company hired one from 31,832 product applications in two years <a class=\"cite\" data-l=\"c0398\">Aug 2026</a>. Matt LeMay received feedback about timid CV wording <a class=\"cite\" data-l=\"c1072\">Aug 2025</a>.",
+       "b": "Say what changed because of you, with a number.",
+       "t": "Ethan Evans has interviewed over 2,500 people and says most list work without its effect <a class=\"cite\" data-l=\"c2543\">Jan 2024</a>. Tom Verrilli’s company took 31,832 product applications in two years and hired one, a figure picked to shock <a class=\"cite\" data-l=\"c0398\">Aug 2026</a>. Stories about aligning people now count against you there. Matt LeMay was told the only flaw in their CV was timid wording <a class=\"cite\" data-l=\"c1072\">Aug 2025</a>.",
        "k": "Do this",
-       "d": "Name your action and one result you can measure."
+       "d": "Replace every helped, supported and coordinated with what you did and one number."
       },
       {
-       "b": "Lead with founder experience.",
-       "t": "Elena Verna sees AI startups seeking former founders <a class=\"cite\" data-l=\"c0752\">Dec 2025</a>. Tibo Sottiaux counts over 120 at OpenAI from one startup programme <a class=\"cite\" data-l=\"c4171\">Oct 2026</a>. Brandon Chu estimated 30 to 40 percent of Shopify’s product staff in 2022 <a class=\"cite\" data-l=\"c4029\">Jun 2022</a>.",
+       "b": "Present your own businesses as founder work.",
+       "t": "Elena Verna says AI startups now chase founders, even failed ones, because they own a thing without supervision <a class=\"cite\" data-l=\"c0752\">Dec 2025</a>. Tibo Sottiaux says OpenAI has over 120 former founders from one startup programme <a class=\"cite\" data-l=\"c4171\">Oct 2026</a>. Brandon Chu put former founders at 30 to 40 percent of Shopify’s product people, in 2022 <a class=\"cite\" data-l=\"c4029\">Jun 2022</a>.",
        "k": "Do this",
-       "d": "Say what you sold, what broke and what you decided."
+       "d": "Put your own businesses first on your CV. For each, say what you sold, what broke and what you decided."
       },
       {
-       "b": "Check the manager’s record.",
-       "t": "About a quarter in Noam Segal’s survey had highly effective managers. They reported about 65% more job enjoyment <a class=\"cite\" data-l=\"c0425\">Jul 2026</a>. Bangaly Kaba prioritises the manager <a class=\"cite\" data-l=\"c2225\">May 2024</a>. Adam Fishman admired a candidate who called former staff <a class=\"cite\" data-l=\"c3772\">Oct 2022</a>.",
+       "b": "Vet the boss harder than the brand.",
+       "t": "In Noam Segal’s survey, people with a highly effective manager reported about 65% more job enjoyment <a class=\"cite\" data-l=\"c0425\">Jul 2026</a>. Only about a quarter had one, and the survey shows a link, not a cause. Bangaly Kaba counts the manager most, because a good one can fix the rest <a class=\"cite\" data-l=\"c2225\">May 2024</a>. Adam Fishman was impressed when a candidate asked for past reports and called them <a class=\"cite\" data-l=\"c3772\">Oct 2022</a>.",
        "k": "Do this",
-       "d": "Speak to one former direct report and one person who left."
+       "d": "Before any final round, speak to one person who worked for that manager and one who left."
       },
       {
-       "b": "Publish work you know.",
-       "t": "Lovable hired Jovanovic after posts about successes and failures <a class=\"cite\" data-l=\"c0121\">Feb 2026</a>. Ian McAllister traced an Airbnb role to two public answers <a class=\"cite\" data-l=\"c3658\">Nov 2022</a>. Sriram Krishnan saw specialist posts draw readers <a class=\"cite\" data-l=\"c3366\">Mar 2023</a>. Will Larson recommends two or three strong pieces <a class=\"cite\" data-l=\"c2569\">Jan 2024</a>.",
+       "b": "Become findable for one narrow thing you have truly done.",
+       "t": "Lovable hired Jovanovic after months of public posts that included the failures <a class=\"cite\" data-l=\"c0121\">Feb 2026</a>. Ian McAllister says two public answers led to friendships and, in time, a role at Airbnb <a class=\"cite\" data-l=\"c3658\">Nov 2022</a>. Sriram Krishnan watched a junior person’s posts take off only when they covered a tiny subject they had studied <a class=\"cite\" data-l=\"c3366\">Mar 2023</a>. Will Larson says two or three strong pieces are enough for a career <a class=\"cite\" data-l=\"c2569\">Jan 2024</a>.",
        "k": "Do this",
-       "d": "Link one detailed guide in every application."
+       "d": "Write one full guide to the narrow thing you do best, and link it in every application."
       }
      ]
     }
@@ -76,28 +76,28 @@
      "h": "",
      "items": [
       {
-       "b": "Specialise or combine skills?",
-       "t": "Ben Horowitz hires for one strength <a class=\"cite\" data-l=\"c0997\">Sep 2025</a>. Brian Halligan says it helped HubSpot <a class=\"cite\" data-l=\"c0625\">Feb 2026</a>. Jenny Wen values several strengths <a class=\"cite\" data-l=\"c0592\">Mar 2026</a>. Marc Andreessen favours rare combinations <a class=\"cite\" data-l=\"c0657\">Jan 2026</a>.",
+       "b": "One great strength, or a mix of skills?",
+       "t": "Ben Horowitz backs a world-class strength and plans around the flaws <a class=\"cite\" data-l=\"c0997\">Sep 2025</a>, and Brian Halligan says HubSpot hired better that way <a class=\"cite\" data-l=\"c0625\">Feb 2026</a>. Jenny Wen looks first for people very good at several things <a class=\"cite\" data-l=\"c0592\">Mar 2026</a>, and Marc Andreessen says a rare mix beats any single skill <a class=\"cite\" data-l=\"c0657\">Jan 2026</a>.",
        "k": "For one person",
-       "d": "Josh Woodward suggests a major and minor <a class=\"cite\" data-l=\"c0262\">Oct 2026</a>. Try designer who sells."
+       "d": "Take Josh Woodward’s version, a major and a minor <a class=\"cite\" data-l=\"c0262\">Oct 2026</a>. Say you are a designer who sells, or a seller who builds, because it gives recruiters a title and founders a surprise."
       },
       {
-       "b": "Does experience help?",
-       "t": "Nikhyl Singhal values hands-on veterans <a class=\"cite\" data-l=\"c0106\">Apr 2026</a>. Dhanji Prasanna welcomes experienced tool users <a class=\"cite\" data-l=\"c0870\">Oct 2025</a>. Dmitry Zlokazov sees some long-serving hires resist change <a class=\"cite\" data-l=\"c1302\">May 2025</a>.",
+       "b": "Does long experience help or hurt?",
+       "t": "Nikhyl Singhal says founders want wisdom from people who are still hands-on <a class=\"cite\" data-l=\"c0106\">Apr 2026</a>, and Dhanji Prasanna welcomes the veteran who picked up the tools <a class=\"cite\" data-l=\"c0870\">Oct 2025</a>. Dmitry Zlokazov often finds long-tenured hires lack the urge to change things <a class=\"cite\" data-l=\"c1302\">May 2025</a>.",
        "k": "For one person",
-       "d": "Lead with this year’s work. Give earlier years one line."
+       "d": "Open with things you shipped this year and give your earlier years one line, since that satisfies both kinds of reader."
       },
       {
-       "b": "How much unpaid work?",
-       "t": "Naomi Gleit worked unofficially at Facebook for months <a class=\"cite\" data-l=\"c1790\">Oct 2024</a>. Merci Grace accepts about three hours <a class=\"cite\" data-l=\"c4005\">Jul 2022</a>. Adam Ward values samples but warns of unpaid trial abuse <a class=\"cite\" data-l=\"c0379\">Aug 2026</a>.",
+       "b": "How much work should you do for free?",
+       "t": "Naomi Gleit did the job unofficially for months before applying at an early Facebook <a class=\"cite\" data-l=\"c1790\">Oct 2024</a>, and Merci Grace defends about three hours of unpaid work <a class=\"cite\" data-l=\"c4005\">Jul 2022</a>. Adam Ward ranks work samples highest but warns that unpaid trials get abused <a class=\"cite\" data-l=\"c0379\">Aug 2026</a>.",
        "k": "For one person",
-       "d": "Limit it to one weekend on something clients can use."
+       "d": "Give one weekend at most, on something you can reuse for clients, because you then gain even if the job never comes."
       },
       {
-       "b": "Market leader or small firm?",
-       "t": "Gokul Rajaram favours a leader even with a lower title <a class=\"cite\" data-l=\"c4069\">Jun 2022</a>. Zoelle Egner chose a startup struggling to hire <a class=\"cite\" data-l=\"c3499\">Jan 2023</a>. Anneka Gupta recommends small companies for outsiders <a class=\"cite\" data-l=\"c1837\">Oct 2024</a>.",
+       "b": "The likely winner, or the small unknown?",
+       "t": "Gokul Rajaram would take a lower title at a market leader <a class=\"cite\" data-l=\"c4069\">Jun 2022</a>. Zoelle Egner chose a lesser-known startup because it had more trouble hiring <a class=\"cite\" data-l=\"c3499\">Jan 2023</a>, and Anneka Gupta points outsiders to very small companies <a class=\"cite\" data-l=\"c1837\">Oct 2024</a>.",
        "k": "For one person",
-       "d": "Small firms let one person cover several jobs."
+       "d": "Go small, because small firms let one person hold several jobs and have fewer filters to pass."
       }
      ]
     }
@@ -114,24 +114,24 @@
      "h": "When you choose what to look for",
      "items": [
       {
-       "b": "Why leave?",
-       "t": "Bob Moesta found four motives for moving jobs. People wanted escape, progression, time or familiar strengths <a class=\"cite\" data-l=\"c1502\">Bob Moesta, Feb 2025</a>."
+       "b": "Name why you want to leave first.",
+       "t": "Bob Moesta’s interviews showed four reasons: get out, take the next step, regain time, or return to what you do well. Each needs a different job <a class=\"cite\" data-l=\"c1502\">Bob Moesta, Feb 2025</a>."
       },
       {
-       "b": "Specify one role.",
-       "t": "Give friends one sentence covering role, stage, company type and remote terms. Phyl Terry finds specific requests stick <a class=\"cite\" data-l=\"c1953\">Phyl Terry, Sep 2024</a>."
+       "b": "Search for one narrow job.",
+       "t": "Give friends the role, company type, stage and remote terms in one sentence. Phyl Terry finds people stretch a narrow request but forget a broad one <a class=\"cite\" data-l=\"c1953\">Phyl Terry, Sep 2024</a>."
       },
       {
        "b": "Picture an ordinary Tuesday.",
-       "t": "Molly Graham asks whether you would enjoy the work behind the title <a class=\"cite\" data-l=\"c0708\">Molly Graham, Jan 2026</a>."
+       "t": "Molly Graham warns about titles you would love to announce and hate to do <a class=\"cite\" data-l=\"c0708\">Molly Graham, Jan 2026</a>. If the post excites you more than the Tuesday, drop it."
       },
       {
-       "b": "Seek remote-first firms.",
-       "t": "Singhal suspects smaller teams near San Francisco favour similar local hires <a class=\"cite\" data-l=\"c0109\">Nikhyl Singhal, Apr 2026</a>."
+       "b": "Expect remote to be harder.",
+       "t": "Singhal sees smaller teams near San Francisco hiring people like themselves, though this is an impression without figures <a class=\"cite\" data-l=\"c0109\">Nikhyl Singhal, Apr 2026</a>. Favour firms that are already remote over ones that might allow it."
       },
       {
-       "b": "Weigh future options.",
-       "t": "Elena Verna asks which choices another year would open or close <a class=\"cite\" data-l=\"c1578\">Elena Verna, Jan 2025</a>."
+       "b": "Judge each job by the options it adds.",
+       "t": "Elena Verna asks whether another year there widens, keeps or shrinks your choices <a class=\"cite\" data-l=\"c1578\">Elena Verna, Jan 2025</a>. Score the work you have now the same way."
       }
      ]
     },
@@ -139,28 +139,28 @@
      "h": "When you want to know which roles are growing",
      "items": [
       {
-       "b": "Count what you made.",
-       "t": "Singhal suspects half of product managers mainly relay information. That half faces shrinking demand <a class=\"cite\" data-l=\"c0110\">Nikhyl Singhal, Apr 2026</a>."
+       "b": "Passing information along is shrinking.",
+       "t": "Singhal guesses half of product managers mainly move information between people, and that half is in trouble <a class=\"cite\" data-l=\"c0110\">Nikhyl Singhal, Apr 2026</a>. Tag last week’s tasks as moved or made."
       },
       {
-       "b": "Show how you learn.",
-       "t": "Elizabeth Stone says Netflix hires fewer specialists than five or ten years ago <a class=\"cite\" data-l=\"c0421\">Elizabeth Stone, Jul 2026</a>."
+       "b": "Teams want fewer narrow specialists.",
+       "t": "Elizabeth Stone says Netflix hires fewer than five or ten years ago, though great craft is still scarce <a class=\"cite\" data-l=\"c0421\">Elizabeth Stone, Jul 2026</a>. Show how fast you learned your last skill."
       },
       {
-       "b": "Search across disciplines.",
-       "t": "Instagram is testing one role covering design, data and research <a class=\"cite\" data-l=\"c0445\">Adam Mosseri, Jul 2026</a>. Search for product staff too."
+       "b": "Generalist jobs are opening, but there may be fewer seats.",
+       "t": "Instagram is trying small teams with one person covering design, data and research <a class=\"cite\" data-l=\"c0445\">Adam Mosseri, Jul 2026</a>. Search for product staff as well as builder."
       },
       {
-       "b": "Look at AI operations.",
-       "t": "Dan Shipper’s lead moved from ghostwriting and agency work to automating recurring tasks <a class=\"cite\" data-l=\"c1139\">Dan Shipper, Jul 2025</a>. Titles varied in mid 2025."
+       "b": "AI operations suits people who like process.",
+       "t": "Dan Shipper’s lead came from ghostwriting and a content agency, and finds repeated work to automate <a class=\"cite\" data-l=\"c1139\">Dan Shipper, Jul 2025</a>. This was an early trend in mid 2025, and titles vary."
       },
       {
-       "b": "Set up one agent.",
-       "t": "None of 20 people Jason Lemkin asked had set one up <a class=\"cite\" data-l=\"c0712\">Jason Lemkin, Jan 2026</a>. Allow 50 to 60 hours over a month for daily corrections."
+       "b": "Getting one AI agent live makes you rare.",
+       "t": "Jason Lemkin asked 20 people at a huge public company who had set one up, and none had <a class=\"cite\" data-l=\"c0712\">Jason Lemkin, Jan 2026</a>. It takes 50 to 60 hours over a month, mostly daily corrections."
       },
       {
-       "b": "Time one campaign.",
-       "t": "Rabois says marketing heads use AI most at two companies <a class=\"cite\" data-l=\"c0527\">Keith Rabois, Apr 2026</a>. Record time saved."
+       "b": "Heavy AI use is becoming a marketing leader’s trait.",
+       "t": "Rabois says marketing heads are the top AI users at two strong companies they know <a class=\"cite\" data-l=\"c0527\">Keith Rabois, Apr 2026</a>. Finish one campaign alone and record before and after times."
       }
      ]
     },
@@ -168,32 +168,32 @@
      "h": "Before you send an application",
      "items": [
       {
-       "b": "Describe one hard problem.",
-       "t": "Chip Conley prefers a paragraph showing how you solved it <a class=\"cite\" data-l=\"c1089\">Chip Conley, Aug 2025</a>."
+       "b": "Open with one hard problem, start to finish.",
+       "t": "Chip Conley would rather read a paragraph on a thorny problem than a list of roles <a class=\"cite\" data-l=\"c1089\">Chip Conley, Aug 2025</a>. Long careers have more of these stories."
       },
       {
        "b": "Plan for three budgets.",
-       "t": "Meltem Kuran Berkowitz asks how marketers would spend zero, 10,000 and 100,000 dollars <a class=\"cite\" data-l=\"c2966\">Meltem Kuran Berkowitz, Aug 2023</a>. Give a revenue target."
+       "t": "Meltem Kuran Berkowitz asks marketers what they would do with zero, 10,000 and 100,000 dollars <a class=\"cite\" data-l=\"c2966\">Meltem Kuran Berkowitz, Aug 2023</a>. Commit to a revenue result, since promising only leads fails."
       },
       {
-       "b": "List familiar industries.",
-       "t": "Hari Srinivasan values sector knowledge when job titles differ <a class=\"cite\" data-l=\"c3059\">Hari Srinivasan, Jul 2023</a>."
+       "b": "Start with industries you know.",
+       "t": "Hari Srinivasan says industry knowledge sets you apart when you lack the exact title <a class=\"cite\" data-l=\"c3059\">Hari Srinivasan, Jul 2023</a>. List every industry you have worked in or sold to."
       },
       {
-       "b": "Show skill samples.",
-       "t": "About 47% of LinkedIn’s recruiters searched by skill in 2023 <a class=\"cite\" data-l=\"c3057\">Hari Srinivasan, Jul 2023</a>. Link one example for each of eight skills."
+       "b": "Attach proof to each skill.",
+       "t": "About 47% of LinkedIn’s recruiters searched by skill in 2023, by its own count <a class=\"cite\" data-l=\"c3057\">Hari Srinivasan, Jul 2023</a>. Pick eight skills from real job posts and link one live thing to each."
       },
       {
-       "b": "Write a brief.",
-       "t": "Remote employer GitLab tested writing <a class=\"cite\" data-l=\"c2333\">David DeSanto, Apr 2024</a>. Give one page to the goal, first version and outstanding questions."
+       "b": "Show you can write a clear brief.",
+       "t": "GitLab, which is fully remote, tested this in writing <a class=\"cite\" data-l=\"c2333\">David DeSanto, Apr 2024</a>. Attach one page on something you built: goal, first small version, open questions."
       },
       {
-       "b": "Build for experience.",
-       "t": "Melissa Perri says a two-day course can weaken an application <a class=\"cite\" data-l=\"c1747\">Melissa Perri, Nov 2024</a>."
+       "b": "Skip the short certificate.",
+       "t": "Melissa Perri says strong tech firms want experience, and a two-day course can count against you <a class=\"cite\" data-l=\"c1747\">Melissa Perri, Nov 2024</a>. Spend the money on a build."
       },
       {
-       "b": "Include short jobs.",
-       "t": "Lauren Ipsen distrusts hidden roles <a class=\"cite\" data-l=\"c3704\">Lauren Ipsen, Nov 2022</a>. Explain why you joined and left."
+       "b": "Keep short jobs on the page.",
+       "t": "Lauren Ipsen finds a hidden short job worse than the job itself <a class=\"cite\" data-l=\"c3704\">Lauren Ipsen, Nov 2022</a>. Say why you joined and why it ended."
       }
      ]
     },
@@ -201,24 +201,24 @@
      "h": "When your path looks odd on paper",
      "items": [
       {
-       "b": "Rehearse your story.",
-       "t": "Moesta traces a starting point, one turning point and an ending <a class=\"cite\" data-l=\"c1507\">Bob Moesta, Feb 2025</a>. Allow 60 seconds."
+       "b": "Tell it like a film.",
+       "t": "Moesta’s template runs from once upon a time, through one day, to until finally <a class=\"cite\" data-l=\"c1507\">Bob Moesta, Feb 2025</a>. Cut yours to 60 seconds: where you started, what changed, what you build now."
       },
       {
-       "b": "Connect your roles.",
-       "t": "Ryan Salva links philosophy, English and GitHub product work through an interest in how people create <a class=\"cite\" data-l=\"c3861\">Ryan J. Salva, Sep 2022</a>. Find one connecting sentence."
+       "b": "Name the thread.",
+       "t": "Ryan Salva runs product at GitHub with a philosophy and English background, and ties it to an interest in how people create <a class=\"cite\" data-l=\"c3861\">Ryan J. Salva, Sep 2022</a>. Write one sentence that joins the jobs you have done."
       },
       {
-       "b": "Address doubts before leaving.",
-       "t": "Ada Chen Rekhi asks about mistaken impressions <a class=\"cite\" data-l=\"c3269\">Ada Chen Rekhi, Apr 2023</a>. Counter doubts about technical ability with something you built. Put one strength first."
+       "b": "Correct the wrong guess before you leave.",
+       "t": "Ada Chen Rekhi closes by asking what people get wrong about you <a class=\"cite\" data-l=\"c3269\">Ada Chen Rekhi, Apr 2023</a>. Near the end, name the wrong guess your CV invites, such as no technical ability, then show what you shipped. Keep any gap off the first screen, where one strong claim belongs."
       },
       {
-       "b": "Use customer knowledge.",
-       "t": "Lane Shackleton moved from support to Google product work through customer knowledge <a class=\"cite\" data-l=\"c2861\">Lane Shackleton, Oct 2023</a>. External applicants need work samples too."
+       "b": "Sell your customer years as product knowledge.",
+       "t": "Lane Shackleton did phone and chat support, then got into Google product work by knowing customers best <a class=\"cite\" data-l=\"c2861\">Lane Shackleton, Oct 2023</a>. That was an internal move, so outsiders need built proof too."
       },
       {
-       "b": "Describe one broader skill.",
-       "t": "Regulated industries linked Omojola’s payments and healthcare jobs <a class=\"cite\" data-l=\"c3203\">Ayo Omojola, May 2023</a>. Compare your last three roles."
+       "b": "Describe the skill one level wider than the job.",
+       "t": "Omojola moved from payments to health care by claiming regulated businesses, not money <a class=\"cite\" data-l=\"c3203\">Ayo Omojola, May 2023</a>. Find the ability common to your last three roles."
       }
      ]
     },
@@ -226,32 +226,32 @@
      "h": "The night before an interview",
      "items": [
       {
-       "b": "Bring a fresh build.",
-       "t": "Josh Woodward values recent work <a class=\"cite\" data-l=\"c0263\">Josh Woodward, Oct 2026</a>. Show one under two weeks old in a 60 second demo."
+       "b": "Have something new to show.",
+       "t": "Josh Woodward says offering to show a fresh build earns instant credibility <a class=\"cite\" data-l=\"c0263\">Josh Woodward, Oct 2026</a>. Keep one under two weeks old on your phone with a 60 second demo."
       },
       {
-       "b": "Practise their product pitch.",
-       "t": "Lemkin estimates 98 of 100 sales candidates skip the company video <a class=\"cite\" data-l=\"c2469\">Jason Lemkin, Feb 2024</a>. Record a three-minute pitch."
+       "b": "Learn to demo their product.",
+       "t": "Lemkin’s impression is that 98 of 100 sales candidates never watch the company’s own video <a class=\"cite\" data-l=\"c2469\">Jason Lemkin, Feb 2024</a>. Record yourself pitching it in three minutes."
       },
       {
-       "b": "Practise deciding.",
-       "t": "Casey Winters expects a decision before customer calls <a class=\"cite\" data-l=\"c3311\">Casey Winters, Mar 2023</a>. Give three ideas, one choice and a cheap test in ten minutes."
+       "b": "Decide without the data.",
+       "t": "Casey Winters rejects candidates who say they need customer calls first <a class=\"cite\" data-l=\"c3311\">Casey Winters, Mar 2023</a>. Practise giving three ideas, one pick and a cheap test in ten minutes."
       },
       {
-       "b": "Prepare your latest project.",
-       "t": "Laura Schaffer asks for the most recent one to get beyond rehearsed wins <a class=\"cite\" data-l=\"c3387\">Laura Schaffer, Mar 2023</a>."
+       "b": "Prepare your latest project, not your best.",
+       "t": "Laura Schaffer asks for the most recent one because everyone has rehearsed a win <a class=\"cite\" data-l=\"c3387\">Laura Schaffer, Mar 2023</a>."
       },
       {
-       "b": "Explain one mistake.",
-       "t": "Peter Deng asks what you learnt <a class=\"cite\" data-l=\"c1196\">Peter Deng, Jun 2025</a>. Give the rule you now follow."
+       "b": "Bring one painful mistake and the rule it left you.",
+       "t": "Peter Deng used this alone to test whether people learn <a class=\"cite\" data-l=\"c1196\">Peter Deng, Jun 2025</a>. Saying you worked too hard fails."
       },
       {
-       "b": "Answer six rounds of follow-ups.",
-       "t": "Joe Hudson probes how candidates did the work <a class=\"cite\" data-l=\"c2049\">Joe Hudson, Aug 2024</a>. Rehearse your top three stories."
+       "b": "Survive six rounds of how, exactly.",
+       "t": "Joe Hudson says people who did the work can go that deep, and people borrowing credit run out <a class=\"cite\" data-l=\"c2049\">Joe Hudson, Aug 2024</a>. Answer in writing for your top three stories."
       },
       {
-       "b": "Practise with strangers.",
-       "t": "Zevi Arnovitz found cold-message mock interviews more helpful than AI coaching <a class=\"cite\" data-l=\"c0686\">Zevi Arnovitz, Jan 2026</a>."
+       "b": "Practise aloud with strangers.",
+       "t": "Zevi Arnovitz trained with an AI coach, but mock interviews with people met by cold message helped most <a class=\"cite\" data-l=\"c0686\">Zevi Arnovitz, Jan 2026</a>."
       }
      ]
     },
@@ -259,28 +259,28 @@
      "h": "Before you talk pay",
      "items": [
       {
-       "b": "Ask their range first.",
-       "t": "Warwick warns early figures stick as roles grow <a class=\"cite\" data-l=\"c4115\">Jacob Warwick, Mar 2026</a>. Clarify scope before naming a figure."
+       "b": "Ask for their number first.",
+       "t": "Warwick says an early figure follows you even as the job grows <a class=\"cite\" data-l=\"c4115\">Jacob Warwick, Mar 2026</a>. Say you need to understand the scope, then ask what they had in mind. If you need the job now, naming a number is fine."
       },
       {
-       "b": "Name your priorities early.",
-       "t": "Ward warns against changing requests <a class=\"cite\" data-l=\"c0380\">Adam Ward, Aug 2026</a>. Explain four essentials. Ward speaks as a hiring manager."
+       "b": "Share your must-haves early and keep them fixed.",
+       "t": "Ward says talks go badly when requests keep changing <a class=\"cite\" data-l=\"c0380\">Adam Ward, Aug 2026</a>. Name four things with a reason each. Ward sits on the hiring side, so hold the number back."
       },
       {
-       "b": "Agree resources before salary.",
-       "t": "Terry settles budget and staffing first <a class=\"cite\" data-l=\"c1956\">Phyl Terry, Sep 2024</a>. Terry says asking improves pay 87 percent of the time, less in weak markets."
+       "b": "Settle what you need to succeed, then money.",
+       "t": "Terry agrees budget and people first, then asks whether they are open to a higher figure <a class=\"cite\" data-l=\"c1956\">Phyl Terry, Sep 2024</a>. Terry says askers get more 87 percent of the time, and less often in a weak market."
       },
       {
-       "b": "Negotiate today’s pay.",
-       "t": "Tal Raviv rules out future management to focus on present pay <a class=\"cite\" data-l=\"c1919\">Tal Raviv, Sep 2024</a>. Use this only if true."
+       "b": "Refuse growth later in place of pay now.",
+       "t": "Tal Raviv tells recruiters they will never move into management, so today’s number has to be right <a class=\"cite\" data-l=\"c1919\">Tal Raviv, Sep 2024</a>. Use it only if true."
       },
       {
-       "b": "Look for one global rate.",
-       "t": "In early 2025 Automattic reported equal pay across countries for each role <a class=\"cite\" data-l=\"c1490\">Matt Mullenweg, Mar 2025</a>. Check current terms."
+       "b": "Look for one global pay scale.",
+       "t": "Automattic said in early 2025 that it pays the same salary for a role in any country <a class=\"cite\" data-l=\"c1490\">Matt Mullenweg, Mar 2025</a>. Check that this still holds, then list others like it."
       },
       {
-       "b": "Compare cash offers.",
-       "t": "Benjamin Lauzier found senior staff in France valued startup shares near zero <a class=\"cite\" data-l=\"c1906\">Benjamin Lauzier, Sep 2024</a>. That is one person’s impression."
+       "b": "Count European startup shares as zero.",
+       "t": "Benjamin Lauzier found senior people in France valued theirs at almost nothing <a class=\"cite\" data-l=\"c1906\">Benjamin Lauzier, Sep 2024</a>. This is one person’s early read, but cash is the safer comparison."
       }
      ]
     },
@@ -288,24 +288,24 @@
      "h": "Before you say yes",
      "items": [
       {
-       "b": "Ask who decides.",
-       "t": "Manik Gupta questions roles where founders keep planning and delivery <a class=\"cite\" data-l=\"c3994\">Manik Gupta, Jul 2022</a>. Ask what you will own in six months."
+       "b": "Ask what stays with the founder.",
+       "t": "Manik Gupta says there is no job if the founder still wants to own the plan and the delivery <a class=\"cite\" data-l=\"c3994\">Manik Gupta, Jul 2022</a>. Ask which decisions will still be theirs in six months."
       },
       {
-       "b": "Confirm resources in writing.",
-       "t": "Christopher Miller sees growth leads hired without engineers, designers, tools or data <a class=\"cite\" data-l=\"c3011\">Christopher Miller, Aug 2023</a>. Agree budget and review dates."
+       "b": "Refuse a big target with no help.",
+       "t": "Christopher Miller’s most common sight is a head of growth with no engineer, designer, tools or data <a class=\"cite\" data-l=\"c3011\">Christopher Miller, Aug 2023</a>. Get people, budget and months before judgment in writing."
       },
       {
-       "b": "Try one working session.",
-       "t": "Verrilli spent a day solving problems with the founder <a class=\"cite\" data-l=\"c0400\">Tom Verrilli, Aug 2026</a>. Watch how they handle disagreement."
+       "b": "Do one working session together.",
+       "t": "Verrilli spent a full day on real problems with the founder before joining <a class=\"cite\" data-l=\"c0400\">Tom Verrilli, Aug 2026</a>. Watch how they take disagreement."
       },
       {
-       "b": "Record doubts within ten minutes.",
-       "t": "Tom Conrad found persuasive explanations drowned out accurate misgivings <a class=\"cite\" data-l=\"c2704\">Tom Conrad, Nov 2023</a>."
+       "b": "Write your honest feeling within ten minutes.",
+       "t": "Tom Conrad’s doubts were right each time, and a good story explained them away <a class=\"cite\" data-l=\"c2704\">Tom Conrad, Nov 2023</a>."
       },
       {
-       "b": "Offer a part-time trial.",
-       "t": "Fareed Mosavat sees small firms hire senior people one day weekly <a class=\"cite\" data-l=\"c3741\">Fareed Mosavat, Oct 2022</a>. Try one three-month offer. Check your employment contract first."
+       "b": "Or offer part of a week.",
+       "t": "Fareed Mosavat sees small firms take senior people one day a week when they cannot afford them full time <a class=\"cite\" data-l=\"c3741\">Fareed Mosavat, Oct 2022</a>. You are always selling this way, so test it with one three-month offer. If you have a job: check your contract first."
       }
      ]
     }
