@@ -23,14 +23,13 @@ export const icon = {
   link: '<svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.700 0l3-3A4 4 0 0 0 13 5.300l-1 1M14 10a4 4 0 0 0-5.700 0l-3 3a4 4 0 0 0 5.700 5.700l1-1"/></svg>',
 };
 
-export function lesson(c, E, { job = true, wide = false } = {}) {
+export function lesson(c, E, { job = true } = {}) {
   const e = E[c.e], J = JOB[c.j];
-  return `<article class="lesson${wide ? ' wide' : ''}" data-id="${c.id}">
+  return `<article class="lesson" data-id="${c.id}">
 <h3><a href="${to('l-' + c.id)}">${esc(c.t)}</a></h3>
 <div class="say"><p>${esc(c.i)}</p>
 <p class="do"><b>Do this</b> ${esc(c.d)}</p>
 ${c.l ? `<p class="but"><b>Watch out</b> ${esc(c.l)}</p>` : ''}
-${wide && c.q ? `<blockquote>${esc(c.q)}</blockquote>` : ''}
 <p class="by"><span><a href="${to('e-' + e.s)}">${esc(e.g)}</a>, ${day(e.d)}, at ${clock(c.a)}</span>${job ? ` <a class="tag" style="--g:${J.ground}" href="${to(c.j)}">${J.short}</a>` : ''}${c.w !== 'now' && c.w !== 'job' ? ` <span class="need">${STAGES[c.w]}</span>` : ''}
 <button class="keep" data-keep="${c.id}" aria-pressed="false">${icon.under}<span>Keep</span></button><button class="copy" data-copy="${c.id}">${icon.link}<span>Copy link</span></button></p></div></article>`;
 }
@@ -61,7 +60,7 @@ ${Q.length ? `<section class="band asks"><h2>Questions founders ask</h2>${qlist(
 <section class="band" id="hats"><h2>Or pick the hat you’re wearing</h2>${wall()}</section>
 <section class="any" id="any">${pick ? any(pick, E) : ''}</section>
 <section class="band moves"><header><h2>If you only do ten things</h2><p>${start.lede[0].t}</p></header><ol>${start.parts[0].groups[0].items.map((r, i) => `<li>${hat(MOVES[i])}<div>${row(r)}</div></li>`).join('')}</ol></section>
-<section class="band years"><header><h2>${meta.episodes} episodes, one stroke each</h2><p>Taller means more lessons here. The color is the hat it fits best.</p></header>${years(E)}</section>` }),
+<section class="band months"><header><h2>${meta.episodes} episodes, by month</h2><p>Press a month to see who was on. Each block is an episode, in the color of its main hat.</p></header>${months(E)}</section>` }),
 
   job: ({ id, text, meta, Q = [], L, E }) => { const j = JOB[id], mine = Q.filter(q => q.j === id), i = JOBS.indexOf(j), next = JOBS[(i + 1) % JOBS.length], P = text.parts, holds = P[0], argue = P[1], use = P[2], q = P[3];
     return { title: j.title, on: 'hats', ground: j.ground, html: `
@@ -77,16 +76,19 @@ ${mine.length ? `<section class="band asks" id="asks"><h2>Three questions, answe
 <a class="next" href="${to(next.id)}" data-job="${next.id}" style="--g:${next.ground}"><span>Next hat</span><b>${next.name}</b>${hat(next.id, true)}</a>` }; },
 
   episodes: ({ E, meta }) => ({ title: `${meta.episodes} episodes of Lenny’s Podcast, summed up`, on: 'episodes', html: `
-<section class="top"><h1>${meta.episodes} episodes</h1><p class="lede">Every one from June 2022 to December 2026, except one whose transcript is paid. Each stroke is an episode. Taller means more lessons here.</p></section>
-<section class="band years">${years(E)}</section>
-<section class="band eps"><header><label class="find">${icon.search}<input id="findep" type="search" placeholder="Find a guest or a subject" autocomplete="off"></label><p id="nep" aria-live="polite"></p></header><ul id="eplist">${eplist(E)}</ul></section>` }),
+<section class="top"><h1>${meta.episodes} episodes</h1><p class="lede">Find a guest, pick a hat, or press a month. Every one from June 2022 to December 2026, except one whose transcript is paid.</p></section>
+<section class="band eps"><label class="find big">${icon.search}<input id="findep" type="search" aria-label="Find a guest or a subject" placeholder="Find a guest or a subject" autocomplete="off" enterkeyhint="search"></label>
+<div class="pills" id="ephats" role="group" aria-label="Only this hat">${JOBS.map(j => `<button data-j="${j.id}" aria-pressed="false" style="--g:${j.ground}">${j.short}</button>`).join('')}</div>
+<div class="shelf"><div class="side">${months(E)}<p class="key">Each block is an episode, in the color of its main hat.</p></div>
+<div class="main"><p id="nep" aria-live="polite"><b>All ${meta.episodes}</b>, newest first</p><ul id="eplist">${eplist(E)}</ul></div></div></section>` }),
 
-  episode: ({ e, E, L, Q = [] }) => { const i = E.indexOf(e), prev = E[i + 1], next = E[i - 1]; return { title: `${e.g}${E.filter(x => x.g === e.g).length > 1 ? `, ${day(e.d)}` : ''}: ${e.n} lessons from Lenny’s Podcast`, on: 'episodes', ground: JOB[e.j[0]].ground, html: `
-<section class="face front ep" style="--g:${JOB[e.j[0]].ground}"><div class="words">${crumbs(['episodes', 'Episodes'], [null, day(e.d)])}<h1>${esc(e.g)}</h1><p class="who">${esc(cap(e.w))}</p><p class="lede">${esc(e.b)}</p>
-<p class="acts"><a class="btn" href="${src(e)}">Listen or read on Lenny’s site ${icon.out}</a></p></div>${face(e.j.slice(0, 6).join(','))}</section>
-<section class="band list tapeline"><h2>${e.n} lessons, in the order they came up</h2><div class="rows">${L.map(c => lesson(c, E, { wide: true })).join('')}</div></section>
+  episode: ({ e, E, L, Q = [] }) => { const i = E.indexOf(e), prev = E[i + 1], next = E[i - 1], top = L.reduce((a, c) => c.s > a.s ? c : a, L[0]), J = JOB[e.j[0]], also = most(E, J.id, e); return { title: `${e.g}${E.filter(x => x.g === e.g).length > 1 ? `, ${day(e.d)}` : ''}: ${e.n} lessons from Lenny’s Podcast`, on: 'episodes', ground: J.ground, html: `
+<section class="face front ep" style="--g:${J.ground}"><div class="words">${crumbs(['episodes', 'Episodes'], [null, day(e.d)])}<h1>${esc(e.g)}</h1><p class="who">${esc(cap(e.w))}</p><p class="lede">${esc(e.b)}</p>
+<p class="acts"><a class="btn" href="${src(e)}">Listen or read on Lenny’s site ${icon.out}</a></p></div>${face(e.j.slice(0, 3).join(','))}</section>
+<section class="band parts"><header><h2>${e.n} lessons</h2><button class="btn quiet" data-all aria-pressed="false">Open all</button></header><p class="note">In the order they came up, with the time in the episode. Press one to read it.</p>${L.map(c => part(c, c === top)).join('')}</section>
 ${Q.length ? `<section class="band related"><h2>Questions this episode helps answer</h2>${qlist(Q)}</section>` : ''}
-<nav class="pair">${prev ? `<a href="${to('e-' + prev.s)}"><span>Earlier</span><b>${esc(prev.g)}</b></a>` : '<i></i>'}${next ? `<a href="${to('e-' + next.s)}"><span>Later</span><b>${esc(next.g)}</b></a>` : '<i></i>'}</nav>` }; },
+${also.length ? `<section class="band also"><h2 class="worn">${hat(J.id)}<span>More on ${J.short.toLowerCase()}</span></h2><ul class="eps-more">${eplist(also, J.id)}</ul></section>` : ''}
+<nav class="pair" aria-label="Episodes either side">${prev ? `<a href="${to('e-' + prev.s)}"><span>Earlier</span><b>${esc(prev.g)}</b></a>` : '<i></i>'}${next ? `<a href="${to('e-' + next.s)}"><span>Later</span><b>${esc(next.g)}</b></a>` : '<i></i>'}</nav>` }; },
 
   one: ({ c, E, near, like, Q = [] }) => { const e = E[c.e], j = JOB[c.j]; return { title: c.t, on: 'hats', ground: j.ground, html: `
 <section class="card" style="--g:${j.ground}"><div class="words">${crumbs([c.j, j.name], [null, 'Lesson'])}<h1>${esc(c.t)}</h1><p class="lede">${esc(c.i)}</p></div>${hat(c.j, true)}</section>
@@ -150,7 +152,20 @@ ${Q.length ? `<p>The answers to <a href="${to('questions')}">${Q.length} questio
 const cap = s => s ? s[0].toUpperCase() + s.slice(1) : s;
 export const HATNAME = { selling: 'fedora with a price ticket', operating: 'conductor’s cap', growth: 'straw hat with a seedling on top', people: 'bellhop’s cap', marketing: 'ringmaster’s top hat', design: 'pink beret', strategy: 'general’s bicorne', demand: 'deerstalker', building: 'hard hat', speaking: 'newsboy cap', careers: 'cowboy hat', security: 'constable’s helmet', self: 'nightcap', future: 'space helmet', founder: 'paper crown' };
 export const any = (c, E) => { const j = JOB[c.j], e = E[c.e]; return `<div style="--g:${j.ground}"><p class="crumb"><a href="${to(c.j)}">${j.name}</a></p><h2><a href="${to('l-' + c.id)}">${esc(c.t)}</a></h2><p class="lede">${esc(c.d)}</p><p class="by"><a href="${to('e-' + e.s)}">${esc(e.g)}</a>, ${day(e.d)}</p><p class="acts"><button class="btn" data-any>Another one</button></p>${hat(c.j, true)}</div>`; };
-export const eplist = E => E.map(e => `<li><a href="${to('e-' + e.s)}"><b>${esc(e.g)}</b><span>${esc(e.b)}</span><i>${e.j.slice(0, 4).map(j => `<u style="background:${JOB[j].ground}" title="${JOB[j].short}"></u>`).join('')}</i><time datetime="${e.d}">${day(e.d)}</time></a></li>`).join('');
-const years = E => `<div class="strips" data-strips>${[...new Set(E.map(e => e.d.slice(0, 4)))].map(y => `<div><b>${y}</b><canvas data-year="${y}" role="img" aria-label="${E.filter(e => e.d.startsWith(y)).length} episodes in ${y}"></canvas></div>`).join('')}<p id="tip" aria-live="polite">&nbsp;</p></div>`;
+/** Episodes as a list. With a hat chosen, each says how much of it is about that. */
+export const eplist = (E, on) => E.map(e => { const j = JOB[on || e.j[0]], n = on ? e.k[e.j.indexOf(on)] : e.n; return `<li><a href="${to('e-' + e.s)}"><b>${esc(e.g)}</b><time datetime="${e.d}">${day(e.d)}</time><em>${esc(cap(e.w))}</em><span>${esc(e.b)}</span><i><u style="--g:${j.ground}">${j.short}</u>${on ? `${n} of its ${e.n} lessons` : `${n} lessons`}</i></a></li>`; }).join('');
+/** The episodes with the most to say under one hat. */
+const most = (E, j, not) => E.filter(e => e !== not && e.g !== not.g && e.j.includes(j)).sort((a, b) => b.k[b.j.indexOf(j)] - a.k[a.j.indexOf(j)]).slice(0, 3);
+/** One lesson on its episode's page: a line that opens. */
+const part = (c, open) => { const J = JOB[c.j]; return `<details class="part" data-id="${c.id}" id="${c.id}"${open ? ' open' : ''}><summary><time>${clock(c.a)}</time><h3>${esc(c.t)}</h3><u style="--g:${J.ground}">${J.short}</u></summary><div class="say"><p>${esc(c.i)}</p>
+<p class="do"><b>Do this</b> ${esc(c.d)}</p>
+${c.l ? `<p class="but"><b>Watch out</b> ${esc(c.l)}</p>` : ''}
+${c.q ? `<blockquote>${esc(c.q)}</blockquote>` : ''}
+<p class="by"><button class="keep" data-keep="${c.id}" aria-pressed="false">${icon.under}<span>Keep</span></button><button class="copy" data-copy="${c.id}">${icon.link}<span>Copy link</span></button><a class="own" href="${to('l-' + c.id)}">Its own page</a></p></div></details>`; };
+/** Every month as something you can press: one block an episode, in the color of its main hat. */
+const LONG = 'January February March April May June July August September October November December'.split(' ');
+export const month = m => `${LONG[+m.slice(5) - 1]} ${m.slice(0, 4)}`;
+const months = E => { const by = {}; E.forEach((e, i) => (by[e.d.slice(0, 7)] ||= []).push(i)); const ys = [...new Set(E.map(e => e.d.slice(0, 4)))];
+  return `<div class="map" data-map><div class="yr mons" aria-hidden="true"><b></b>${M.map(m => `<span>${m[0]}</span>`).join('')}</div>${ys.map(y => `<div class="yr"><b>${y}</b>${M.map((_, k) => { const m = `${y}-${String(k + 1).padStart(2, '0')}`, a = by[m]; return a ? `<a href="${to('episodes')}?m=${m}" data-m="${m}" aria-label="${month(m)}, ${a.length} episodes">${a.map(i => `<i data-e="${i}" style="--g:${JOB[E[i].j[0]].ground}"></i>`).join('')}</a>` : '<span></span>'; }).join('')}</div>`).join('')}</div>`; };
 const filters = id => `<div class="pills" data-filter="${id}" role="group" aria-label="Show">${[['', 'All'], ['now', 'Works alone'], ['customers', 'Needs customers'], ...(id === 'careers' ? [['job', 'For a job']] : [])].map(([k, n], i) => `<button data-w="${k}" aria-pressed="${!i}">${n}</button>`).join('')}<label class="find">${icon.search}<input type="search" placeholder="Find in these" autocomplete="off" aria-label="Find in these lessons"></label></div>`;
 export const menu = () => wall('small');

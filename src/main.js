@@ -1,8 +1,8 @@
 /* Turns addresses into pages, and puts life into them. */
 import { JOBS, JOB } from './topics.js';
 import { ORDER } from './hats.js';
-import { Stage, hat, strip, calm } from './stage.js';
-import { V, cfg, citing, lesson, any, eplist, menu, qlist, icon, day, clock } from './views.js';
+import { Stage, hat, calm } from './stage.js';
+import { V, cfg, citing, lesson, any, eplist, menu, month, qlist, icon, day, clock } from './views.js';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = $('#page'), root = document.documentElement, base = root.dataset.base; // set in the finished site, absent in the preview
@@ -75,7 +75,8 @@ function wake(name) {
     tag.hidden = false; const tw = tag.offsetWidth, x = Math.min(w - tw - 6, p.x + p.half + 8); tag.style.transform = `translate(${Math.max(4, x)}px,${p.y - tag.offsetHeight / 2}px)`;
   } }));
   $$('[data-face]').forEach(f => stages.push(new Stage(f, { ids: f.dataset.face.split(','), onColour: !('ink' in f.dataset), room: +f.dataset.room || 1, flip: 'flip' in f.dataset, card: 'card' in f.dataset, look: +f.dataset.look || 0 })));
-  strips(); if ($('[data-list]')) list(); if ($('#q')) seek(); if ($('#findep')) findep(); if ($('#keptlist')) keptlist(); if ($("[data-short]")) shorten(brief()); spy();
+  const at = location.hash.slice(1); if (base && /^c\d+$/.test(at) && $('#' + at + '.part')) $('#' + at).open = true;
+  if ($('[data-list]')) list(); if ($('#q')) seek(); if ($('#findep')) findep(); if ($('#keptlist')) keptlist(); if ($("[data-short]")) shorten(brief()); spy();
 }
 
 /* ---- a long list, a page at a time ---- */
@@ -124,25 +125,32 @@ async function seek() {
   async function load() { if (started) return; started = true; E = await get('episodes'); await Promise.all(JOBS.map(j => lessons(j.id).then(L => { all.push(...L); if (q.isConnected && (q.value || last.j)) { clearTimeout(id); id = setTimeout(draw, 60); } }))); all.done = true; if (q.isConnected) draw(); }
   draw();
 }
+/** The episodes: words, a hat and a month, in any mix. The map is both the picture and the switch. */
 async function findep() {
-  const E = await get('episodes'), q = $('#findep'), box = $('#eplist'), say = $('#nep'), T = E.map(e => ' ' + words([e.g, e.w, e.b, e.t].join(' ')).join(' '));
-  q.oninput = () => { const w = stems(q.value), a = E.filter((e, i) => w.every(x => T[i].includes(' ' + x))); box.innerHTML = a.length ? eplist(a) : '<li class="none">No guest or subject matches. Try a last name.</li>'; say.textContent = w.length ? `${a.length} of ${E.length}` : ''; };
+  const E = await get('episodes'), q = $('#findep'), box = $('#eplist'), say = $('#nep'), map = $('[data-map]'), pills = $('#ephats'), T = E.map(e => ' ' + words([e.g, e.w, e.b, e.t].join(' ')).join(' ')), ask = new URLSearchParams(location.search);
+  let j = JOB[ask.get('hat')] ? ask.get('hat') : '', m = /^\d{4}-\d\d$/.test(ask.get('m')) ? ask.get('m') : '', id, touched = false; q.value = ask.get('q') || '';
+  const under = (e, h) => e.k[e.j.indexOf(h)] || 0;
+  const draw = () => {
+    const w = stems(q.value), fits = E.map((e, i) => (!j || under(e, j) > 1) && w.every(x => T[i].includes(' ' + x))), a = E.filter((e, i) => fits[i] && (!m || e.d.startsWith(m)));
+    if (j) a.sort((x, y) => under(y, j) - under(x, j) || (x.d < y.d ? 1 : -1));
+    $$('i[data-e]', map).forEach(b => { const i = +b.dataset.e; b.classList.toggle('off', !fits[i]); b.style.setProperty('--g', JOB[j || E[i].j[0]].ground); });
+    $$('a[data-m]', map).forEach(c => c.dataset.m === m ? c.setAttribute('aria-current', 'true') : c.removeAttribute('aria-current'));
+    $$('button', pills).forEach(b => b.setAttribute('aria-pressed', b.dataset.j === j));
+    const some = w.length || j || m; if (!some && !touched) return; touched = true;
+    box.innerHTML = a.length ? eplist(a, j) : `<li class="none">${m ? 'Nothing that month. Press another, or clear.' : 'No guest or subject matches. Try a last name.'}</li>`;
+    say.innerHTML = '<b></b><span></span>'; $('b', say).textContent = some ? `${a.length} ${a.length === 1 ? 'episode' : 'episodes'}` : `All ${E.length}`; $('span', say).textContent = `${j ? ` on ${JOB[j].short.toLowerCase()}` : ''}${m ? ` in ${month(m)}` : ''}${j && a.length > 1 ? ', most first' : some ? '' : ', newest first'}`;
+    if (some) { const b = document.createElement('button'); b.textContent = 'Clear'; b.onclick = () => { j = m = q.value = ''; draw(); }; say.append(b); }
+    const p = new URLSearchParams(); if (q.value.trim()) p.set('q', q.value.trim()); if (j) p.set('hat', j); if (m) p.set('m', m); if (base) history.replaceState(null, '', location.pathname + (p.size ? '?' + p : ''));
+  };
+  /** Bring the answer into view when the press was above it. */
+  const seen = () => { const r = say.getBoundingClientRect(), top = $('#bar').offsetHeight; if (r.top > innerHeight * .6 || r.top < top) scrollTo({ top: scrollY + r.top - top - 14, behavior: calm.matches ? 'auto' : 'smooth' }); };
+  q.oninput = () => { clearTimeout(id); id = setTimeout(draw, 90); }; q.onkeydown = e => { if (e.key === 'Enter') { q.blur(); draw(); seen(); } };
+  pills.onclick = e => { const b = e.target.closest('button'); if (!b) return; j = j === b.dataset.j ? '' : b.dataset.j; draw(); };
+  map.addEventListener('click', e => { const a = e.target.closest('a[data-m]'); if (!a) return; e.preventDefault(); e.stopPropagation(); m = m === a.dataset.m ? '' : a.dataset.m; draw(); if (m) seen(); });
+  draw(); if (m) seen(); if (j) $(`[data-j="${j}"]`, pills).scrollIntoView({ block: 'nearest', inline: 'center' });
 }
 
 const near = el => new Promise(ok => { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); ok(); } }, { rootMargin: '600px' }); io.observe(el); });
-/* ---- the years ---- */
-let restrip;
-async function strips() {
-  const box = $('[data-strips]'); restrip = null; if (!box) return; await near(box); const E = await get('episodes'), tip = $('#tip'), cvs = $$('canvas', box); let hot = -1; const map = new Map();
-  const draw = c => map.set(c, strip(c, E, c.dataset.year, hot, JOB)); cvs.forEach(draw); restrip = () => cvs.forEach(draw);
-  new ResizeObserver(() => box.isConnected && cvs.forEach(draw)).observe(box);
-  const close = (c, e) => { const x = e.clientX - c.getBoundingClientRect().left; return (map.get(c) || []).reduce((b, p) => Math.abs(p[0] - x) < Math.abs(b[0] - x) ? p : b, [1e9, -1])[1]; };
-  const set = i => { if (i === hot) return; hot = i; cvs.forEach(draw); const e = E[i]; tip.innerHTML = e ? `<b></b> <span></span>` : 'Point at a stroke, or press one'; if (e) { $('b', tip).textContent = e.g; $('span', tip).textContent = `${day(e.d)}, ${e.n} lessons. ${e.b}`; } };
-  tip.textContent = matchMedia('(hover:hover)').matches ? 'Point at a stroke, then press it' : 'Slide a finger along a year';
-  cvs.forEach(c => { c.onpointermove = e => set(close(c, e)); c.onpointerdown = e => set(close(c, e)); if (matchMedia('(hover:hover)').matches) c.onclick = e => E[hot] && go('e-' + E[hot].s, e); });
-  tip.onclick = e => E[hot] && go('e-' + E[hot].s, e);
-}
-
 /* ---- keeping, copying, one at random ---- */
 /** Hide the proof and leave what to do, on every hat, until asked back. */
 const shorten = on => { root.toggleAttribute('data-brief', on); $$('[data-short]').forEach(b => b.setAttribute('aria-pressed', !!b.dataset.short === on)); };
@@ -174,17 +182,18 @@ document.addEventListener('click', e => {
   if ('again' in d) return show(here());
   if ('open' in d) { $('#menuwall').innerHTML ||= menu(); dlg.showModal(); $$('canvas.hat', dlg).forEach(c => { drawn.observe(c); sized.observe(c); }); return; }
   if ('close' in d) return dlg.close();
+  if ('all' in d) { const on = t.getAttribute('aria-pressed') !== 'true'; $$('.part').forEach(x => { x.open = on; }); t.setAttribute('aria-pressed', on); t.textContent = on ? 'Close all' : 'Open all'; return; }
   if ('short' in d) { shorten(!!d.short); try { localStorage.setItem('everyhat-short', d.short); } catch {} return; }
   if ('theme' in d) { const n = theme() === 'dark' ? 'light' : 'dark'; root.dataset.theme = n; try { localStorage.setItem('everyhat-theme', n); } catch {} return; }
   if (d.go) { e.preventDefault(); $('#' + d.go)?.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth' }); return; }
   if (t.tagName !== 'A' || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
-  const h = t.getAttribute('href') || ''; const name = base ? (h.startsWith(base) && t.origin === location.origin ? h.slice(base.length).replace(/\/$/, '').replace(/^([elq])\//, '$1-') : null) : h.startsWith('#') ? h.slice(1) : null;
+  const h = t.getAttribute('href') || ''; if (base && h.startsWith(base) && h.includes('?')) return; const name = base ? (h.startsWith(base) && t.origin === location.origin ? h.slice(base.length).replace(/\/$/, '').replace(/^([elq])\//, '$1-') : null) : h.startsWith('#') ? h.slice(1) : null;
   if (name === null) { if (/^https/.test(h)) { t.target = '_blank'; t.rel = 'noopener'; } return; }
   e.preventDefault(); if (dlg.open) dlg.close(); go(name, e, d.job && JOB[d.job].ground);
 });
 dlg.addEventListener('click', e => e.target === dlg && dlg.close());
 const theme = () => root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-const redraw = () => { $$('canvas.hat').forEach(c => c.width > 1 && hat(c)); stages.forEach(s => s.repaint()); restrip?.(); };
+const redraw = () => { $$('canvas.hat').forEach(c => c.width > 1 && hat(c)); stages.forEach(s => s.repaint()); };
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', redraw); new MutationObserver(redraw).observe(root, { attributeFilter: ['data-theme'] });
 addEventListener('keydown', e => {
   if (e.target.matches?.('input,textarea') || e.metaKey || e.ctrlKey || e.altKey) { if ((e.metaKey || e.ctrlKey) && e.key === 'k') { e.preventDefault(); go('search'); } return; }
