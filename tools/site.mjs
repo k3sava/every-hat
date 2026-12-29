@@ -1,32 +1,80 @@
-// The finished website: one real HTML file for every page. node tools/site.mjs [base] [origin]
-import fs from 'fs'; import path from 'path'; import { shell } from '../src/shell.js'; import { V, cfg } from '../src/views.js'; import { JOBS } from '../src/topics.js';
-const base = process.argv[2] || '/', origin = process.argv[3] || 'https://example.org';
-const S = new URL('../src/', import.meta.url).pathname, O = new URL('../dist/', import.meta.url).pathname;
-const D = f => JSON.parse(fs.readFileSync(S + 'data/' + f + '.json', 'utf8')), url = n => base + (n ? n.replace(/^([el])-/, '$1/') + '/' : '');
+// The finished website: one real HTML file for every page, readable with scripts off.
+// node tools/site.mjs [base] [origin] [answers.json, to try a different set]
+import fs from 'fs'; import path from 'path'; import { createHash } from 'crypto';
+import { shell } from '../src/shell.js'; import { V, cfg, citing, day, clock } from '../src/views.js'; import { JOBS, JOB } from '../src/topics.js';
+
+const base = process.argv[2] || '/', origin = process.argv[3] || 'https://example.org', trial = process.argv[4], today = new Date().toISOString().slice(0, 10), SITE = 'every hat';
+const S = new URL('../src/', import.meta.url).pathname, O = new URL('../dist/', import.meta.url).pathname, DATES = new URL('dates.json', import.meta.url).pathname;
+const D = f => JSON.parse(fs.readFileSync(S + 'data/' + f + '.json', 'utf8')), url = n => base + (n ? n.replace(/^([elq])-/, '$1/') + '/' : ''), full = n => origin + url(n);
 cfg.to = url;
-const E = D('episodes'), meta = D('meta'), start = D('text-start'), picks = D('picks'), L = Object.fromEntries(JOBS.map(j => [j.id, D('lessons-' + j.id)])), all = Object.values(L).flat();
-const by = {}; all.forEach(c => (by[c.e] ||= []).push(c)); Object.values(by).forEach(a => a.sort((x, y) => x.a - y.a));
-const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
-const tpl = fs.readFileSync(S + 'index.html', 'utf8').replace(/<meta name="claude:search"[^>]*>\n/, '').replace('href="fonts/', `href="${base}fonts/`).replace('href="style.css"', `href="${base}style.css"`).replace('src="main.js"', `src="${base}main.js"`), urls = [];
-function put(name, v, about, list = true) {
-  const at = path.join(O, url(name).slice(base.length)); fs.mkdirSync(at, { recursive: true });
-  const title = name ? v.title + ' · every hat' : 'every hat: lessons for the founder who does every job';
-  const h = tpl.replace('<html lang="en">', `<html lang="en" data-base="${base}">`).replace(/<title>.*?<\/title>/, `<title>${attr(title)}</title>`).replace(/<meta name="description"[^>]*>/, () => `<meta name="description" content="${attr(about)}">\n<link rel="canonical" href="${origin}${url(name)}">\n<meta property="og:title" content="${attr(name ? v.title : 'You’re wearing every hat')}">\n<meta property="og:description" content="${attr(about)}">\n<meta property="og:image" content="${origin}${base}share.png">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="icon" href="${base}icon.svg">`)
+
+/* ---- what the pages are made of ---- */
+const E = D('episodes'), meta = D('meta'), start = D('text-start'), picks = D('picks'), args = D('arguments');
+const L = Object.fromEntries(JOBS.map(j => [j.id, D('lessons-' + j.id)])), all = Object.values(L).flat(), byId = Object.fromEntries(all.map(c => [c.id, c])), by = {};
+all.forEach(c => (by[c.e] ||= []).push(c)); Object.values(by).forEach(a => a.sort((x, y) => x.a - y.a));
+const from = trial || S + 'data/answers.json', A = fs.existsSync(from) ? JSON.parse(fs.readFileSync(from, 'utf8')) : [];
+const used = a => [...new Set([...(a.steps || []).flatMap(s => s.l || []), ...(a.evidence || []).map(x => x.l), ...(a.more || [])])];
+A.forEach(a => { if (!JOB[a.j]) throw Error(`${a.id}: no such hat ${a.j}`); used(a).forEach(id => { if (!byId[id]) throw Error(`${a.id}: no such lesson ${id}`); }); });
+A.sort((a, b) => JOBS.indexOf(JOB[a.j]) - JOBS.indexOf(JOB[b.j]));
+const Q = A.map(a => ({ id: a.id, j: a.j, q: a.q, short: a.short, l: used(a) }));
+
+/* ---- which lessons search engines are asked to list ----
+   Every lesson is printed whole on its episode's page, so a page of its own is a near copy of about a hundred words.
+   Only the strongest, and those an answer leans on, ask to be listed. The rest work the same and say noindex. */
+const cited = new Set(Q.flatMap(q => q.l)), listed = c => c.s === 5 || cited.has(c.id);
+
+/* ---- one page ---- */
+const attr = s => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'), plain = h => String(h).replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
+const cut = (s, n = 158) => { s = plain(s); if (s.length <= n) return s; const k = s.slice(0, n), stop = k.lastIndexOf('. '); return stop > 70 ? k.slice(0, stop + 1) : k.slice(0, k.lastIndexOf(' ')).replace(/[,;:]$/, '') + '…'; };
+const tpl = fs.readFileSync(S + 'index.html', 'utf8').replace(/<meta name="claude:search"[^>]*>\n/, '').replace('href="fonts/', `href="${base}fonts/`).replace('href="style.css"', `href="${base}style.css"`).replace('src="main.js"', `src="${base}main.js"`);
+const was = fs.existsSync(DATES) ? JSON.parse(fs.readFileSync(DATES, 'utf8')) : {}, dates = {}, urls = [], seen = { title: {}, about: {} };
+const org = { '@type': 'Organization', '@id': full('') + '#site', name: SITE, url: full('') };
+const trail = (...a) => ({ '@type': 'BreadcrumbList', itemListElement: [['', 'Home'], ...a].map(([n, name], i, x) => ({ '@type': 'ListItem', position: i + 1, name, ...(i < x.length - 1 ? { item: full(n) } : {}) })) });
+/** The date on a page moves only when its words do. */
+const dated = (name, html) => { const h = createHash('sha1').update(plain(html.replace(/<time datetime[^>]*>[^<]*<\/time>/g, ''))).digest('hex').slice(0, 12), k = name || 'home'; return (dates[k] = was[k]?.[0] === h ? was[k] : [h, today])[1]; };
+function put(name, make, about, { list = true, ld = () => [], crumb } = {}) {
+  let v = typeof make === 'function' ? make(today) : make; const date = list ? dated(name, v.html) : today; if (typeof make === 'function' && date !== today) v = make(date);
+  const at = path.join(O, url(name).slice(base.length)), title = `${v.title} · ${SITE}`; about = cut(about); fs.mkdirSync(at, { recursive: true });
+  const graph = [...ld({ date, title: plain(v.title), about }), ...(crumb ? [trail(...crumb)] : [])];
+  const head = `<meta name="description" content="${attr(about)}">\n<link rel="canonical" href="${full(name)}">${list ? '' : '\n<meta name="robots" content="noindex,follow">'}\n<meta property="og:type" content="${name ? 'article' : 'website'}">\n<meta property="og:site_name" content="${SITE}">\n<meta property="og:url" content="${full(name)}">\n<meta property="og:title" content="${attr(name ? v.title : 'You’re wearing every hat')}">\n<meta property="og:description" content="${attr(about)}">\n<meta property="og:image" content="${origin}${base}share.png">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="icon" href="${base}icon.svg">${graph.length ? `\n<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>` : ''}`;
+  const h = tpl.replace('<html lang="en">', `<html lang="en" data-base="${base}">`).replace(/<title>.*?<\/title>/, () => `<title>${attr(title)}</title>`).replace(/<meta name="description"[^>]*>/, () => head)
     .replace('<!--shell-->', () => shell(url, ` data-on="${v.on}" data-ground="${v.ground || ''}">${v.html}`));
-  fs.writeFileSync(path.join(at, 'index.html'), h); if (list) urls.push(url(name));
+  fs.writeFileSync(path.join(at, 'index.html'), h);
+  if (list) { urls.push([full(name), date]); for (const [k, x] of [['title', title], ['about', about]]) (seen[k][x] ||= []).push(name || 'home'); }
 }
+const article = (name, more = {}) => ({ date, title, about }) => [{ '@type': 'Article', '@id': full(name) + '#article', headline: title, description: about, url: full(name), inLanguage: 'en', dateModified: date, author: org, publisher: org, isAccessibleForFree: true, ...more }];
+const shelf = (name, items) => ({ title, about, date }) => [{ '@type': 'CollectionPage', '@id': full(name) + '#page', name: title, description: about, url: full(name), dateModified: date, publisher: org, ...(items ? { mainEntity: { '@type': 'ItemList', numberOfItems: items.length, itemListElement: items.map(([n, t], i) => ({ '@type': 'ListItem', position: i + 1, url: full(n), name: t })) } } : {}) }];
+const source = ids => ids.map(e => ({ '@type': 'CreativeWork', name: `Lenny’s Podcast: ${E[e].g}`, datePublished: E[e].d, url: 'https://www.lennysnewsletter.com/p/' + E[e].s }));
+
+/* ---- every page ---- */
 fs.mkdirSync(O, { recursive: true });
-put('', V.home({ meta, start, E, pick: picks[0] }), '4,173 lessons from 373 episodes of Lenny’s Podcast, sorted by the job you’re doing right now.');
-for (const j of JOBS) { const text = D('text-' + j.id); put(j.id, V.job({ id: j.id, text, meta }), `${j.line} ${meta.n[j.id]} lessons from Lenny’s Podcast.`); }
-put('episodes', V.episodes({ E, meta }), 'Every episode, one stroke each.'); put('arguments', V.arguments({ args: D('arguments') }), 'Sixty questions the guests of Lenny’s Podcast answer differently.');
-put('start', V.start({ text: D('text-fourteen') }), 'Fourteen episodes to start with.'); put('about', V.about({ meta }), 'What this is, how it was made and how far to trust it.');
-put('search', V.search({ meta }), 'Search 4,173 lessons.'); put('kept', V.kept(), 'The lessons you kept.', false);
-E.forEach((e, i) => put('e-' + e.s, V.episode({ e, E, L: by[i] || [] }), e.b));
-for (const j of JOBS) L[j.id].forEach((c, k) => { const A = L[j.id], near = by[c.e].filter(x => x !== c).sort((a, b) => b.s - a.s).slice(0, 4), like = [1, 2, 3].map(n => A[(k + n * 7) % A.length]).filter(x => x.e !== c.e); put('l-' + c.id, V.one({ c, E, near, like }), c.d); });
-put('404', V.lost(), 'That page isn’t here.', false); fs.copyFileSync(path.join(O, '404/index.html'), O + '404.html');
+put('', V.home({ meta, start, E, Q, pick: picks[0] }), `${Q.length ? `${Q.length} questions founders ask, answered from` : 'Lessons from'} ${meta.episodes} episodes of Lenny’s Podcast. Pick what you’re stuck on and get a next step.`, { ld: ({ about }) => [{ '@type': 'WebSite', '@id': full('') + '#website', name: SITE, url: full(''), description: about, inLanguage: 'en', publisher: org }] });
+for (const j of JOBS) { const text = D('text-' + j.id); put(j.id, V.job({ id: j.id, text, meta, Q, L: L[j.id], E }), text.lede[0].t, { ld: article(j.id), crumb: [[j.id, j.name]] }); }
+if (Q.length) put('questions', V.questions({ Q }), `Finding customers, pricing, selling, hiring, design, AI and staying sane: ${Q.length} short answers, each with a next step and the guests behind it.`, { ld: shelf('questions', Q.map(q => ['q-' + q.id, q.q])), crumb: [['questions', 'Questions']] });
+for (const a of A) put('q-' + a.id, date => V.q({ a, by: Object.fromEntries([...(a.more || []), ...used(a)].map(id => [id, byId[id]])), E, Q, date }), a.short, { ld: article('q-' + a.id, { articleSection: JOB[a.j].name, citation: source([...new Set(used(a).map(id => byId[id].e))]) }), crumb: [['questions', 'Questions'], [a.j, JOB[a.j].name], ['q-' + a.id, a.q]] });
+put('episodes', V.episodes({ E, meta }), `What ${meta.episodes} episodes of Lenny’s Podcast teach, June 2022 to December 2026. Find a guest or a subject and read the lessons in minutes.`, { ld: shelf('episodes'), crumb: [['episodes', 'Episodes']] });
+put('arguments', V.arguments({ args }), `${args.reduce((n, a) => n + a.items.length, 0)} questions the guests answer differently, from pricing to hiring, with what to do if you work alone.`, { ld: shelf('arguments'), crumb: [['arguments', 'Arguments']] });
+put('start', V.start({ text: D('text-fourteen') }), 'Short on time? These fourteen episodes cover the most ground for someone who does every job alone, with what each one is good for.', { ld: article('start'), crumb: [['start', 'Fourteen to start with']] });
+put('about', V.about({ meta, Q }), 'What every hat is, how AI read the transcripts and wrote the lessons, and how far to trust them.', { crumb: [['about', 'About']] });
+put('search', V.search({ meta }), 'Search 4,173 lessons.', { list: false }); put('kept', V.kept(), 'The lessons you kept.', { list: false });
+E.forEach((e, i) => put('e-' + e.s, V.episode({ e, E, L: by[i] || [], Q: citing(Q, (by[i] || []).map(c => c.id)) }), `${e.g}, ${e.w}. ${e.b}`, { ld: article('e-' + e.s, { citation: source([i]) }), crumb: [['episodes', 'Episodes'], ['e-' + e.s, e.g]] }));
+for (const j of JOBS) L[j.id].forEach((c, k) => { const X = L[j.id], near = by[c.e].filter(x => x !== c).sort((a, b) => b.s - a.s).slice(0, 4), like = [1, 2, 3].map(n => X[(k + n * 7) % X.length]).filter(x => x.e !== c.e), on = listed(c); put('l-' + c.id, V.one({ c, E, near, like, Q: citing(Q, [c.id]) }), `${c.i} From ${E[c.e].g} on Lenny’s Podcast.`, { list: on, ...(on ? { ld: article('l-' + c.id, { citation: source([c.e]) }), crumb: [[j.id, j.name], ['l-' + c.id, c.t]] } : {}) }); });
+put('404', V.lost(), 'That page isn’t here.', { list: false }); fs.copyFileSync(path.join(O, '404/index.html'), O + '404.html');
+
+/* ---- everything the pages load ---- */
 for (const f of ['style.css', 'main.js', 'views.js', 'topics.js', 'hats.js', 'pen.js', 'stage.js', 'icon.svg', 'share.png']) if (fs.existsSync(S + f)) fs.copyFileSync(S + f, O + f);
+fs.appendFileSync(O + 'style.css', '\n' + fs.readFileSync(S + 'ask.css', 'utf8'));
 for (const d of ['data', 'fonts']) fs.cpSync(S + d, O + d, { recursive: true });
-fs.writeFileSync(O + 'sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${origin}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-fs.writeFileSync(O + 'robots.txt', `User-agent: *\nAllow: /\nSitemap: ${origin}${base}sitemap.xml\n`);
-fs.writeFileSync(O + 'llms.txt', `# every hat\n\n> 4,173 lessons from 373 episodes of Lenny’s Podcast, sorted into the fifteen jobs one founder does. Made by a listener, not connected with Lenny Rachitsky.\n\n${JOBS.map(j => `- [${j.name}](${origin}${url(j.id)}): ${j.line}`).join('\n')}\n- [Arguments](${origin}${url('arguments')})\n- [Episodes](${origin}${url('episodes')})\n`);
-fs.writeFileSync(O + '.nojekyll', ''); console.log(urls.length, 'pages');
+fs.writeFileSync(O + 'data/questions.json', JSON.stringify(Q));
+
+/* ---- for search engines and assistants ---- */
+if (!trial) fs.writeFileSync(DATES, JSON.stringify(dates).replace(/\],/g, '],\n'));
+fs.writeFileSync(O + 'sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync(O + 'robots.txt', `User-agent: *\nAllow: /\nSitemap: ${full('')}sitemap.xml\n`);
+const said = id => { const c = byId[id], e = E[c.e]; return `${e.g}, ${day(e.d)}, at ${clock(c.a)} (${full('l-' + id)})`; };
+const intro = `Lessons from ${meta.episodes} episodes of Lenny’s Podcast (June 2022 to December 2026), for a founder who does every job alone. Written with AI from the transcripts, with every quotation matched to its transcript. Made by a listener, not connected with Lenny Rachitsky. “Do this” lines are suggestions, not the guests’ words.`;
+fs.writeFileSync(O + 'llms.txt', `# ${SITE}\n\n> ${intro}\n\n${Q.length ? `- [All the answers as plain text](${full('')}answers.txt)\n\n## Questions, answered\n\n${Q.map(q => `- [${q.q}](${full('q-' + q.id)}): ${q.short}`).join('\n')}\n\n` : ''}## The fifteen jobs\n\n${JOBS.map(j => `- [${j.title}](${full(j.id)}): ${plain(D('text-' + j.id).lede[0].t)}`).join('\n')}\n\n## Also here\n\n- [Where the guests disagree](${full('arguments')})\n- [Every episode, with its lessons in order](${full('episodes')})\n- [Fourteen episodes to start with](${full('start')})\n- [How it was made, and how far to trust it](${full('about')})\n`);
+if (Q.length) fs.writeFileSync(O + 'answers.txt', `${SITE}: ${Q.length} questions founders ask, answered\n${full('questions')}\n\n${intro}\n\n${A.map(a => [`${'='.repeat(60)}\n${a.q}\n${full('q-' + a.id)}`, a.short, a.steps?.length && 'Do this\n' + a.steps.map((s, i) => `${i + 1}. ${s.t}`).join('\n'), a.evidence?.length && 'Who says so\n' + a.evidence.map(x => `- ${x.t}\n  ${said(x.l)}`).join('\n'), a.split && 'Where guests disagree\n' + a.split, a.watch && 'Watch out\n' + a.watch].filter(Boolean).join('\n\n')).join('\n\n')}\n`);
+fs.writeFileSync(O + '.nojekyll', '');
+for (const k in seen) { const twice = Object.values(seen[k]).filter(x => x.length > 1); if (twice.length) console.log(`same ${k} on:`, twice.slice(0, 8).map(x => x.join(' = ')).join('; '), `(${twice.length})`); }
+console.log(urls.length, 'pages listed,', all.filter(c => !listed(c)).length, 'lessons left out of search,', Q.length, 'questions');
