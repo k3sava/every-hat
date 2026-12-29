@@ -50,6 +50,13 @@ const box = `<form class="find big" action="SEARCH" role="search">${icon.search}
 const face = (id, more = '') => `<canvas class="portrait" data-face="${id}" ${more} role="img" aria-label="The same person, wearing a ${esc(id.split(',').map(i => HATNAME[i]).join(', a '))}"></canvas>`;
 const front = (ground, h1, rest, art) => `<section class="face front" style="--g:${ground}"><div class="words"><h1>${h1}</h1>${rest}</div>${art}</section>`;
 
+/** Where the site keeps a person's page. */
+const person = p => `<a href="${to('g-' + p.k)}">${esc(p.n)}</a>`;
+/** Other shows worth reading on the same subject. */
+const further = (shows, j) => { const a = shows.filter(x => x.j.includes(j)); return a.length ? `<section class="band further"><h2>Read further on ${JOB[j].short.toLowerCase()}</h2><p class="note">Other interview shows with free transcripts. Nothing on this page comes from them.</p><ul>${a.map(x => `<li><h3>${esc(x.n)}</h3><p>${esc(x.a)}</p><a href="${x.u}" target="_blank" rel="noopener">Read a transcript ${icon.out}</a></li>`).join('')}</ul></section>` : ''; };
+/** One lesson as a line that leads to it, with who said it. */
+const lead = (c, E) => `<li><a href="${to('l-' + c.id)}" style="--g:${JOB[c.j].ground}"><b>${esc(c.t)}</b><span>${esc(E[c.e].g)}, ${day(E[c.e].d)}</span></a></li>`;
+
 export const V = {
   home: ({ meta, start, pick, E, Q = [] }) => ({ title: 'Lessons from Lenny’s Podcast for founders who do every job', on: '', html: `
 <section class="hero"><div class="words"><h1>You’re wearing every hat.</h1>
@@ -82,22 +89,42 @@ ${mine.length ? `<section class="band asks" id="asks"><h2>Three questions, answe
 <div class="shelf"><div class="side">${months(E)}<p class="key">Each block is an episode, in the color of its main hat.</p></div>
 <div class="main"><p id="nep" aria-live="polite"><b>All ${meta.episodes}</b>, newest first</p><ul id="eplist">${eplist(E)}</ul></div></div></section>` }),
 
-  episode: ({ e, E, L, Q = [] }) => { const i = E.indexOf(e), prev = E[i + 1], next = E[i - 1], top = L.reduce((a, c) => c.s > a.s ? c : a, L[0]), J = JOB[e.j[0]], also = most(E, J.id, e); return { title: `${e.g} on Lenny’s Podcast${E.filter(x => x.g === e.g).length > 1 ? `, ${day(e.d)}` : ''}: summary and ${e.n} lessons`, on: 'episodes', ground: J.ground, html: `
-<section class="face front ep" style="--g:${J.ground}"><div class="words">${crumbs(['episodes', 'Episodes'], [null, day(e.d)])}<h1>${esc(e.g)}</h1><p class="who">${esc(cap(e.w))}</p><p class="lede">${esc(e.b)}</p>
+  episode: ({ e, E, L, Q = [], who = [] }) => { const i = E.indexOf(e), prev = E[i + 1], next = E[i - 1], top = L.reduce((a, c) => c.s > a.s ? c : a, L[0]), J = JOB[e.j[0]], also = most(E, J.id, e); return { title: `${e.g} on Lenny’s Podcast${E.filter(x => x.g === e.g).length > 1 ? `, ${day(e.d)}` : ''}: summary and ${e.n} lessons`, on: 'episodes', ground: J.ground, html: `
+<section class="face front ep" style="--g:${J.ground}"><div class="words">${crumbs(['episodes', 'Episodes'], [null, day(e.d)])}<h1>${esc(e.g)}</h1><p class="who">${esc(cap(e.w))}</p>${who.length ? `<p class="behind">Everything from ${who.map(person).join(' and ')}</p>` : ''}<p class="lede">${esc(e.b)}</p>
 <p class="acts"><a class="btn" href="${src(e)}">Listen or read on Lenny’s site ${icon.out}</a></p></div>${face(e.j.slice(0, 3).join(','))}</section>
 <section class="band parts"><header><h2>${e.n} lessons</h2><button class="btn quiet" data-all aria-pressed="false">Open all</button></header><p class="note">In the order they came up, with the time in the episode. Press one to read it.</p>${L.map(c => part(c, c === top)).join('')}</section>
 ${Q.length ? `<section class="band related"><h2>Questions this episode helps answer</h2>${qlist(Q)}</section>` : ''}
 ${also.length ? `<section class="band also"><h2 class="worn">${hat(J.id)}<span>More on ${J.short.toLowerCase()}</span></h2><ul class="eps-more">${eplist(also, J.id)}</ul></section>` : ''}
 <nav class="pair" aria-label="Episodes either side">${prev ? `<a href="${to('e-' + prev.s)}"><span>Earlier</span><b>${esc(prev.g)}</b></a>` : '<i></i>'}${next ? `<a href="${to('e-' + next.s)}"><span>Later</span><b>${esc(next.g)}</b></a>` : '<i></i>'}</nav>` }; },
 
-  one: ({ c, E, near, like, Q = [] }) => { const e = E[c.e], j = JOB[c.j]; return { title: c.t, on: 'hats', ground: j.ground, html: `
+  one: ({ c, E, who = [], run = [], like = [], held = [], fought = [], shows = [], Q = [] }) => { const e = E[c.e], j = JOB[c.j]; return { title: c.t, on: 'hats', ground: j.ground, html: `
 <section class="card" style="--g:${j.ground}"><div class="words">${crumbs([c.j, j.name], [null, 'Lesson'])}<h1>${esc(c.t)}</h1><p class="lede">${esc(c.i)}</p></div>${hat(c.j, true)}</section>
 <section class="band solo"><div><h2>Do this</h2><p class="big">${esc(c.d)}</p>${c.l ? `<h2>Watch out</h2><p>${esc(c.l)}</p>` : ''}</div>
 <div>${c.q ? `<h2>In their words</h2><blockquote>${esc(c.q)}</blockquote>` : '<h2>Who said it</h2>'}<p class="by"><a href="${to('e-' + e.s)}">${esc(e.g)}</a>, ${esc(e.w)}. ${day(e.d)}, at ${clock(c.a)}.</p>
 <p class="acts"><button class="btn" data-keep="${c.id}" aria-pressed="false">${icon.under}<span>Keep</span></button><button class="btn quiet" data-copy="${c.id}">${icon.link}<span>Copy link</span></button><a class="btn quiet" href="${src(e)}">The episode ${icon.out}</a></p></div></section>
+${who.length ? `<section class="band people"><h2>The ${who.length > 1 ? 'people' : 'person'} behind it</h2>${who.map(p => `<div class="who-card"><h3>${person(p)}</h3><p>${esc(cap(p.w))}</p><p class="by">${p.L.length} lessons from ${p.eps.length > 1 ? `${p.eps.length} episodes` : 'one episode'}${p.hats.length ? `, mostly on ${p.hats.slice(0, 3).map(h => `<a href="${to(h)}">${JOB[h].short.toLowerCase()}</a>`).join(', ')}` : ''}. <a href="${to('g-' + p.k)}">Everything from them</a></p></div>`).join('')}</section>` : ''}
+${held.length ? `<section class="band argue" style="--g:${j.ground}"><h2>The bigger point it backs</h2><ul>${held.map(h => `<li>${row(h.r, true)}</li>`).join('')}</ul></section>` : ''}
+${fought.length ? `<section class="band argue" style="--g:${j.ground}"><h2>Where guests disagree about it</h2><ul>${fought.map(h => `<li>${row(h.r)}</li>`).join('')}</ul></section>` : ''}
+${like.length ? `<section class="band list"><h2>Close to this, from other guests</h2><div class="rows">${like.map(x => lesson(x, E)).join('')}</div></section>` : ''}
+${run.length > 1 ? `<section class="band run"><h2>Where it came in the conversation</h2><ol>${run.map(x => `<li${x === c ? ' aria-current="true"' : ''}><time>${clock(x.a)}</time>${x === c ? `<b>${esc(x.t)}</b>` : `<a href="${to('l-' + x.id)}">${esc(x.t)}</a>`}</li>`).join('')}</ol><p class="acts"><a class="btn quiet" href="${to('e-' + e.s)}">All ${e.n} from this episode</a></p></section>` : ''}
 ${Q.length ? `<section class="band related"><h2>It helps answer</h2>${qlist(Q)}</section>` : ''}
-${near.length ? `<section class="band list"><h2>More from ${esc(e.g)}</h2><div class="rows">${near.map(x => lesson(x, E)).join('')}</div></section>` : ''}
-${like.length ? `<section class="band list"><h2>Others under this hat</h2><div class="rows">${like.map(x => lesson(x, E, { job: false })).join('')}</div></section>` : ''}` }; },
+${further(shows, c.j)}` }; },
+
+  guests: ({ P }) => ({ title: `${P.length} guests of Lenny’s Podcast, and what each one teaches`, on: 'episodes', html: `
+<section class="top"><h1>${P.length} people</h1><p class="lede">Everyone behind the lessons, A to Z. Open a name for all they taught, in one place.</p></section>
+${[...new Set(P.map(p => p.n[0].toUpperCase()))].map(a => `<section class="band abc"><h2>${a}</h2><ul>${P.filter(p => p.n[0].toUpperCase() === a).map(p => `<li><a href="${to('g-' + p.k)}"><b>${esc(p.n)}</b><span>${esc(cap(p.w))}</span></a></li>`).join('')}</ul></section>`).join('')}` }),
+
+  guest: ({ p, E, Q = [], fought = [], near = [], shows = [] }) => { const J = JOB[p.hats[0]] || JOB.founder, best = [...p.L].sort((a, b) => b.s - a.s).slice(0, 3), quotes = best.concat(p.L).filter((c, i, a) => c.q && a.indexOf(c) === i).slice(0, 4); return { title: `${p.n}: ${p.L.length} lessons from Lenny’s Podcast`, on: 'episodes', ground: J.ground, html: `
+<section class="face front ep" style="--g:${J.ground}"><div class="words">${crumbs(['guests', 'People'], [null, esc(p.n)])}<h1>${esc(p.n)}</h1><p class="who">${esc(cap(p.w))}</p><p class="lede">${p.L.length} lessons from ${p.eps.length > 1 ? `${p.eps.length} episodes` : 'one episode'}${p.with.length ? `, some shared with ${esc(p.with.join(' and '))}` : ''}.</p>
+<p class="acts">${p.hats.map(h => `<a class="tag" style="--g:${JOB[h].ground}" href="#h-${h}">${JOB[h].short} ${p.L.filter(c => c.j === h).length}</a>`).join(' ')}</p></div>${face(p.hats.slice(0, 3).join(',') || 'founder')}</section>
+${best.length ? `<section class="band list"><h2>Start with these</h2><div class="rows">${best.map(x => lesson(x, E)).join('')}</div></section>` : ''}
+${quotes.length ? `<section class="band quotes"><h2>Lines from the conversation${p.eps.length > 1 ? 's' : ''}</h2><div>${quotes.map(c => quote({ q: `“${esc(c.q.replace(/^[“"]|[”"]$/g, ''))}”`, id: c.id, g: c.t, d: day(E[c.e].d), a: clock(c.a) })).join('')}</div></section>` : ''}
+<section class="band parts"><header><h2>Everything, by hat</h2><button class="btn quiet" data-all aria-pressed="false">Open all</button></header>${p.hats.map(h => `<h3 class="hatline" id="h-${h}">${hat(h)}<a href="${to(h)}">${JOB[h].name}</a></h3>${p.L.filter(c => c.j === h).map(c => part(c, false)).join('')}`).join('')}</section>
+<section class="band asks"><h2>The episode${p.eps.length > 1 ? 's' : ''}</h2><ul class="eps-more">${eplist(p.eps.map(i => E[i]))}</ul></section>
+${fought.length ? `<section class="band argue" style="--g:${J.ground}"><h2>Where ${esc(p.n)} comes into a disagreement</h2><ul>${fought.slice(0, 5).map(h => `<li>${row(h.r)}</li>`).join('')}</ul></section>` : ''}
+${Q.length ? `<section class="band related"><h2>Questions these lessons help answer</h2>${qlist(Q.slice(0, 8))}</section>` : ''}
+${near.length ? `<section class="band abc"><h2>Guests who cover the same ground</h2><ul>${near.map(x => `<li><a href="${to('g-' + x.k)}"><b>${esc(x.n)}</b><span>${esc(cap(x.w))}</span></a></li>`).join('')}</ul></section>` : ''}
+${further(shows, J.id)}` }; },
 
   questions: ({ Q }) => ({ title: `${Q.length} questions founders ask, answered`, on: 'questions', html: `
 ${front('#ffe45c', `${Q.length} questions, answered`, '<p class="lede">Each answer is short, says what to do first, and names the guests behind it.</p>', face('demand'))}

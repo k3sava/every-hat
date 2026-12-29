@@ -6,8 +6,8 @@ import { V, cfg, citing, lesson, any, eplist, menu, month, qlist, icon, day, clo
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = $('#page'), root = document.documentElement, base = root.dataset.base; // set in the finished site, absent in the preview
-if (base) cfg.to = n => base + (n ? n.replace(/^([elq])-/, '$1/') + '/' : '');
-const here = () => base ? location.pathname.slice(base.length).replace(/\/$/, '').replace(/^([elq])\//, '$1-') : location.hash.slice(1);
+if (base) cfg.to = n => base + (n ? n.replace(/^([elqg])-/, '$1/') + '/' : '');
+const here = () => base ? location.pathname.slice(base.length).replace(/\/$/, '').replace(/^([elqg])\//, '$1-') : location.hash.slice(1);
 
 /* ---- what the pages are made of, fetched once ---- */
 const shelf = {};
@@ -187,7 +187,7 @@ document.addEventListener('click', e => {
   if ('theme' in d) { const n = theme() === 'dark' ? 'light' : 'dark'; root.dataset.theme = n; try { localStorage.setItem('everyhat-theme', n); } catch {} return; }
   if (d.go) { e.preventDefault(); $('#' + d.go)?.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth' }); return; }
   if (t.tagName !== 'A' || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
-  const h = t.getAttribute('href') || ''; if (base && h.startsWith(base) && h.includes('?')) return; const name = base ? (h.startsWith(base) && t.origin === location.origin ? h.slice(base.length).replace(/\/$/, '').replace(/^([elq])\//, '$1-') : null) : h.startsWith('#') ? h.slice(1) : null;
+  const h = t.getAttribute('href') || ''; if (base && h.startsWith(base) && h.includes('?')) return; const name = base ? (h.startsWith(base) && t.origin === location.origin ? h.slice(base.length).replace(/\/$/, '').replace(/^([elqg])\//, '$1-') : null) : h.startsWith('#') ? h.slice(1) : null;
   if (name === null) { if (/^https/.test(h)) { t.target = '_blank'; t.rel = 'noopener'; } return; }
   e.preventDefault(); if (dlg.open) dlg.close(); go(name, e, d.job && JOB[d.job].ground);
 });

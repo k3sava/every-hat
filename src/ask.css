@@ -68,3 +68,23 @@
 .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 34px clamp(32px, 5vw, 76px); } .faq h2 { font-size: clamp(26px, 2.5vw, 34px); margin-bottom: 12px; } .faq p { max-width: var(--measure); }
 @media (max-width: 760px) { .faq { grid-template-columns: minmax(0, 1fr); gap: 30px; } }
 .faq .by { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 10px; }
+
+/* ---- the person behind it, the run of the conversation, and where else to read ---- */
+#page .behind { margin-top: 8px; font-size: 17px; } #page .behind a { color: inherit; font-weight: 600; }
+.people .who-card { padding: 18px 0; border-top: 1.5px solid var(--ink); }
+.people > h2, .run > h2, .further > h2, .abc > h2 { font-size: clamp(28px, 3.2vw, 44px); margin-bottom: 18px; }
+.people h3 { font-size: clamp(22px, 2.2vw, 30px); } .people h3 a { color: inherit; }
+.people p { max-width: 62ch; margin-top: 6px; } .people .by { color: var(--soft); line-height: 1.6; } .people .by a { color: var(--ink); }
+.run ol { list-style: none; padding: 0; border-bottom: 1px solid var(--rule); }
+.run li { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 14px 0; border-top: 1px solid var(--rule); line-height: 1.4; }
+.run time { color: var(--soft); font-variant-numeric: tabular-nums; } .run a { color: inherit; }
+.run li[aria-current] b { font-size: 1.12em; }
+.further ul, .abc ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0 32px; }
+.further .note { margin-bottom: 18px; } .further li { padding: 16px 0 8px; border-top: 1.5px solid var(--ink); }
+.further h3 { font-size: 21px; } .further p { margin-top: 6px; line-height: 1.5; max-width: 46ch; }
+.further a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: inherit; font-weight: 600; } .further a svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.abc li a { display: block; padding: 12px 0; border-top: 1px solid var(--rule); color: inherit; text-decoration: none; }
+.abc li b { display: block; font-size: 18px; } .abc li span { display: block; color: var(--soft); font-size: 15px; line-height: 1.4; margin-top: 2px; }
+.abc li a:hover b { text-decoration: underline; }
+.hatline { display: flex; align-items: center; gap: 12px; margin: 34px 0 10px; font-size: 24px; scroll-margin-top: 90px; } .hatline a { color: inherit; } .hatline .hat { width: 56px; height: 40px; }
+.argue ul:has(> li:only-child) { grid-template-columns: minmax(0, 1fr); }

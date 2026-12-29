@@ -3,11 +3,12 @@
 // node tools/site.mjs [base] [origin] [answers.json, to try a different set]
 import fs from 'fs'; import path from 'path'; import { createHash } from 'crypto';
 import { shell } from '../src/shell.js'; import { V, cfg, citing, day, clock } from '../src/views.js'; import { JOBS, JOB } from '../src/topics.js';
+import { names, people, alike, claims } from './depth.mjs';
 
 const home = new URL(fs.readFileSync(new URL('../ADDRESS', import.meta.url), 'utf8').trim());
 const base = process.argv[2] || home.pathname, origin = process.argv[3] || home.origin, trial = process.argv[4], today = new Date().toISOString().slice(0, 10), SITE = 'every hat';
 const S = new URL('../src/', import.meta.url).pathname, O = new URL('../dist/', import.meta.url).pathname, DATES = new URL('dates.json', import.meta.url).pathname;
-const D = f => JSON.parse(fs.readFileSync(S + 'data/' + f + '.json', 'utf8')), url = n => base + (n ? n.replace(/^([elq])-/, '$1/') + '/' : ''), full = n => origin + url(n);
+const D = f => JSON.parse(fs.readFileSync(S + 'data/' + f + '.json', 'utf8')), url = n => base + (n ? n.replace(/^([elqg])-/, '$1/') + '/' : ''), full = n => origin + url(n);
 cfg.to = url;
 
 /* ---- what the pages are made of ---- */
@@ -19,6 +20,13 @@ const used = a => [...new Set([...(a.steps || []).flatMap(s => s.l || []), ...(a
 A.forEach(a => { if (!JOB[a.j]) throw Error(`${a.id}: no such hat ${a.j}`); used(a).forEach(id => { if (!byId[id]) throw Error(`${a.id}: no such lesson ${id}`); }); });
 A.sort((a, b) => JOBS.indexOf(JOB[a.j]) - JOBS.indexOf(JOB[b.j]));
 const Q = A.map(a => ({ id: a.id, j: a.j, q: a.q, short: a.short, l: used(a), ...(a.find ? { k: a.find } : {}) }));
+
+/* ---- the people, and what connects one lesson to another ---- */
+const shows = D('shows'), P = people(E, by), who = Object.fromEntries(P.map(p => [p.n, p])), like = alike(all, E), { held, fought } = claims(Object.fromEntries(JOBS.map(j => [j.id, D('text-' + j.id)])), args);
+const behind = e => names(e.g).map(n => who[n]).filter(Boolean);
+for (const p of P) { const n = {}; p.L.forEach(c => n[c.j] = (n[c.j] || 0) + 1); p.hats = Object.keys(n).sort((a, b) => n[b] - n[a]); }
+/** Who else keeps coming up as close to this person's lessons. */
+const beside = p => { const n = new Map(); p.L.forEach(c => like[c.id].forEach(d => behind(E[d.e]).forEach(q => q !== p && n.set(q, (n.get(q) || 0) + 1)))); return [...n].sort((a, b) => b[1] - a[1]).slice(0, 6).map(x => x[0]); };
 
 /* ---- which lessons search engines are asked to list ----
    Every lesson is printed whole on its episode's page, so a page of its own is a near copy of about a hundred words.
@@ -61,8 +69,10 @@ put('arguments', V.arguments({ args }), `${args.reduce((n, a) => n + a.items.len
 put('start', V.start({ text: D('text-fourteen') }), 'Short on time? These fourteen episodes cover the most ground for someone who does every job alone, with what each one is good for.', { ld: article('start'), crumb: [['start', 'Fourteen to start with']] });
 put('about', V.about({ meta, Q }), 'What every hat is, how AI read the transcripts and wrote the lessons, and how far to trust them.', { crumb: [['about', 'About']] });
 put('search', V.search({ meta }), 'Search 4,173 lessons.', { list: false }); put('kept', V.kept(), 'The lessons you kept.', { list: false });
-E.forEach((e, i) => put('e-' + e.s, V.episode({ e, E, L: by[i] || [], Q: citing(Q, (by[i] || []).map(c => c.id)) }), `${e.g}, ${e.w}. ${e.b}`, { ld: article('e-' + e.s, { citation: source([i]) }), crumb: [['episodes', 'Episodes'], ['e-' + e.s, e.g]] }));
-for (const j of JOBS) L[j.id].forEach((c, k) => { const X = L[j.id], near = by[c.e].filter(x => x !== c).sort((a, b) => b.s - a.s).slice(0, 4), like = [1, 2, 3].map(n => X[(k + n * 7) % X.length]).filter(x => x.e !== c.e), on = listed(c); put('l-' + c.id, V.one({ c, E, near, like, Q: citing(Q, [c.id]) }), `${c.i} From ${E[c.e].g} on Lenny’s Podcast.`, { list: on, ...(on ? { ld: article('l-' + c.id, { citation: source([c.e]) }), crumb: [[j.id, j.name], ['l-' + c.id, c.t]] } : {}) }); });
+E.forEach((e, i) => put('e-' + e.s, V.episode({ e, E, L: by[i] || [], Q: citing(Q, (by[i] || []).map(c => c.id)), who: behind(e) }), `${e.g}, ${e.w}. ${e.b}`, { ld: article('e-' + e.s, { citation: source([i]) }), crumb: [['episodes', 'Episodes'], ['e-' + e.s, e.g]] }));
+for (const c of all) { const j = JOB[c.j], run = by[c.e], at = run.indexOf(c), on = listed(c); put('l-' + c.id, V.one({ c, E, who: behind(E[c.e]), run: run.slice(Math.max(0, at - 3), at + 4), like: like[c.id], held: held[c.id], fought: fought[c.id], shows, Q: citing(Q, [c.id]) }), `${c.i} From ${E[c.e].g} on Lenny’s Podcast.`, { list: on, ...(on ? { ld: article('l-' + c.id, { citation: source([c.e]) }), crumb: [[j.id, j.name], ['l-' + c.id, c.t]] } : {}) }); }
+put('guests', V.guests({ P }), `${P.length} founders, product leaders and writers from Lenny’s Podcast, each with everything they taught in one place.`, { ld: shelf('guests', P.map(p => ['g-' + p.k, p.n])), crumb: [['guests', 'People']] });
+for (const p of P) { const ids = p.L.map(c => c.id), args_ = [...new Map(ids.flatMap(id => fought[id] || []).map(h => [h.r.b, h])).values()]; put('g-' + p.k, V.guest({ p, E, Q: citing(Q, ids), fought: args_, near: beside(p), shows }), `Everything ${p.n} taught on Lenny’s Podcast, ${p.L.length} lessons in plain words. ${p.n} is ${p.w}.`, { ld: article('g-' + p.k, { about: { '@type': 'Person', name: p.n }, citation: source(p.eps) }), crumb: [['guests', 'People'], ['g-' + p.k, p.n]] }); }
 put('404', V.lost(), 'That page isn’t here.', { list: false }); fs.copyFileSync(path.join(O, '404/index.html'), O + '404.html');
 
 /* ---- everything the pages load ---- */
