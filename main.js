@@ -1,8 +1,8 @@
 /* Turns addresses into pages, and puts life into them. */
-import { JOBS, JOB } from './topics.js?v=1a24bffd';
-import { ORDER } from './hats.js?v=1a24bffd';
-import { Stage, hat, strip, calm } from './stage.js?v=1a24bffd';
-import { V, cfg, citing, lesson, any, eplist, menu, qlist, icon, day, clock } from './views.js?v=1a24bffd';
+import { JOBS, JOB } from './topics.js?v=b9c9d1e1';
+import { ORDER } from './hats.js?v=b9c9d1e1';
+import { Stage, hat, strip, calm } from './stage.js?v=b9c9d1e1';
+import { V, cfg, citing, lesson, any, eplist, menu, qlist, icon, day, clock } from './views.js?v=b9c9d1e1';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = $('#page'), root = document.documentElement, base = root.dataset.base; // set in the finished site, absent in the preview
@@ -87,11 +87,11 @@ function rows(box, all, E, opt, say) {
   add(); if (!all.length && say) box.innerHTML = `<p class="none">${say}</p>`;
 }
 const words = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9$%]+/).filter(Boolean);
-const STOP = new Set('a an and are as at be but by can could do does for from get how i if im in is it its me my of on or our should so that the their them they this to up us was we what when where which who why will with would you your'.split(' '));
+const STOP = new Set('someone somebody nobody anyone anybody too going want need really just much a an and are as at be but by can could do does for from get how i if im in is it its me my of on or our should so that the their them they this to up us was we what when where which who why will with would you your'.split(' '));
 /** The words that matter in what was typed, cut back so that price also finds pricing. */
 const stems = s => { const w = words(s), k = w.filter(x => !STOP.has(x)); return (k.length ? k : w).map(x => x.length > 4 ? x.replace(/(ing|ers?|ed|es|s|e)$/, '') : x); };
 /** Everything that has all the words, or, when nothing does, what has most of them. */
-const best = (a, w, t) => { a.forEach(c => { c._n = w.filter(x => t(c).includes(' ' + x)).length; }); const all = a.filter(c => c._n === w.length); if (all.length > 5 || w.length < 3) return all; const top = Math.max(0, ...a.map(c => c._n)); return a.filter(c => c._n > 1 && c._n >= top - 1).sort((x, y) => y._n - x._n); };
+const best = (a, w, t) => { a.forEach(c => { c._n = w.filter(x => t(c).includes(' ' + x)).length; }); const all = a.filter(c => c._n === w.length); if (all.length > 5 || w.length < 2) return all; const top = Math.max(0, ...a.map(c => c._n)); return a.filter(c => c._n && c._n >= (w.length > 2 && top > 2 ? top - 1 : top)).sort((x, y) => y._n - x._n); };
 const text = (c, E) => c._ ||= ' ' + words([c.t, c.i, c.d, c.l, c.q, E[c.e].g, E[c.e].w, JOB[c.j].name].join(' ')).join(' ');
 const rank = (c, w) => { const t = ' ' + words(c.t).join(' '); return c._n * 6 + c.s + w.filter(x => t.includes(' ' + x)).length * 3; };
 
@@ -105,14 +105,15 @@ async function list() {
 let last = { q: '', j: '' };
 async function seek() {
   const q = $('#q'), say = $('#nq'), box = $('#found'), tries = $('#tries'), qs = $('#foundq'), Q = await ask(), all = []; let id, E, started;
-  const T = Q.map(x => ' ' + words([x.q, x.short, JOB[x.j].name].join(' ')).join(' ')), asked = new URLSearchParams(location.search).get('q'); q.value = asked ?? last.q; if (matchMedia('(hover:hover)').matches) q.focus();
+  const T = Q.map(x => ' ' + words([x.q, x.short, x.k, JOB[x.j].name].join(' ')).join(' ')), asked = new URLSearchParams(location.search).get('q'); q.value = asked ?? last.q; if (matchMedia('(hover:hover)').matches) q.focus();
   const TRY = ['pricing', 'cold email', 'naming', 'first customers', 'burnout', 'AI agents', 'saying no', 'interview', 'churn', 'landing page'];
   tries.innerHTML = '<p>People get stuck on</p>' + TRY.map(t => `<button>${t}</button>`).join('');
   tries.onclick = e => { if (e.target.tagName === 'BUTTON') { q.value = e.target.textContent; draw(); scrollTo(0, 0); } };
+  const asks = w => { const a = Q.map((x, i) => [x, w.filter(y => T[i].includes(' ' + y)).length + w.filter(y => (' ' + words(x.q).join(' ')).includes(' ' + y)).length / 9]).filter(x => !last.j || x[0].j === last.j), top = Math.max(0, ...a.map(x => x[1] | 0)); return !w.length ? a.map(x => x[0]) : top < w.length / 2 ? [] : a.filter(x => (x[1] | 0) === top && top).sort((m, n) => n[1] - m[1]).map(x => x[0]); };
   const draw = () => {
     last.q = q.value; const w = stems(q.value), idle = !w.length && !last.j; tries.hidden = !idle;
     $$('#jobs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.j === last.j));
-    const k = idle ? [] : best(Q.filter(x => !last.j || x.j === last.j), w, x => T[Q.indexOf(x)]).slice(0, 6); qs.hidden = !k.length; $('div', qs).innerHTML = qlist(k, { short: true });
+    const k = idle ? [] : asks(w).slice(0, 6); qs.hidden = !k.length; $('div', qs).innerHTML = qlist(k, { short: true });
     if (idle) { box.innerHTML = ''; say.textContent = '4,173 lessons to look through'; return; }
     if (!E) { say.textContent = 'Looking'; load(); return; }
     const a = best(all.filter(c => !last.j || c.j === last.j), w, c => text(c, E)).sort((m, n) => rank(n, w) - rank(m, w));
