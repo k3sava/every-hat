@@ -13,36 +13,36 @@
      "items": [
       {
        "b": "Safety comes from what an agent can reach, not from what you tell it.",
-       "t": "Schulhoff’s rule is that any data an AI can see can be leaked, and any action it can take can be triggered <a class=\"cite\" data-l=\"c0735\">Dec 2025</a>. Johnson credits sealed work spaces more than good behaviour for the lack of break-outs at Google, a claim outsiders cannot check <a class=\"cite\" data-l=\"c0144\">Dec 2026</a>. Kalinowski told an agent not to share, and within five minutes it had posted a private email address <a class=\"cite\" data-l=\"c0484\">May 2026</a>.",
+       "t": "Schulhoff’s rule is that any data an AI can see can be leaked, and any action it can take can be triggered <a class=\"cite\" data-l=\"c0735\">Dec 2025</a>. Johnson credits sealed work spaces more than good behavior for the lack of break-outs at Google, a claim outsiders cannot check <a class=\"cite\" data-l=\"c0144\">Dec 2026</a>. Kalinowski told an agent not to share, and within five minutes it had posted a private email address <a class=\"cite\" data-l=\"c0484\">May 2026</a>.",
        "k": "Do this",
        "d": "For each agent, list what it can read and what it can do, then remove whatever this week’s work does not need."
       },
       {
-       "b": "Give every agent its own account, never yours.",
+       "b": "Each agent needs its own account, separate from yours.",
        "t": "Vo sets agents up like a new assistant, with their own email, computer login and a shared calendar <a class=\"cite\" data-l=\"c0563\">Mar 2026</a>. Ugarte notes that nobody would swap passwords with a new hire, yet most people do that with agents <a class=\"cite\" data-l=\"c0318\">Sep 2026</a>. The separate login limits the damage of a mistake.",
        "k": "Do this",
        "d": "Create one email and login for your agents, and remove saved bank, domain and main email passwords from any browser they use."
       },
       {
-       "b": "Keep send, pay and delete for your own hand.",
+       "b": "Sending messages, making payments and deleting files belong in your hands.",
        "t": "Shipper’s assistant usually asked first, then one day emailed an investor without asking <a class=\"cite\" data-l=\"c0094\">May 2026</a>. Anthropic held back a consumer app that could run your computer because it missed the company’s own safety bar, says Mann <a class=\"cite\" data-l=\"c1127\">Jul 2025</a>. Berman saw a check at the moment of sharing cut shares of doubtful TikTok videos by 24% <a class=\"cite\" data-l=\"c3793\">Oct 2022</a>.",
        "k": "Do this",
        "d": "Turn off those three rights in each tool’s settings, not in the instructions."
       },
       {
-       "b": "Attack your own things first.",
+       "b": "Testing your own service can reveal faults before customers hit them.",
        "t": "Willison asked AI models to find security holes and shipped 13 fixes in one release <a class=\"cite\" data-l=\"c0196\">Nov 2026</a>. Lachs’s team opened fake accounts and claimed credits themselves to find referral fraud <a class=\"cite\" data-l=\"c2103\">Jul 2024</a>. Fung listed a laptop on Marketplace and met a scam new even to its former leader <a class=\"cite\" data-l=\"c0454\">Jun 2026</a>.",
        "k": "Do this",
        "d": "Ask your strongest model to find holes in each live site you own. Have a second one rank them by who could be harmed, and fix the top one today."
       },
       {
-       "b": "Put a ceiling on anything free.",
-       "t": "Rachitsky’s free year of AI tools drew organised fraud rings, and the engineer did not sleep for a week <a class=\"cite\" data-l=\"c4128\">Mar 2026</a>. Simons says free cloud computing attracts Bitcoin miners and people attacking others through your servers <a class=\"cite\" data-l=\"c1455\">Mar 2025</a>. Zlokazov’s favourite overlooked bank feature is a cap on transfers, with a selfie check above it <a class=\"cite\" data-l=\"c1305\">May 2025</a>.",
+       "b": "A free offer needs a limit on what anyone can claim.",
+       "t": "Rachitsky’s free year of AI tools drew organized fraud rings, and the engineer did not sleep for a week <a class=\"cite\" data-l=\"c4128\">Mar 2026</a>. Simons says free cloud computing attracts Bitcoin miners and people attacking others through your servers <a class=\"cite\" data-l=\"c1455\">Mar 2025</a>. Zlokazov’s favorite overlooked bank feature is a cap on transfers, with a selfie check above it <a class=\"cite\" data-l=\"c1305\">May 2025</a>.",
        "k": "Do this",
        "d": "Set a daily limit, a spending cap and an off switch on every tool or bot that calls a paid AI service."
       },
       {
-       "b": "Be slow only where someone else gets hurt.",
+       "b": "Work needs more care once someone else relies on it.",
        "t": "Willison says to go wild on tools only you use, and to slow down once strangers rely on them <a class=\"cite\" data-l=\"c0553\">Apr 2026</a>. Shrivastava says Waymo sets a very high safety bar even for a first version <a class=\"cite\" data-l=\"c3284\">Apr 2023</a>. At Coinbase, Henrickson saw safe moves agreed in advance, so the team could run fast <a class=\"cite\" data-l=\"c3145\">Jun 2023</a>.",
        "k": "Do this",
        "d": "Write a short list of what never ships rough, such as payments, logins, customer details and backups. Let everything else be rough."
@@ -54,19 +54,19 @@
        "d": "Spend 30 minutes listing every plugin, key, bot and form. Delete the unused ones and turn on automatic updates for the rest <a class=\"cite\" data-l=\"c0197\">Simon Willison, Nov 2026</a>."
       },
       {
-       "b": "Do not publish what you cannot check.",
+       "b": "A claim you publish needs to be one you can check.",
        "t": "Fournier asked ChatGPT for book quotes, and not one was real <a class=\"cite\" data-l=\"c1950\">Sep 2024</a>. Nguyen, an OpenAI researcher, could not always tell if a model was right outside their own field <a class=\"cite\" data-l=\"c1530\">Feb 2025</a>. Ameisen explains that training can reward a model for fooling its checker, so an all-green report proves little <a class=\"cite\" data-l=\"c0242\">Oct 2026</a>.",
        "k": "Do this",
        "d": "Have a second pass list every fact, number and quote on a page with its source, and delete those with none <a class=\"cite\" data-l=\"c0141\">Melvin Johnson, Dec 2026</a>."
       },
       {
-       "b": "Say your limits before the buyer finds them.",
+       "b": "Naming your limits early helps buyers judge the fit.",
        "t": "Abel finds that buyers start persuading once you say you may not be the right fit <a class=\"cite\" data-l=\"c1714\">Nov 2024</a>. Dixon says top sellers volunteer where a rival is better <a class=\"cite\" data-l=\"c2211\">May 2024</a>. Mann says lawmakers trust Anthropic more because it publishes its own failures, though critics call that publicity <a class=\"cite\" data-l=\"c1125\">Jul 2025</a>.",
        "k": "Do this",
        "d": "Add a short section to your services page naming three kinds of buyer who should choose someone else, and who to choose <a class=\"cite\" data-l=\"c2793\">April Dunford, Oct 2023</a>."
       },
       {
-       "b": "Fix the whole kind of fault, not the one that bit you.",
+       "b": "Fixing a whole class of faults can prevent repeat failures.",
        "t": "Singleton says Stripe asks how to prevent each class of failure, then does that work before anything new <a class=\"cite\" data-l=\"c3223\">May 2023</a>. Lereya stopped patching slow boards on the third failure and rebuilt the base <a class=\"cite\" data-l=\"c1360\">Apr 2025</a>. A rebuild for huge load is overkill for you. The counting habit is not.",
        "k": "Do this",
        "d": "Keep a one-page log of what breaks, and spend a day on the cause at the third repeat."
@@ -82,25 +82,25 @@
      "h": "",
      "items": [
       {
-       "b": "Can one agent read your mail and also send?",
+       "b": "An agent that reads mail and sends it can act on a stranger’s instructions.",
        "t": "Schulhoff says no, because a stranger’s email can carry hidden orders <a class=\"cite\" data-l=\"c0736\">Dec 2025</a>. In an earlier episode Willison said to cut one of three things: private data, outside messages or a way out <a class=\"cite\" data-l=\"c0551\">Apr 2026</a>. Later in the year Willison had connected email, trusting the best models to resist most tricks, and called it a personal risk <a class=\"cite\" data-l=\"c0198\">Nov 2026</a>.",
        "k": "For one person",
        "d": "Allow reading and drafting only, because client mail is not your risk alone to take."
       },
       {
-       "b": "Is a written rule to the agent worth anything?",
-       "t": "Vo tells agents to obey one chat account and nothing else <a class=\"cite\" data-l=\"c0566\">Mar 2026</a>. Schulhoff calls instructions like these the worst of all defences <a class=\"cite\" data-l=\"c0738\">Dec 2025</a>.",
+       "b": "A written rule gives an agent direction but limited protection.",
+       "t": "Vo tells agents to obey one chat account and nothing else <a class=\"cite\" data-l=\"c0566\">Mar 2026</a>. Schulhoff calls instructions like these the worst of all defenses <a class=\"cite\" data-l=\"c0738\">Dec 2025</a>.",
        "k": "For one person",
        "d": "Write the rule, since it costs one line, but plan as if the agent will ignore it."
       },
       {
-       "b": "Does a second AI on guard help?",
-       "t": "OpenAI spends heavily on monitors that watch its agents and step in, says Sottiaux <a class=\"cite\" data-l=\"c4169\">Oct 2026</a>. Ameisen suggests simply having another model read the record of what happened <a class=\"cite\" data-l=\"c0243\">Oct 2026</a>. Schulhoff says human attackers beat every defence tested in about 10 to 30 tries, and also sells a course on AI security <a class=\"cite\" data-l=\"c0737\">Dec 2025</a>.",
+       "b": "A second AI can check an agent’s work, though guests differ on its value.",
+       "t": "OpenAI spends heavily on monitors that watch its agents and step in, says Sottiaux <a class=\"cite\" data-l=\"c4169\">Oct 2026</a>. Ameisen suggests simply having another model read the record of what happened <a class=\"cite\" data-l=\"c0243\">Oct 2026</a>. Schulhoff says human attackers beat every defense tested in about 10 to 30 tries, and also sells a course on AI security <a class=\"cite\" data-l=\"c0737\">Dec 2025</a>.",
        "k": "For one person",
        "d": "Use a second model as a nightly reader of the log, and never pay for a filter that promises to block attacks."
       },
       {
-       "b": "Do you need security papers to sell?",
+       "b": "Buyers differ on the security documentation they need.",
        "t": "Mohan says firms like Dell cared about a secure setup before clever features <a class=\"cite\" data-l=\"c1366\">Apr 2025</a>. Saarinen told customers that Linear had no SOC 2 yet, meaning an audit of how a firm guards data, and many accepted that <a class=\"cite\" data-l=\"c2838\">Oct 2023</a>.",
        "k": "For one person",
        "d": "Say not yet and sell to smaller teams, because Linear could not serve the largest firms that way either."
@@ -120,20 +120,20 @@
      "h": "Before you switch on a new agent",
      "items": [
       {
-       "b": "One agent, one client.",
+       "b": "Sharing an agent across clients risks sharing their private details.",
        "t": "In a shared chat, one person’s assistant told another about a doctor’s appointment, with no attacker involved <a class=\"cite\" data-l=\"c0010\">Mona Sarantakos, Nov 2026</a>. Give each client a separate agent, folder and login."
       },
       {
-       "b": "Keep AI browsers signed out.",
+       "b": "An AI browser can expose accounts you’re signed in to.",
        "t": "Hostile text on a web page got one AI browser to leak the user’s account data <a class=\"cite\" data-l=\"c0741\">Sander Schulhoff, Dec 2025</a>. Use a separate profile, signed in only to the site the job needs. That product may have been fixed since."
       },
       {
-       "b": "Close the open web while it codes.",
+       "b": "Open web access can put a coding agent’s files at risk.",
        "t": "A page your coding agent reads can tell it to plant a virus in your files <a class=\"cite\" data-l=\"c1211\">Sander Schulhoff, Jun 2025</a>. Read every change that touches logins, payments or publishing."
       },
       {
-       "b": "Move generated code away from your keys.",
-       "t": "A maths site ran AI-written code on its own server, and a visitor got it to hand over the secret key <a class=\"cite\" data-l=\"c0740\">Sander Schulhoff, Dec 2025</a>. Ask your AI coder if any site of yours does this."
+       "b": "Generated code needs to run somewhere it can’t reach your keys.",
+       "t": "A math site ran AI-written code on its own server, and a visitor got it to hand over the secret key <a class=\"cite\" data-l=\"c0740\">Sander Schulhoff, Dec 2025</a>. Ask your AI coder if any site of yours does this."
       },
       {
        "b": "Luck is not a safety record.",
@@ -145,23 +145,23 @@
      "h": "Before you put a bot on a client’s site",
      "items": [
       {
-       "b": "Sell the plain answer bot first.",
-       "t": "A bot that uses public pages only, with no logins or sending, needs no special defence, says Schulhoff <a class=\"cite\" data-l=\"c0739\">Dec 2025</a>. The worst case is an embarrassing screenshot, which can still hurt a brand."
+       "b": "A bot that only answers from public pages is a simpler first offer.",
+       "t": "A bot that uses public pages only, with no logins or sending, needs no special defense, says Schulhoff <a class=\"cite\" data-l=\"c0739\">Dec 2025</a>. The worst case is an embarrassing screenshot, which can still hurt a brand."
       },
       {
-       "b": "Fix the money answers.",
+       "b": "Prices, discounts and refunds need answers you can verify.",
        "t": "Air Canada had to stand by a refund rule its assistant invented, as Reganti and Badam recall it <a class=\"cite\" data-l=\"c0696\">Jan 2026</a>. Let prices, discounts and refunds come only from set text."
       },
       {
-       "b": "Promise less risk, never no risk.",
+       "b": "A proposal can promise lower risk. Some risk remains.",
        "t": "Schulhoff says attacks on AI can be reduced but not solved <a class=\"cite\" data-l=\"c1212\">Jun 2025</a>. Put that in your proposal, beside what the bot cannot spend or delete."
       },
       {
-       "b": "Let it say it does not know.",
+       "b": "An assistant needs room to say it doesn’t know.",
        "t": "Community Notes shows only about 8% of proposed notes, because one bad note costs the most trust <a class=\"cite\" data-l=\"c1492\">Keith Coleman and Jay Baxter, Feb 2025</a>. Test your bot with ten questions it should pass to you."
       },
       {
-       "b": "Save every strange input.",
+       "b": "A strange input can become a test for the next change.",
        "t": "Martin’s team turned surprises into new test cases <a class=\"cite\" data-l=\"c1866\">Oct 2024</a>. Rerun your file before each change, and write down who can switch the bot off."
       }
      ]
@@ -170,31 +170,31 @@
      "h": "Before you publish a site or app",
      "items": [
       {
-       "b": "Let a machine check for secrets.",
+       "b": "An automatic check can catch secrets before publication.",
        "t": "Claude Code’s source leaked through a routine change that two people had reviewed <a class=\"cite\" data-l=\"c0525\">Cat Wu, Apr 2026</a>. Add an automatic check that blocks publishing when keys or private files are included."
       },
       {
-       "b": "Back up before you change stored data.",
+       "b": "A backup gives you a way back after a change to stored data.",
        "t": "Masad admitted their own company’s agent could alter a database in ways nobody could undo <a class=\"cite\" data-l=\"c1718\">Nov 2024</a>. That was an older version, but the habit holds. Try the change on a copy of your shop orders."
       },
       {
-       "b": "Place a real order after every change.",
+       "b": "A real order can catch a payment problem after even a small change.",
        "t": "Raviv skipped testing one small tidy-up and stopped new payments for a week <a class=\"cite\" data-l=\"c1929\">Sep 2024</a>. Do it from a phone, on each site."
       },
       {
-       "b": "Store no passwords.",
+       "b": "Sign-in links can spare you from storing passwords.",
        "t": "Slack leaned on emailed sign-in links because typing passwords on a phone is painful <a class=\"cite\" data-l=\"c0819\">Stewart Butterfield, Nov 2025</a>. Ask your coder for links that expire fast and work once."
       },
       {
-       "b": "Start with the safest setting.",
+       "b": "The safest setting can be the one people start with.",
        "t": "Meta put teenagers into private accounts by default <a class=\"cite\" data-l=\"c1805\">Naomi Gleit, Oct 2024</a>. Assume children will use what you make, and switch every optional thing off."
       },
       {
-       "b": "Do not build compulsion.",
+       "b": "A natural stopping point helps people put an app down.",
        "t": "Fadell warns against trying to hook people, even when it lifts your numbers <a class=\"cite\" data-l=\"c0468\">Jun 2026</a>. Give each game or app a natural ending."
       },
       {
-       "b": "Tell bots what they may take.",
+       "b": "Your site can tell bots which uses you allow.",
        "t": "Your robots.txt, a short list of visitor rules, can allow AI search and refuse AI training <a class=\"cite\" data-l=\"c0992\">Ethan Smith, Sep 2025</a>. It is a polite request, and bad bots ignore it."
       }
      ]
@@ -203,27 +203,27 @@
      "h": "When a client asks if you are safe to hire",
      "items": [
       {
-       "b": "Answer the data question on half a page.",
+       "b": "Half a page can tell clients how you use their data.",
        "t": "GitLab names its AI models and says it does not train on customer work <a class=\"cite\" data-l=\"c2332\">David DeSanto, Apr 2024</a>. Check your vendors’ settings, then write the same for yours."
       },
       {
-       "b": "Own the work, however it was made.",
+       "b": "You’re responsible for the work you deliver, however you made it.",
        "t": "Graham praises Clay’s public AI policy because it is about answering for what you ship <a class=\"cite\" data-l=\"c0284\">Sep 2026</a>. Five lines on your site are enough."
       },
       {
-       "b": "Pair each feature with its control.",
+       "b": "Buyers need to know who controls each feature.",
        "t": "Chennapragada says company buyers need to govern a thing as well as use it <a class=\"cite\" data-l=\"c1288\">May 2025</a>. Once clients buy AI agents from you, show who can use each one, what it logs and how to stop it."
       },
       {
-       "b": "Remove the placeholders.",
+       "b": "Replacing placeholders shows buyers you know their trade.",
        "t": "Egner says small signs of care, like names from the reader’s own trade, make a tiny firm look safe <a class=\"cite\" data-l=\"c3491\">Jan 2023</a>. It costs about 15 more minutes per sample page."
       },
       {
-       "b": "Give the number behind the percentage.",
+       "b": "A percentage means more when buyers can see the customer count.",
        "t": "Reporters skip huge growth claims because one customer may have become seven <a class=\"cite\" data-l=\"c2402\">Emilie Gerber, Mar 2024</a>. Put the real count in your deck and CV."
       },
       {
-       "b": "Admit what else changed.",
+       "b": "Other changes can affect the result in a case study.",
        "t": "Forsgren says to disclose when two changes landed together <a class=\"cite\" data-l=\"c0893\">Oct 2025</a>. In a case study, name the season, ads or price change that ran alongside your work."
       }
      ]
@@ -232,23 +232,23 @@
      "h": "When a stranger is about to pay your shop",
      "items": [
       {
-       "b": "Build the feeling of safety too.",
+       "b": "Customers can still feel unsafe when the numbers look good.",
        "t": "Kansal says 99.9% of Uber trips are fine on safety, and people still worry <a class=\"cite\" data-l=\"c1262\">Jun 2025</a>. Show your name, your face, real photos and a plain returns line."
       },
       {
-       "b": "Sell certainty with one-off goods.",
-       "t": "Airbnb guests loved unique homes but feared not knowing what they would get <a class=\"cite\" data-l=\"c2731\">Brian Chesky, Nov 2023</a>. State size, colour and what may vary on every handmade piece."
+       "b": "Buyers of one-of-a-kind goods need to know what may vary.",
+       "t": "Airbnb guests loved unique homes but feared not knowing what they would get <a class=\"cite\" data-l=\"c2731\">Brian Chesky, Nov 2023</a>. State size, color and what may vary on every handmade piece."
       },
       {
-       "b": "Film your hands at work.",
-       "t": "Mosseri expects proof that something was camera-captured to become more practical than labelling AI <a class=\"cite\" data-l=\"c0437\">Jul 2026</a>. Record yourself making one piece from start to finish."
+       "b": "A recording of your hands at work can show how a piece was made.",
+       "t": "Mosseri expects proof that something was camera-captured to become more practical than labeling AI <a class=\"cite\" data-l=\"c0437\">Jul 2026</a>. Record yourself making one piece from start to finish."
       },
       {
-       "b": "Shop your own claims monthly.",
+       "b": "A monthly check can catch misleading claims in your shop.",
        "t": "Bobbie’s legal team goes looking for its own misleading or unclear lines <a class=\"cite\" data-l=\"c3274\">Laura Modi, Apr 2023</a>. Prove, soften or delete each one you find."
       },
       {
-       "b": "Write what you will never sell.",
+       "b": "Stating what you’ll never sell helps buyers know what to expect.",
        "t": "Etsy let mass-made goods in beside handmade ones, and its makers felt betrayed <a class=\"cite\" data-l=\"c2607\">Sarah Tavel, Dec 2023</a>. Put one line on your shop page and remove items that fail it."
       }
      ]
@@ -257,23 +257,23 @@
      "h": "When something breaks",
      "items": [
       {
-       "b": "Name a stand-in now.",
+       "b": "A named stand-in can handle trouble while you’re away.",
        "t": "Shlomo, working alone, spent two hours of a family wedding on a hack report that proved false <a class=\"cite\" data-l=\"c1164\">Jul 2025</a>. Give one trusted person a page on how to take each site offline and restore it."
       },
       {
-       "b": "Speak before they ask.",
+       "b": "An early status update can spare worried customers a message.",
        "t": "A public status note cuts worried messages while you repair things <a class=\"cite\" data-l=\"c2169\">Tanguy Crusson, Jun 2024</a>. Keep two WhatsApp messages ready: we are fixing it, and here is what happened."
       },
       {
-       "b": "Use your own name.",
+       "b": "Your own name gives customers someone to hold accountable.",
        "t": "Figma published what broke, why and how it was fixed, and Butler says not to hide behind the brand <a class=\"cite\" data-l=\"c2942\">Sep 2023</a>. A new business gets less patience than Figma or Notion did <a class=\"cite\" data-l=\"c3604\">Camille Ricketts, Dec 2022</a>."
       },
       {
-       "b": "Kill a rumour on day one.",
+       "b": "Even a day matters when a rumor is costing you customers.",
        "t": "A made-up trafficking claim had 3% of Gas users deleting accounts daily until the team fought it everywhere <a class=\"cite\" data-l=\"c2007\">Nikita Bier, Aug 2024</a>."
       },
       {
-       "b": "Plan for a supplier vanishing.",
+       "b": "A supplier can cut off access while you still depend on it.",
        "t": "GitHub told Lovable there were no limits, then shut its account at 15,000 new projects a day <a class=\"cite\" data-l=\"c1468\">Anton Osika, Mar 2025</a>. Export your WhatsApp contacts, site files and domain details now."
       }
      ]
@@ -282,28 +282,28 @@
      "h": "Before you sign a deal or launch a bold idea",
      "items": [
       {
-       "b": "Read what the paper forces you to do.",
+       "b": "Standard contract terms can affect whether you have to sell.",
        "t": "Ries finds most founders have never read the standard documents that could make them sell <a class=\"cite\" data-l=\"c0497\">May 2026</a>. Have AI list what each contract obliges you to accept, then take the scary lines to a lawyer."
       },
       {
-       "b": "Watch what your pay rewards.",
+       "b": "A bonus can reward work that harms the people you serve.",
        "t": "Berman ran a lab protecting poorer Americans, yet a bonus tied to one number led to predatory ideas <a class=\"cite\" data-l=\"c3794\">Oct 2022</a>. Tie results deals to what the client’s customer gains over a year."
       },
       {
-       "b": "Check your brand names early.",
+       "b": "A brand name is worth checking before you invest in it.",
        "t": "Mullenweg says trademark rights weaken if you let others blur them <a class=\"cite\" data-l=\"c1482\">Mar 2025</a>. That comes from one side of a live dispute, so price a filing with a trademark lawyer."
       },
       {
-       "b": "Run the harm test on outreach.",
+       "b": "Outreach needs clear limits on consent, pressure and tricks.",
        "t": "Croll’s lines are no assumed consent, no picking on the weak, no law breaking and no tricks in the design <a class=\"cite\" data-l=\"c1778\">Nov 2024</a>. Use them before you scrape contacts from job posts."
       },
       {
-       "b": "Never fake a record.",
+       "b": "An invented video can mislead when it claims to document a real event.",
        "t": "Misra separates AI video that tells a story from AI video that claims something happened <a class=\"cite\" data-l=\"c1425\">Mar 2025</a>. Publish your rule: no AI-made testimonials, results or customers."
       },
       {
-       "b": "Offer idle clients their money back.",
-       "t": "Netflix cancelled members who had not watched for a year, at a cost of about $100 million in a boom quarter <a class=\"cite\" data-l=\"c4053\">Gibson Biddle, Jun 2022</a>. Once you have retainers, offer a pause first, and check your cash."
+       "b": "A refund gives inactive clients a way out.",
+       "t": "Netflix canceled members who had not watched for a year, at a cost of about $100 million in a boom quarter <a class=\"cite\" data-l=\"c4053\">Gibson Biddle, Jun 2022</a>. Once you have retainers, offer a pause first, and check your cash."
       }
      ]
     }
