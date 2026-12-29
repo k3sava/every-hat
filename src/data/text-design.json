@@ -1,7 +1,7 @@
 {
  "lede": [
   {
-   "t": "Building is now the cheap part, so your real job is choosing. Say what a thing is for and how it should feel, then make several different versions and finish only one. Cut everything that competes with the main action, watch strangers use it, and set a date to stop. Taste improves when you write your guesses down and check them."
+   "t": "Choose the action your visitor needs to take. Try several designs and finish one. Watch strangers use it. Set a date to stop."
   }
  ],
  "parts": [
@@ -12,64 +12,64 @@
      "h": "",
      "items": [
       {
-       "b": "Decide what a thing is for before you open a tool.",
-       "t": "Sherif Mansour watched Atlassian squads turn into AI builders, then drift back within a month, because speed had never held them back <a class=\"cite\" data-l=\"c0204\">Nov 2026</a>. Andrew Ambrosino agrees the scarce work is deciding what should exist <a class=\"cite\" data-l=\"c0060\">Jun 2026</a>. Roman Ugarte’s team asks what the launch post would say before building <a class=\"cite\" data-l=\"c0311\">Sep 2026</a>. Mansour adds that brand new projects are looser: there, everyone should do everything.",
+       "b": "Define the purpose.",
+       "t": "Sherif Mansour saw Atlassian teams revert within a month. Building speed hadn’t been the problem <a class=\"cite\" data-l=\"c0204\">Nov 2026</a>. Andrew Ambrosino prioritises choosing what to build <a class=\"cite\" data-l=\"c0060\">Jun 2026</a>. Roman Ugarte’s team starts with the launch post <a class=\"cite\" data-l=\"c0311\">Sep 2026</a>. Mansour allows more freedom on new projects.",
        "k": "Do this",
-       "d": "Write a two-line launch post for each item on this month’s list, and drop the dull ones."
+       "d": "Write a two-line launch post for each idea. Drop the dull ones."
       },
       {
-       "b": "Make versions that really differ, then choose.",
-       "t": "Simon Willison builds three, because first ideas are nearly always wrong <a class=\"cite\" data-l=\"c0554\">Apr 2026</a>. Teresa Torres compares three answers to one problem, but only for work that sets you apart <a class=\"cite\" data-l=\"c4022\">Jun 2022</a>. Ryan Singer makes the second idea drop the main feature of the first <a class=\"cite\" data-l=\"c1411\">Mar 2025</a>.",
+       "b": "Compare different approaches.",
+       "t": "Simon Willison builds three alternatives <a class=\"cite\" data-l=\"c0554\">Apr 2026</a>. Teresa Torres compares three answers to one problem for distinctive work <a class=\"cite\" data-l=\"c4022\">Jun 2022</a>. Ryan Singer removes the first idea’s main feature in the second <a class=\"cite\" data-l=\"c1411\">Mar 2025</a>.",
        "k": "Do this",
-       "d": "Ask for three approaches to the next page, not three colours, and watch one real person use each."
+       "d": "Test three page designs with one person each."
       },
       {
-       "b": "Remove good things so the best thing grows.",
-       "t": "Each time Scott Belsky’s team cut a feature from Behance, more people published projects <a class=\"cite\" data-l=\"c3185\">May 2023</a>. Dylan Field saw many right small choices at Figma add up to a whole that no longer worked <a class=\"cite\" data-l=\"c2136\">Jun 2024</a>. In its early years HubSpot took one control out for each one added, says Dharmesh Shah <a class=\"cite\" data-l=\"c2361\">Apr 2024</a>.",
+       "b": "Remove competing actions.",
+       "t": "Scott Belsky saw publishing rise with each Behance feature cut <a class=\"cite\" data-l=\"c3185\">May 2023</a>. Dylan Field saw individually sound choices weaken Figma’s overall design <a class=\"cite\" data-l=\"c2136\">Jun 2024</a>. HubSpot removed one control per one added, says Dharmesh Shah <a class=\"cite\" data-l=\"c2361\">Apr 2024</a>.",
        "k": "Do this",
-       "d": "Pick the one action that matters on each site and remove one button that competes with it this week."
+       "d": "Choose one main action. Remove one competing button."
       },
       {
-       "b": "Cut the number of parts, never the finish.",
-       "t": "Dmitry Zlokazov says a scrappy flop teaches nothing, because you cannot tell a wrong idea from a bad product <a class=\"cite\" data-l=\"c1297\">May 2025</a>. Jiaona Zhang prefers five polished features to 15 clunky ones <a class=\"cite\" data-l=\"c3086\">Jul 2023</a>. Caitlin Kalinowski gives the most rounds to the part people touch most <a class=\"cite\" data-l=\"c0483\">May 2026</a>.",
+       "b": "Polish fewer features.",
+       "t": "Dmitry Zlokazov warns poor execution can hide a good idea <a class=\"cite\" data-l=\"c1297\">May 2025</a>. Jiaona Zhang prefers five polished features to 15 clunky ones <a class=\"cite\" data-l=\"c3086\">Jul 2023</a>. Caitlin Kalinowski refines the most-used part <a class=\"cite\" data-l=\"c0483\">May 2026</a>.",
        "k": "Do this",
-       "d": "Build the next small product with one main action, do ten rounds on its speed, look and wording, and list every other feature for later."
+       "d": "Give one action ten rounds of work on speed, appearance and wording."
       },
       {
-       "b": "Turn your taste into examples and checks.",
-       "t": "Melvin Johnson says a feeling helps only once you can score it <a class=\"cite\" data-l=\"c0136\">Dec 2026</a>. Varun Parmar’s team at Miro found that sorting work into great and not great taught quality better than long documents <a class=\"cite\" data-l=\"c3250\">Apr 2023</a>. Molly Graham would not hand AI any job where you cannot define good <a class=\"cite\" data-l=\"c0275\">Sep 2026</a>.",
+       "b": "Define good work.",
+       "t": "Melvin Johnson scores the feeling <a class=\"cite\" data-l=\"c0136\">Dec 2026</a>. Varun Parmar’s Miro team taught quality by sorting examples <a class=\"cite\" data-l=\"c3250\">Apr 2023</a>. Molly Graham delegates to AI only with clear standards <a class=\"cite\" data-l=\"c0275\">Sep 2026</a>.",
        "k": "Do this",
-       "d": "Sort your last 20 pieces of work into those two piles. Write ten yes or no questions that separate them, and make all AI work pass."
+       "d": "Sort 20 pieces into two piles. Write ten yes or no checks."
       },
       {
-       "b": "Pick the feeling first and the details will agree.",
-       "t": "WhatsApp chose the feeling of talking face to face, and Ami Vora says typing signs and calls you can join followed from that <a class=\"cite\" data-l=\"c2156\">Jun 2024</a>. Bob Baxley warns that every screen creates an emotion whether you chose it or not <a class=\"cite\" data-l=\"c1232\">Jun 2025</a>. Josh Miller tests by asking people only how it felt <a class=\"cite\" data-l=\"c3343\">Mar 2023</a>.",
+       "b": "Choose the feeling.",
+       "t": "Ami Vora traces WhatsApp’s typing indicators and joinable calls to face-to-face conversation <a class=\"cite\" data-l=\"c2156\">Jun 2024</a>. Bob Baxley sees emotion in every screen <a class=\"cite\" data-l=\"c1232\">Jun 2025</a>. Josh Miller asks users how it felt <a class=\"cite\" data-l=\"c3343\">Mar 2023</a>.",
        "k": "Do this",
-       "d": "Put one feeling word at the top of the next brief, and keep changing the work until three strangers say that word back."
+       "d": "Name one feeling. Test until three strangers name it too."
       },
       {
-       "b": "Watch strangers, because you are not the user.",
-       "t": "Guillermo Rauch counts the hours spent watching people use things and says makers overrate their own work <a class=\"cite\" data-l=\"c1375\">Apr 2025</a>. Sorting promotions out of the inbox sounded stupid to Itamar Gilad’s tidy colleagues, yet about 85 to 88% of people loved it <a class=\"cite\" data-l=\"c2894\">Sep 2023</a>. Jeff Weinstein’s groups at Stripe pretend they have never worked there, and may not fix anything until the end <a class=\"cite\" data-l=\"c2121\">Jul 2024</a>.",
+       "b": "Watch strangers order.",
+       "t": "Guillermo Rauch tracks observation hours because makers overrate their work <a class=\"cite\" data-l=\"c1375\">Apr 2025</a>. About 85 to 88% liked separating promotions from their inbox despite Itamar Gilad’s colleagues’ doubts <a class=\"cite\" data-l=\"c2894\">Sep 2023</a>. Jeff Weinstein’s Stripe teams act like newcomers before fixing anything <a class=\"cite\" data-l=\"c2121\">Jul 2024</a>.",
        "k": "Do this",
-       "d": "Watch three people order from your site this week, say nothing, and note where each one first hesitates."
+       "d": "Watch three orders silently. Note where each one first hesitates."
       },
       {
-       "b": "Expect most of your ideas to do nothing.",
-       "t": "Ronny Kohavi reports failure rates of about 66% at Microsoft, 85% at Bing and 92% in Airbnb search <a class=\"cite\" data-l=\"c3033\">Jul 2023</a>. Marty Cagan puts useful roadmap ideas at only about 20%, without giving a source <a class=\"cite\" data-l=\"c3886\">Aug 2022</a>. A rough new site may do better than those heavily tuned products.",
+       "b": "Start small.",
+       "t": "Ronny Kohavi reports about 66% failure at Microsoft, 85% at Bing and 92% in Airbnb search <a class=\"cite\" data-l=\"c3033\">Jul 2023</a>. Marty Cagan estimates about 20% of roadmap ideas work, without citing a source <a class=\"cite\" data-l=\"c3886\">Aug 2022</a>.",
        "k": "Do this",
-       "d": "Before each build, ask what the half-day version is, and make only that first."
+       "d": "Build the half-day version first."
       },
       {
-       "b": "Write the stopping sign before you start.",
-       "t": "Annie Duke says a list of early warnings works only with an action attached to each <a class=\"cite\" data-l=\"c2267\">May 2024</a>. Shaun Clowes kept a tool alive for two years after it was plainly failing at six months <a class=\"cite\" data-l=\"c1637\">Dec 2024</a>. When Tobi Lütke doubts a project, they raise it at once <a class=\"cite\" data-l=\"c1536\">Feb 2025</a>.",
+       "b": "Decide when to stop.",
+       "t": "Annie Duke pairs warnings with actions <a class=\"cite\" data-l=\"c2267\">May 2024</a>. Shaun Clowes kept a tool for two years despite failure at six months <a class=\"cite\" data-l=\"c1637\">Dec 2024</a>. Tobi Lütke raises doubts immediately <a class=\"cite\" data-l=\"c1536\">Feb 2025</a>.",
        "k": "Do this",
-       "d": "Give every live project three signs of failure, a check date and an action. Send the list to someone who will hold you to it."
+       "d": "Write three warning signs, a review date and an action for each."
       },
       {
-       "b": "Bring the odd part yourself, because AI gives you the average.",
-       "t": "Alex Komoroske defines taste as the gap between your work and what AI would write from the same prompt <a class=\"cite\" data-l=\"c1890\">Oct 2024</a>. Ambrosino says following known patterns is good in code but makes design look like everyone else <a class=\"cite\" data-l=\"c0065\">Jun 2026</a>. Rauch saw one exact word, turbulence, unlock an effect that had seemed impossible <a class=\"cite\" data-l=\"c1372\">Apr 2025</a>.",
+       "b": "Bring your own sketch.",
+       "t": "Alex Komoroske sees taste in how your work differs from AI’s <a class=\"cite\" data-l=\"c1890\">Oct 2024</a>. Ambrosino warns familiar patterns make designs look alike <a class=\"cite\" data-l=\"c0065\">Jun 2026</a>. Rauch got an effect by specifying one word, turbulence <a class=\"cite\" data-l=\"c1372\">Apr 2025</a>.",
        "k": "Do this",
-       "d": "Start the next project from something you made by hand, such as a sketch, photo or recording, name three common looks in the prompt, and forbid them."
+       "d": "Start with a sketch, photo or recording. Rule out three familiar looks."
       }
      ]
     }
@@ -82,28 +82,28 @@
      "h": "",
      "items": [
       {
-       "b": "Draw first or build first?",
-       "t": "Bob Baxley would wait as long as possible before the first picture, though they have barely used AI prototyping tools <a class=\"cite\" data-l=\"c1225\">Jun 2025</a>. Jenny Wen sketches 8 to 10 directions before coding <a class=\"cite\" data-l=\"c0586\">Mar 2026</a>. Noah Weiss skips flat mock-ups because feel only shows in use <a class=\"cite\" data-l=\"c3053\">Jul 2023</a>.",
+       "b": "Sketch or build?",
+       "t": "Bob Baxley delays drawing but has little AI prototyping experience <a class=\"cite\" data-l=\"c1225\">Jun 2025</a>. Jenny Wen sketches 8 to 10 directions <a class=\"cite\" data-l=\"c0586\">Mar 2026</a>. Noah Weiss builds to test how something feels <a class=\"cite\" data-l=\"c3053\">Jul 2023</a>.",
        "k": "For one person",
-       "d": "Spend one hour on eight rough boxes, then build two, because AI polishes whichever idea it sees first."
+       "d": "Spend one hour sketching eight options. Build two."
       },
       {
-       "b": "Numbers or gut?",
-       "t": "Itamar Gilad gives your own certainty 0.01 out of 10 as evidence <a class=\"cite\" data-l=\"c2892\">Sep 2023</a>. Tony Fadell says a truly new thing has nothing to measure against, so someone must choose and own it <a class=\"cite\" data-l=\"c0460\">Jun 2026</a>. Ravi Mehta says split tests on tiny numbers mislead <a class=\"cite\" data-l=\"c3513\">Jan 2023</a>.",
+       "b": "How much evidence?",
+       "t": "Itamar Gilad scores personal certainty 0.01 out of 10 <a class=\"cite\" data-l=\"c2892\">Sep 2023</a>. Tony Fadell trusts judgement on new ideas <a class=\"cite\" data-l=\"c0460\">Jun 2026</a>. Ravi Mehta distrusts small split tests <a class=\"cite\" data-l=\"c3513\">Jan 2023</a>.",
        "k": "For one person",
-       "d": "Choose on conviction and write what would prove you wrong, because your sites have too few visitors for clean tests."
+       "d": "With few visitors, record your choice and what would change it."
       },
       {
        "b": "Decide now or wait?",
-       "t": "Austin Hay holds back until the day a decision is due <a class=\"cite\" data-l=\"c2997\">Aug 2023</a>. Brian Halligan calls keeping options open a massive tax at today’s speed <a class=\"cite\" data-l=\"c0621\">Feb 2026</a>. Anneka Gupta commits at 70% sure, except on steps you cannot undo <a class=\"cite\" data-l=\"c1829\">Oct 2024</a>.",
+       "t": "Austin Hay waits until the deadline <a class=\"cite\" data-l=\"c2997\">Aug 2023</a>. Brian Halligan sees delay as costly <a class=\"cite\" data-l=\"c0621\">Feb 2026</a>. Anneka Gupta acts at 70% certainty on reversible decisions <a class=\"cite\" data-l=\"c1829\">Oct 2024</a>.",
        "k": "For one person",
-       "d": "Sort by whether it can be undone, as Brandon Chu does <a class=\"cite\" data-l=\"c4032\">Jun 2022</a>, because most of your choices can be."
+       "d": "Brandon Chu asks whether you can undo the decision <a class=\"cite\" data-l=\"c4032\">Jun 2022</a>."
       },
       {
-       "b": "Will taste stay a human edge?",
-       "t": "Tara Seshan thinks choosing a direction because you want it stays with people <a class=\"cite\" data-l=\"c0347\">Aug 2026</a>. Max Schoening doubts taste is safe, since practising it looks like how AI models are trained <a class=\"cite\" data-l=\"c4137\">May 2026</a>. Ambrosino predicts models will get pretty good at design <a class=\"cite\" data-l=\"c0065\">Jun 2026</a>.",
+       "b": "Will human taste endure?",
+       "t": "Tara Seshan sees choosing a direction as human <a class=\"cite\" data-l=\"c0347\">Aug 2026</a>. Max Schoening compares developing taste to training AI <a class=\"cite\" data-l=\"c4137\">May 2026</a>. Ambrosino expects capable design models <a class=\"cite\" data-l=\"c0065\">Jun 2026</a>.",
        "k": "For one person",
-       "d": "Sell your point of view and your choices, because polish alone is the part most likely to get cheap."
+       "d": "Show clients the choices behind the finished work."
       }
      ]
     }
@@ -120,28 +120,28 @@
      "h": "Before you start something new",
      "items": [
       {
-       "b": "Start from a hurt, not from your ingredients.",
-       "t": "Combining two things because you have them is cooking from the pantry, says Ian McAllister <a class=\"cite\" data-l=\"c3650\">Nov 2022</a>. Use this for paid tools; for side projects made for fun, playing with ingredients is the point."
+       "b": "Start with a problem.",
+       "t": "Ian McAllister compares combining two available tools to cooking from the pantry <a class=\"cite\" data-l=\"c3650\">Nov 2022</a>. Save that freedom for personal projects."
       },
       {
-       "b": "Draw four app store pictures.",
-       "t": "Ebi Atawodi filled four blank boxes with what the finished product would show <a class=\"cite\" data-l=\"c2671\">Dec 2023</a>. Four spaces force you to drop the small stuff."
+       "b": "Draw four app store screens.",
+       "t": "Ebi Atawodi used four boxes for the finished product <a class=\"cite\" data-l=\"c2671\">Dec 2023</a>. Four spaces force choices."
       },
       {
-       "b": "Build both extremes, then the middle.",
-       "t": "Linear made the fastest way to save drafts and the safest, used both, and saw the right mix <a class=\"cite\" data-l=\"c1546\">Nan Yu, Jan 2025</a>."
+       "b": "Try both extremes.",
+       "t": "Linear tested its fastest and safest ways to save drafts before combining them <a class=\"cite\" data-l=\"c1546\">Nan Yu, Jan 2025</a>."
       },
       {
-       "b": "Ban the most obvious rule.",
-       "t": "Christopher Lochhead describes students asked to design a bicycle nobody can ride <a class=\"cite\" data-l=\"c2906\">Sep 2023</a>. Take the most expected feature out of your next idea and sketch ten versions."
+       "b": "Remove the obvious feature.",
+       "t": "Christopher Lochhead describes students designing an unrideable bicycle <a class=\"cite\" data-l=\"c2906\">Sep 2023</a>. Sketch ten alternatives."
       },
       {
-       "b": "Ask for twenty more ideas.",
-       "t": "The first twenty are what any meeting would produce. The next twenty, or a mix with a strange field, point somewhere new <a class=\"cite\" data-l=\"c0555\">Simon Willison, Apr 2026</a>."
+       "b": "Ask for twenty more.",
+       "t": "Move beyond the predictable first twenty. Try the next twenty or borrow from another field <a class=\"cite\" data-l=\"c0555\">Simon Willison, Apr 2026</a>."
       },
       {
-       "b": "Give a strange thing a familiar shape.",
-       "t": "Gojek put the account number of its digital wallet on a picture of a bank card, and deposits rose <a class=\"cite\" data-l=\"c3941\">Crystal Widjaja, Jul 2022</a>."
+       "b": "Use a familiar shape.",
+       "t": "Gojek put wallet account numbers on bank card images. Deposits rose <a class=\"cite\" data-l=\"c3941\">Crystal Widjaja, Jul 2022</a>."
       }
      ]
     },
@@ -149,28 +149,28 @@
      "h": "When a page must bring enquiries",
      "items": [
       {
-       "b": "Test the headline and button alone.",
-       "t": "Gina Gotthilf’s campaign page went from 3% to 12% in a day with less copy and a button that finished the headline <a class=\"cite\" data-l=\"c2799\">Oct 2023</a>. That took huge traffic, so ask five people instead."
+       "b": "Test the headline and button.",
+       "t": "Gina Gotthilf’s shorter page rose from 3% to 12% in a day. The button completed the headline <a class=\"cite\" data-l=\"c2799\">Oct 2023</a>. Try five readers."
       },
       {
-       "b": "Answer two questions first.",
-       "t": "A stranger needs to know what this is and what to do next. Stewart Butterfield says confusion loses that person, not extra clicks <a class=\"cite\" data-l=\"c0809\">Nov 2025</a>."
+       "b": "Answer two questions.",
+       "t": "What is this? What happens next? Stewart Butterfield warns that confusion costs visitors <a class=\"cite\" data-l=\"c0809\">Nov 2025</a>."
       },
       {
-       "b": "Make the button name what happens.",
-       "t": "Duolingo won by changing Continue to Commit to my goal <a class=\"cite\" data-l=\"c1660\">Jackson Shuttleworth, Dec 2024</a>. Airbnb lost guests to a button that sounded like buying when it only opened the next step <a class=\"cite\" data-l=\"c2577\">Judd Antin, Jan 2024</a>."
+       "b": "Name the button’s action.",
+       "t": "Duolingo improved results by replacing Continue with Commit to my goal <a class=\"cite\" data-l=\"c1660\">Jackson Shuttleworth, Dec 2024</a>. Airbnb lost guests when a next step sounded like a purchase <a class=\"cite\" data-l=\"c2577\">Judd Antin, Jan 2024</a>."
       },
       {
-       "b": "Do not sell a full redesign as growth.",
-       "t": "Elena Verna has never seen one lift results at launch <a class=\"cite\" data-l=\"c1568\">Jan 2025</a>. Kohavi would release changes in small groups and keep the winners <a class=\"cite\" data-l=\"c3041\">Jul 2023</a>. Quote headline, proof and form as three small jobs."
+       "b": "Sell three small changes.",
+       "t": "Elena Verna has never seen a redesign improve launch results <a class=\"cite\" data-l=\"c1568\">Jan 2025</a>. Kohavi tests changes in batches <a class=\"cite\" data-l=\"c3041\">Jul 2023</a>. Quote headline, proof and form separately."
       },
       {
-       "b": "Put proof under the doubt.",
-       "t": "Short notes placed on the exact claim cut resharing of doubtful posts by 50 to 60% <a class=\"cite\" data-l=\"c1501\">Keith Coleman and Jay Baxter, Feb 2025</a>. Add one specific sentence below each claim that buyers question."
+       "b": "Put evidence beside the claim.",
+       "t": "Attached notes cut resharing of doubtful posts by 50 to 60% <a class=\"cite\" data-l=\"c1501\">Keith Coleman and Jay Baxter, Feb 2025</a>. Add one sentence where buyers hesitate."
       },
       {
-       "b": "Distrust the famous page you want to copy.",
-       "t": "Someone planned to copy a Dropbox page that had sat untouched for ten years and performed badly <a class=\"cite\" data-l=\"c1573\">Elena Verna, Jan 2025</a>."
+       "b": "Check the original’s results.",
+       "t": "Someone planned to copy a poor-performing Dropbox page left untouched for ten years <a class=\"cite\" data-l=\"c1573\">Elena Verna, Jan 2025</a>."
       }
      ]
     },
@@ -178,32 +178,32 @@
      "h": "When you make something playful",
      "items": [
       {
-       "b": "Get people playing in three seconds.",
-       "t": "Willison’s strategy game needed five minutes of building, so nobody at a conference would play it. A bike game that started on opening the link had everyone in <a class=\"cite\" data-l=\"c0188\">Nov 2026</a>."
+       "b": "Start play in three seconds.",
+       "t": "Willison’s five-minute setup deterred conference players. His bike game started as the link opened <a class=\"cite\" data-l=\"c0188\">Nov 2026</a>."
       },
       {
-       "b": "Let people feel creative without the work.",
-       "t": "Mark Pincus says players wanted something that made them look creative to friends <a class=\"cite\" data-l=\"c0084\">Jun 2026</a>. The first touch should already give a result worth sending."
+       "b": "Make the first result shareable.",
+       "t": "Mark Pincus found players wanted to look creative to friends <a class=\"cite\" data-l=\"c0084\">Jun 2026</a>."
       },
       {
-       "b": "Let beginners win.",
-       "t": "Fewer than a third of new Chess.com users win their first game, and losers return 10% less <a class=\"cite\" data-l=\"c0937\">Albert Cheng, Oct 2025</a>. The fix, hiding scores for five games, was still a test."
+       "b": "Help beginners win.",
+       "t": "Fewer than a third win their first Chess.com game. Losers return 10% less <a class=\"cite\" data-l=\"c0937\">Albert Cheng, Oct 2025</a>. Hiding scores for five games was under test."
       },
       {
-       "b": "Slow down once, at the best moment.",
-       "t": "Duolingo adds motion and a phone buzz at the high point, and those tests keep winning <a class=\"cite\" data-l=\"c1670\">Jackson Shuttleworth, Dec 2024</a>."
+       "b": "Pause once at the high point.",
+       "t": "Duolingo’s tests favour motion and a phone buzz there <a class=\"cite\" data-l=\"c1670\">Jackson Shuttleworth, Dec 2024</a>."
       },
       {
-       "b": "Refuse points and badges.",
-       "t": "In a 1970s study, children promised a certificate later drew half as much on their own <a class=\"cite\" data-l=\"c1428\">Rahul Vohra, Mar 2025</a>. They already liked drawing, so the warning fits play best."
+       "b": "Reconsider rewards.",
+       "t": "In a 1970s study, children promised certificates later drew half as much independently <a class=\"cite\" data-l=\"c1428\">Rahul Vohra, Mar 2025</a>. They already enjoyed drawing."
       },
       {
-       "b": "Make characters look before they move.",
-       "t": "Kalinowski says a robot that turns without warning scares people, and one that looks first does not <a class=\"cite\" data-l=\"c0485\">May 2026</a>."
+       "b": "Signal movement.",
+       "t": "Kalinowski says robots seem less frightening when they looked before turning <a class=\"cite\" data-l=\"c0485\">May 2026</a>."
       },
       {
-       "b": "Make the wait worth watching.",
-       "t": "World Labs users singled out the field of dots shown before each 3D world, which was not the AI at all <a class=\"cite\" data-l=\"c0821\">Dr. Fei-Fei Li, Nov 2025</a>."
+       "b": "Design the wait.",
+       "t": "World Labs users singled out the dots before each 3D world <a class=\"cite\" data-l=\"c0821\">Dr. Fei-Fei Li, Nov 2025</a>."
       }
      ]
     },
@@ -211,28 +211,28 @@
      "h": "When someone orders from your shop",
      "items": [
       {
-       "b": "Give the five facts first.",
-       "t": "Restaurant sites hide the hours and phone number behind slow photos <a class=\"cite\" data-l=\"c0810\">Stewart Butterfield, Nov 2025</a>. Show price, delivery, hours, location and a tappable WhatsApp number at the top."
+       "b": "Show five essentials first.",
+       "t": "Restaurant photos can hide contact details <a class=\"cite\" data-l=\"c0810\">Stewart Butterfield, Nov 2025</a>. Lead with price, delivery, hours, location and a tappable WhatsApp number."
       },
       {
-       "b": "Test on a cheap Android and a weak signal.",
-       "t": "Fiona Fung flew to Chile and found the Facebook Marketplace feed barely loading there <a class=\"cite\" data-l=\"c0448\">Jun 2026</a>."
+       "b": "Test a cheap Android on a weak signal.",
+       "t": "In Chile, Fiona Fung saw Facebook Marketplace barely load <a class=\"cite\" data-l=\"c0448\">Jun 2026</a>."
       },
       {
-       "b": "Put a time limit on simple.",
-       "t": "Uri Levine’s tax startup aimed for filing in under five minutes and reached three <a class=\"cite\" data-l=\"c1522\">Feb 2025</a>. Try three minutes from first message to payment."
+       "b": "Time the task.",
+       "t": "Uri Levine targeted tax filing under five minutes and achieved three <a class=\"cite\" data-l=\"c1522\">Feb 2025</a>. Try three minutes from enquiry to payment."
       },
       {
-       "b": "Check your icons and language in each country.",
-       "t": "Duolingo’s flame meant nothing to people it spoke with in India <a class=\"cite\" data-l=\"c1669\">Jackson Shuttleworth, Dec 2024</a>. It also guessed language from the phone, and offered French to people who wanted English <a class=\"cite\" data-l=\"c2647\">Seven past guests on failure, Dec 2023</a>."
+       "b": "Check local meanings.",
+       "t": "Duolingo’s flame puzzled users in India <a class=\"cite\" data-l=\"c1669\">Jackson Shuttleworth, Dec 2024</a>. Phone settings led it to offer French to people wanting English <a class=\"cite\" data-l=\"c2647\">Seven past guests on failure, Dec 2023</a>."
       },
       {
-       "b": "Fix the worst moment before adding charm.",
-       "t": "Two taps refunded Nesrine Changuel for a cancelled Uber, and the anger went <a class=\"cite\" data-l=\"c0941\">Sep 2025</a>. Write one saved reply that settles a broken or late piece in two messages."
+       "b": "Fix the worst moment.",
+       "t": "Two taps refunded Nesrine Changuel for a cancelled Uber <a class=\"cite\" data-l=\"c0941\">Sep 2025</a>. Write one reply that resolves delivery problems in two messages."
       },
       {
-       "b": "Sell the gift, since people already send them.",
-       "t": "Gojek users sent food to people they fancied, so it allowed faraway drop-off points <a class=\"cite\" data-l=\"c3323\">Kevin Aluwi, Mar 2023</a>. Offer their address, a handwritten note and no price in the box."
+       "b": "Offer gift delivery.",
+       "t": "Gojek added distant addresses after users sent food to people they fancied <a class=\"cite\" data-l=\"c3323\">Kevin Aluwi, Mar 2023</a>. Offer a handwritten note and omit the price."
       }
      ]
     },
@@ -240,28 +240,28 @@
      "h": "When a client reacts to your work",
      "items": [
       {
-       "b": "Ask what is wrong, not what to change.",
-       "t": "Julie Zhuo wants the problem and the place someone got stuck, never the fix <a class=\"cite\" data-l=\"c4103\">Jun 2022</a>."
+       "b": "Ask where they got stuck.",
+       "t": "Julie Zhuo asks reviewers to identify the problem <a class=\"cite\" data-l=\"c4103\">Jun 2022</a>."
       },
       {
-       "b": "Get the overall complaint first.",
-       "t": "Jessica Hische says people list tiny fixes when they have not worked out what bothers them <a class=\"cite\" data-l=\"c1818\">Oct 2024</a>. Ask for one sentence on the whole."
+       "b": "Start with the whole design.",
+       "t": "Jessica Hische sees small fixes mask wider doubts <a class=\"cite\" data-l=\"c1818\">Oct 2024</a>. Ask for one sentence."
       },
       {
-       "b": "Deliver their version plus two of yours.",
-       "t": "Slack’s team did this for its founder, and a verdict became a comparison <a class=\"cite\" data-l=\"c0579\">Jessica Fain, Mar 2026</a>. Add one line on what each version gives up."
+       "b": "Add two alternatives.",
+       "t": "Slack showed its founder competing versions <a class=\"cite\" data-l=\"c0579\">Jessica Fain, Mar 2026</a>. Explain each trade-off in one line."
       },
       {
-       "b": "Say what stage it is.",
-       "t": "Show a rough page without a label and people argue about the shade of blue <a class=\"cite\" data-l=\"c4104\">Julie Zhuo, Jun 2022</a>."
+       "b": "Label rough drafts.",
+       "t": "An unlabelled draft invites arguments about shades of blue <a class=\"cite\" data-l=\"c4104\">Julie Zhuo, Jun 2022</a>."
       },
       {
-       "b": "Fill the design with ugly content.",
-       "t": "Facebook designers had to show real, messy posts, because perfect samples hid the faults <a class=\"cite\" data-l=\"c1109\">Bret Taylor, Jul 2025</a>. Use the longest name, the worst photo and an empty field."
+       "b": "Use messy content.",
+       "t": "Facebook designers tested with real posts <a class=\"cite\" data-l=\"c1109\">Bret Taylor, Jul 2025</a>. Try long names, bad photos and empty fields."
       },
       {
-       "b": "Warn people before you move things.",
-       "t": "Adam Mosseri compares a surprise redesign to rearranging someone’s desk <a class=\"cite\" data-l=\"c0440\">Jul 2026</a>. Send two lines on what moves, why and when."
+       "b": "Announce changes.",
+       "t": "Adam Mosseri likens surprise redesigns to rearranging a desk <a class=\"cite\" data-l=\"c0440\">Jul 2026</a>. Give two lines on what moves, when and why."
       }
      ]
     },
@@ -269,28 +269,28 @@
      "h": "When you cannot choose between projects",
      "items": [
       {
-       "b": "Ask whether it is the best use, not a good one.",
-       "t": "Shreyas Doshi warns that chasing return on time fills the week with quick wins while the big bet waits <a class=\"cite\" data-l=\"c4091\">Jun 2022</a>."
+       "b": "Protect time for bigger work.",
+       "t": "Shreyas Doshi warns quick wins can fill the week <a class=\"cite\" data-l=\"c4091\">Jun 2022</a>."
       },
       {
-       "b": "Answer the question that settles the others.",
-       "t": "At YouTube, choosing between consistent and complete made three stuck debates easy, says Shishir Mehrotra <a class=\"cite\" data-l=\"c3903\">Aug 2022</a>."
+       "b": "Settle the underlying question.",
+       "t": "Shishir Mehrotra says choosing consistency or completeness resolved three YouTube debates <a class=\"cite\" data-l=\"c3903\">Aug 2022</a>."
       },
       {
-       "b": "Distrust the fix you enjoy making.",
-       "t": "Bret Taylor’s FriendFeed had 11 engineers among 12 people, and polished while Twitter signed up celebrities <a class=\"cite\" data-l=\"c1100\">Jul 2025</a>. Write two fixes from sales before you build another page."
+       "b": "Try two sales fixes.",
+       "t": "Bret Taylor’s FriendFeed had 11 engineers among 12 people. They polished while Twitter recruited celebrities <a class=\"cite\" data-l=\"c1100\">Jul 2025</a>."
       },
       {
-       "b": "Look for one reason that stands alone.",
-       "t": "Rahul Vohra deletes all the weaker reasons and asks if the choice still holds <a class=\"cite\" data-l=\"c1430\">Mar 2025</a>."
+       "b": "Find one decisive reason.",
+       "t": "Rahul Vohra removes weaker reasons and checks whether the decision holds <a class=\"cite\" data-l=\"c1430\">Mar 2025</a>."
       },
       {
-       "b": "Check whether a flop was only half built.",
-       "t": "Butterfield says value jumps suddenly after a flat start, so people quit too early or polish too long <a class=\"cite\" data-l=\"c0812\">Nov 2025</a>. There is no way to measure where you are."
+       "b": "Check whether it’s finished.",
+       "t": "Butterfield warns value can appear suddenly after a flat start <a class=\"cite\" data-l=\"c0812\">Nov 2025</a>."
       },
       {
-       "b": "Ask for experience, not advice.",
-       "t": "Matt MacInnis finds most people go quiet when asked what they have lived through on that exact problem <a class=\"cite\" data-l=\"c0729\">Dec 2025</a>. Kohavi ranks a single story lowest as proof, and that includes the ones here <a class=\"cite\" data-l=\"c3044\">Jul 2023</a>."
+       "b": "Ask about experience.",
+       "t": "Matt MacInnis asks who has faced the precise problem <a class=\"cite\" data-l=\"c0729\">Dec 2025</a>. Kohavi ranks a single story lowest as evidence <a class=\"cite\" data-l=\"c3044\">Jul 2023</a>."
       }
      ]
     },
@@ -298,24 +298,24 @@
      "h": "When you want a sharper eye",
      "items": [
       {
-       "b": "Keep a log of guesses.",
-       "t": "Seth Godin says taste is knowing what others want just before they do <a class=\"cite\" data-l=\"c1676\">Dec 2024</a>. Before each launch, write the three things that will sell first, then check."
+       "b": "Record predictions.",
+       "t": "Seth Godin defines taste as anticipating what others want <a class=\"cite\" data-l=\"c1676\">Dec 2024</a>. Before launch, predict the first three sellers. Check afterwards."
       },
       {
-       "b": "Name the gut feeling, then find its cause.",
-       "t": "Hische sorts fonts by the first feeling each gives, then looks for what each group shares <a class=\"cite\" data-l=\"c1814\">Oct 2024</a>. Paste those notes into your design prompts."
+       "b": "Describe the feeling.",
+       "t": "Hische groups fonts by first impression and looks for common features <a class=\"cite\" data-l=\"c1814\">Oct 2024</a>. Use those notes in prompts."
       },
       {
-       "b": "Take apart one excellent piece a week.",
-       "t": "Lazar Jovanovic found about 50 layers in a gradient that looked simple <a class=\"cite\" data-l=\"c0129\">Feb 2026</a>. Write down five choices it makes and use two."
+       "b": "Study one design weekly.",
+       "t": "Lazar Jovanovic found about 50 layers in a simple-looking gradient <a class=\"cite\" data-l=\"c0129\">Feb 2026</a>. Identify five choices. Borrow two."
       },
       {
-       "b": "Keep making some things by hand.",
-       "t": "After years of managing, Zhuo could still critique but had lost the ability to make at that level <a class=\"cite\" data-l=\"c4112\">Jun 2022</a>. Directing AI all day may do the same to you."
+       "b": "Keep making things.",
+       "t": "After years in management, Zhuo could still spot quality but struggled to produce it <a class=\"cite\" data-l=\"c4112\">Jun 2022</a>."
       },
       {
-       "b": "Show rejected versions in your portfolio.",
-       "t": "Nikhyl Singhal splits designers into pixel generators and tastemakers <a class=\"cite\" data-l=\"c0119\">Apr 2026</a>. Put three rejects beside each final piece, with one line on why it won."
+       "b": "Show rejected versions.",
+       "t": "Nikhyl Singhal distinguishes pixel production from taste <a class=\"cite\" data-l=\"c0119\">Apr 2026</a>. Show three rejects and one line explaining the winner."
       }
      ]
     }

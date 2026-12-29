@@ -1,7 +1,7 @@
 {
  "lede": [
   {
-   "t": "Stop asking people whether they like your idea. Find people already paying for, hacking together or struggling through the job, who also have a reason to fix it this month. Then sell them the result, do it by hand, and build only the parts that repeat."
+   "t": "Find someone already spending time or money on a problem they need fixed this month. Sell the result. Deliver it by hand until you see which steps repeat."
   }
  ],
  "parts": [
@@ -12,58 +12,58 @@
      "h": "",
      "items": [
       {
-       "b": "Count what people have done, never what they say they will do.",
-       "t": "Bob Moesta saw Basecamp users threaten to leave over missing Gantt charts, a kind of project timeline, and then stay <a class=\"cite\" data-l=\"c2968\">Aug 2023</a>. Chris Hutchins heard strong yeses to automatic money management at Wealthfront, then few people came for it <a class=\"cite\" data-l=\"c3578\">Dec 2022</a>. Kristen Berman tested the budgeting feature users kept requesting on 10,000 people, and spending did not move <a class=\"cite\" data-l=\"c3787\">Oct 2022</a>.",
+       "b": "Check what buyers did.",
+       "t": "Bob Moesta saw Basecamp users stay despite demands for Gantt charts <a class=\"cite\" data-l=\"c2968\">Aug 2023</a>. Few took up automatic money management at Wealthfront despite enthusiasm, says Chris Hutchins <a class=\"cite\" data-l=\"c3578\">Dec 2022</a>. Kristen Berman tested budgeting tools on 10,000 people. Spending stayed flat <a class=\"cite\" data-l=\"c3787\">Oct 2022</a>.",
        "k": "Do this",
-       "d": "Before your next offer, find five people who already paid money or lost a weekend to the problem."
+       "d": "Find five buyers who paid or lost a weekend."
       },
       {
-       "b": "A clumsy workaround is the best free evidence you will get.",
-       "t": "Keith Rabois was sold on Airbnb by about 30 Craigslist posts asking for a room in someone’s home <a class=\"cite\" data-l=\"c0529\">Apr 2026</a>. Robby Stein’s team saw people typing AI at the end of Google searches, and built AI Mode <a class=\"cite\" data-l=\"c0909\">Oct 2025</a>. Deb Liu found parents trading prams in closed Facebook groups before Marketplace existed <a class=\"cite\" data-l=\"c3933\">Aug 2022</a>. Boris Cherny says people using a coding tool for tomato plants led to Cowork <a class=\"cite\" data-l=\"c0609\">Feb 2026</a>.",
+       "b": "Look for workarounds.",
+       "t": "About 30 Craigslist room requests convinced Keith Rabois about Airbnb <a class=\"cite\" data-l=\"c0529\">Apr 2026</a>. Searches ending in AI prompted Robby Stein’s team to build Google’s AI Mode <a class=\"cite\" data-l=\"c0909\">Oct 2025</a>. Deb Liu spotted pram sales in Facebook groups before Marketplace <a class=\"cite\" data-l=\"c3933\">Aug 2022</a>. Boris Cherny traces Cowork to a coding tool used for tomato plants <a class=\"cite\" data-l=\"c0609\">Feb 2026</a>.",
        "k": "Do this",
-       "d": "Read your last 30 orders and client messages, mark every odd use, and build for the one that appears most."
+       "d": "Check your last 30 orders and messages for recurring odd uses."
       },
       {
-       "b": "A real problem still does not sell unless it is urgent.",
-       "t": "Rob Snyder wants four things true of one named person: a project, a reason it cannot wait, options they have looked at, and a flaw in each <a class=\"cite\" data-l=\"c0031\">Oct 2026</a>. Jeff Weinstein says people act on their first problem, not their second <a class=\"cite\" data-l=\"c2114\">Jul 2024</a>. Geoffrey Moore looks for a bad fix that is getting worse, with someone’s job on the line <a class=\"cite\" data-l=\"c2517\">Jan 2024</a>. This comes from business sales, so it says less about things people buy for pleasure.",
+       "b": "Check urgency.",
+       "t": "Rob Snyder checks four things for one buyer. What needs doing, why now, which options has the buyer considered and where do they fall short <a class=\"cite\" data-l=\"c0031\">Oct 2026</a>? Jeff Weinstein targets the first priority over the second <a class=\"cite\" data-l=\"c2114\">Jul 2024</a>. Geoffrey Moore looks for worsening problems that threaten jobs <a class=\"cite\" data-l=\"c2517\">Jan 2024</a>.",
        "k": "Do this",
-       "d": "Fill Snyder’s four boxes for each prospect, and skip anyone with no reason to act now."
+       "d": "Use Snyder’s four checks with business prospects."
       },
       {
-       "b": "Ask about the last time it happened, not what they want.",
-       "t": "Teresa Torres says people invent quick answers about their likes, but a real instance shows where they got stuck <a class=\"cite\" data-l=\"c4018\">Jun 2022</a>. Gokul Rajaram never asks for a top three problems <a class=\"cite\" data-l=\"c4072\">Jun 2022</a>. Nicole Forsgren asks people to walk through yesterday <a class=\"cite\" data-l=\"c0888\">Oct 2025</a>.",
+       "b": "Ask about the last time.",
+       "t": "Teresa Torres uses specific incidents to find sticking points <a class=\"cite\" data-l=\"c4018\">Jun 2022</a>. Gokul Rajaram avoids top three lists <a class=\"cite\" data-l=\"c4072\">Jun 2022</a>. Nicole Forsgren asks about yesterday <a class=\"cite\" data-l=\"c0888\">Oct 2025</a>.",
        "k": "Do this",
-       "d": "Ask your next prospect about the last page they launched, from first request to going live. Then only ask what happened next."
+       "d": "Trace the buyer’s last page launch from request to publication."
       },
       {
-       "b": "Watch the work, because people stop noticing what hurts.",
-       "t": "Gustaf Alströmer says people who repeat a job endlessly in Excel will tell you it works fine <a class=\"cite\" data-l=\"c3400\">Mar 2023</a>. Rohini Pandhi finds that customers praise you and blame themselves when stuck <a class=\"cite\" data-l=\"c1595\">Jan 2025</a>. Rabois goes further and says shoppers cannot tell you why they buy, which is an extreme view <a class=\"cite\" data-l=\"c0528\">Apr 2026</a>.",
+       "b": "Watch the work.",
+       "t": "Gustaf Alströmer sees Excel users overlook repetitive work <a class=\"cite\" data-l=\"c3400\">Mar 2023</a>. Rohini Pandhi sees customers blame themselves when stuck <a class=\"cite\" data-l=\"c1595\">Jan 2025</a>. Rabois doubts shoppers can explain purchases <a class=\"cite\" data-l=\"c0528\">Apr 2026</a>.",
        "k": "Do this",
-       "d": "Ask two likely buyers to share their screen while they do the job you want to help with. Say nothing and note every repeat."
+       "d": "Watch two buyers share their screens. Note repeated steps."
       },
       {
-       "b": "Sell and deliver by hand before you build.",
-       "t": "Crystal Widjaja’s team at Gojek sold a $10 subscription through 100 drivers in a WhatsApp group, with vouchers added by hand <a class=\"cite\" data-l=\"c3936\">Jul 2022</a>. Christian Idiodi’s team helped Starbucks hire 784 people in a week before writing code <a class=\"cite\" data-l=\"c2610\">Dec 2023</a>. Sebastian Barrios took taxi requests in an app and phoned the taxi companies <a class=\"cite\" data-l=\"c1236\">Jun 2025</a>.",
+       "b": "Deliver by hand.",
+       "t": "Crystal Widjaja’s Gojek team sold a $10 subscription through 100 drivers on WhatsApp, adding vouchers manually <a class=\"cite\" data-l=\"c3936\">Jul 2022</a>. Christian Idiodi’s team helped Starbucks hire 784 people in a week before coding <a class=\"cite\" data-l=\"c2610\">Dec 2023</a>. Sebastian Barrios phoned taxi companies with app requests <a class=\"cite\" data-l=\"c1236\">Jun 2025</a>.",
        "k": "Do this",
-       "d": "Pick one AI agent you want to build, deliver it by hand for two paying clients, and automate only the steps that repeat."
+       "d": "Try one service with two paying clients. Automate repeated steps."
       },
       {
-       "b": "A few closely matched people beat a big survey.",
-       "t": "Jag Duggal says that by the fifth call you can usually predict the next five <a class=\"cite\" data-l=\"c2241\">May 2024</a>. Michael Margolis runs five hour-long interviews in one day, after more than 300 such rounds <a class=\"cite\" data-l=\"c1692\">Dec 2024</a>. Eilon Reshef sees requests repeat at seven to nine people <a class=\"cite\" data-l=\"c1620\">Jan 2025</a>. The match matters more than the count.",
+       "b": "Match interviewees closely.",
+       "t": "By the fifth call Jag Duggal can usually predict the next five <a class=\"cite\" data-l=\"c2241\">May 2024</a>. Michael Margolis has run more than 300 rounds of five hour-long interviews in one day <a class=\"cite\" data-l=\"c1692\">Dec 2024</a>. Eilon Reshef hears repeats after seven to nine people <a class=\"cite\" data-l=\"c1620\">Jan 2025</a>.",
        "k": "Do this",
-       "d": "Book five people with the same job and the same kind of company for one day."
+       "d": "Book five peers from similar firms for one day."
       },
       {
-       "b": "Being liked is not being needed, so test for loss.",
-       "t": "Sean Ellis asks how people would feel if they could no longer use the product, and looks for about 40% saying very disappointed <a class=\"cite\" data-l=\"c1975\">Sep 2024</a>. Duggal wants 50% in Brazil, because people there answer politely <a class=\"cite\" data-l=\"c2239\">May 2024</a>. Weinstein’s start-up went offline and hardly anyone wrote in, which was the real answer <a class=\"cite\" data-l=\"c2112\">Jul 2024</a>. This test needs repeat users and suits one-off purchases badly. With ten replies it is a hint, not a score.",
+       "b": "Ask who would miss it.",
+       "t": "Sean Ellis looks for about 40% reporting deep disappointment at losing access <a class=\"cite\" data-l=\"c1975\">Sep 2024</a>. Duggal wants 50% in Brazil to allow for politeness <a class=\"cite\" data-l=\"c2239\">May 2024</a>. Hardly anyone contacted Weinstein during an outage <a class=\"cite\" data-l=\"c2112\">Jul 2024</a>.",
        "k": "Do this",
-       "d": "Ask everyone who used one of your tools twice in the last two weeks."
+       "d": "Ask repeat users who visited twice in two weeks. Treat ten replies as a hint."
       },
       {
-       "b": "Customer talks happen when they are a fixed slot, not a goal.",
-       "t": "Lane Shackleton’s early team at Coda had a customer booked every Friday <a class=\"cite\" data-l=\"c2857\">Oct 2023</a>. Torres wants interviews to land on the calendar without effort <a class=\"cite\" data-l=\"c4019\">Jun 2022</a>. Zoelle Egner sends three short personal emails a week <a class=\"cite\" data-l=\"c3494\">Jan 2023</a>. Dalton Caldwell says customer talks should fill 20 to 30% of your calendar, which is hard when you do every job <a class=\"cite\" data-l=\"c2318\">Apr 2024</a>.",
+       "b": "Book regular calls.",
+       "t": "Lane Shackleton’s Coda team booked customers every Friday <a class=\"cite\" data-l=\"c2857\">Oct 2023</a>. Torres schedules interviews routinely <a class=\"cite\" data-l=\"c4019\">Jun 2022</a>. Zoelle Egner sends three personal emails weekly <a class=\"cite\" data-l=\"c3494\">Jan 2023</a>. Dalton Caldwell suggests 20 to 30% of your calendar <a class=\"cite\" data-l=\"c2318\">Apr 2024</a>.",
        "k": "Do this",
-       "d": "Open two fixed slots a week and put the booking link in your order reply and project handover."
+       "d": "Offer two weekly slots in order replies and handovers."
       }
      ]
     }
@@ -76,28 +76,28 @@
      "h": "",
      "items": [
       {
-       "b": "Should you make the sample before or after the call?",
-       "t": "Snyder calls building before talking the top trap, and offers a rough mock-up two days after the person names the need <a class=\"cite\" data-l=\"c0038\">Oct 2026</a>. Eric Ries takes a brochure to buyers first <a class=\"cite\" data-l=\"c2766\">Oct 2023</a>, and Margolis brings three simple mock-ups to every interview <a class=\"cite\" data-l=\"c1692\">Dec 2024</a>.",
+       "b": "When should you show a sample?",
+       "t": "Snyder offers a mock-up two days after hearing the need <a class=\"cite\" data-l=\"c0038\">Oct 2026</a>. Eric Ries starts with a brochure <a class=\"cite\" data-l=\"c2766\">Oct 2023</a>. Margolis brings three mock-ups <a class=\"cite\" data-l=\"c1692\">Dec 2024</a>.",
        "k": "For one person",
-       "d": "Run half your prospects each way for two weeks, because AI makes a page cheap and only your own reply count can settle it."
+       "d": "Try each approach with half your prospects for two weeks. Count replies."
       },
       {
-       "b": "How many people do you need to talk to?",
-       "t": "Duggal <a class=\"cite\" data-l=\"c2241\">May 2024</a> and Margolis <a class=\"cite\" data-l=\"c1692\">Dec 2024</a> stop near five. Alströmer says 25 to 50 <a class=\"cite\" data-l=\"c3398\">Mar 2023</a>, and Marty Cagan was held to 30 visits before making decisions <a class=\"cite\" data-l=\"c3889\">Aug 2022</a>.",
+       "b": "How many interviews?",
+       "t": "Duggal <a class=\"cite\" data-l=\"c2241\">May 2024</a> and Margolis <a class=\"cite\" data-l=\"c1692\">Dec 2024</a> suggest about five. Alströmer suggests 25 to 50 <a class=\"cite\" data-l=\"c3398\">Mar 2023</a>. Marty Cagan needed 30 visits before deciding <a class=\"cite\" data-l=\"c3889\">Aug 2022</a>.",
        "k": "For one person",
-       "d": "Use five per question and keep a running count to 30, because five answers a narrow question but does not teach you a market."
+       "d": "Try five per question. Build towards 30 overall."
       },
       {
-       "b": "Are unpaid early testers useful?",
-       "t": "Snyder says free design partners enjoy giving opinions and never buy <a class=\"cite\" data-l=\"c0042\">Oct 2026</a>. Reshef shows progress weekly to about 12 customers <a class=\"cite\" data-l=\"c1620\">Jan 2025</a>, and David Singleton built with a few demanding companies until they were thrilled <a class=\"cite\" data-l=\"c3219\">May 2023</a>.",
+       "b": "Should testers pay?",
+       "t": "Snyder sees free testers give opinions without buying <a class=\"cite\" data-l=\"c0042\">Oct 2026</a>. Reshef shows about 12 customers weekly updates <a class=\"cite\" data-l=\"c1620\">Jan 2025</a>. David Singleton built with demanding companies <a class=\"cite\" data-l=\"c3219\">May 2023</a>.",
        "k": "For one person",
-       "d": "Charge a small fee, because Reshef and Singleton had existing customers and you need proof that someone will pay."
+       "d": "Reshef and Singleton already had customers. Test demand with a small fee."
       },
       {
-       "b": "Can you build for yourself?",
-       "t": "Eoghan McCabe built a side project from personal need and it took off at once <a class=\"cite\" data-l=\"c1054\">Aug 2025</a>. Upasna Gautam used the tool their team built and still found real editors’ work drastically different <a class=\"cite\" data-l=\"c3425\">Feb 2023</a>.",
+       "b": "Build for yourself?",
+       "t": "Eoghan McCabe’s personal project found users immediately <a class=\"cite\" data-l=\"c1054\">Aug 2025</a>. Upasna Gautam discovered editors used their team’s tool differently <a class=\"cite\" data-l=\"c3425\">Feb 2023</a>.",
        "k": "For one person",
-       "d": "Trust your own taste for side projects and never for tools you sell to clients, because it is easy to assume they work the way you do."
+       "d": "Follow your taste for side projects. Watch clients before building for them."
       }
      ]
     }
@@ -114,32 +114,32 @@
      "h": "Before you choose the next idea",
      "items": [
       {
-       "b": "Ask how often it hurts.",
-       "t": "Lenny Rachitsky’s app was loved but needed about once every three months, so it could not stand alone <a class=\"cite\" data-l=\"c4131\">Mar 2026</a>. If a tool is used less than monthly, treat it as free attention."
+       "b": "How often does it hurt?",
+       "t": "People needed Lenny Rachitsky’s app about once every three months. That couldn’t sustain it alone <a class=\"cite\" data-l=\"c4131\">Mar 2026</a>."
       },
       {
-       "b": "Distrust ideas that everyone praises.",
-       "t": "Caldwell warns of ideas that get warm feedback and have failed for decades, like planning nights out with friends <a class=\"cite\" data-l=\"c2317\">Apr 2024</a>. Search who tried it and why they stopped."
+       "b": "Investigate popular ideas.",
+       "t": "Caldwell cites decades of failed tools for planning nights out <a class=\"cite\" data-l=\"c2317\">Apr 2024</a>. Find out why earlier attempts stopped."
       },
       {
-       "b": "Check what just changed.",
-       "t": "Aparna Chennapragada wants two of three recent shifts: new technology, new behaviour, or a new way to charge <a class=\"cite\" data-l=\"c1294\">May 2025</a>. AI on its own gives you only the first."
+       "b": "What changed recently?",
+       "t": "Aparna Chennapragada wants two of three shifts in technology, behaviour or pricing <a class=\"cite\" data-l=\"c1294\">May 2025</a>. AI supplies only the first."
       },
       {
-       "b": "Use the years you already have.",
-       "t": "Benedict Evans says many software ideas sat unbuilt because nobody noticed the problem inside an industry <a class=\"cite\" data-l=\"c0476\">May 2026</a>. List annoyances from every job you have held."
+       "b": "Use industry experience.",
+       "t": "Benedict Evans sees software opportunities in overlooked industry problems <a class=\"cite\" data-l=\"c0476\">May 2026</a>. List frustrations from past jobs."
       },
       {
-       "b": "Prefer dull chores.",
-       "t": "Andrew Wilkinson points to a company making about $30 million a year filling in government aid forms <a class=\"cite\" data-l=\"c1168\">Jul 2025</a>. Ask three local owners what they pay to avoid one chore."
+       "b": "Look for dull chores.",
+       "t": "Andrew Wilkinson cites a firm earning about $30 million yearly completing government aid forms <a class=\"cite\" data-l=\"c1168\">Jul 2025</a>. Ask three owners about one chore."
       },
       {
-       "b": "Pick work one team does every day.",
-       "t": "Oji Udezue says smaller software firms do best with frequent jobs inside a single department <a class=\"cite\" data-l=\"c2913\">Sep 2023</a>. Push the daily jobs and drop the monthly ones."
+       "b": "Target one daily job.",
+       "t": "Oji Udezue favours frequent work within a single department <a class=\"cite\" data-l=\"c2913\">Sep 2023</a>."
       },
       {
-       "b": "Do not assume it is solved everywhere.",
-       "t": "Idiodi thought online job listings were done everywhere, then met someone who found work through a newspaper <a class=\"cite\" data-l=\"c2618\">Dec 2023</a>. Look for paper registers in local shops."
+       "b": "Look for paper records.",
+       "t": "Idiodi met a jobseeker who still used newspaper listings <a class=\"cite\" data-l=\"c2618\">Dec 2023</a>. Check local shops."
       }
      ]
     },
@@ -147,32 +147,32 @@
      "h": "On your next discovery call",
      "items": [
       {
-       "b": "Hold back the offer.",
-       "t": "Weinstein asks what people would be working on if they were not on this call, then waits <a class=\"cite\" data-l=\"c2113\">Jul 2024</a>. Try it for the first 15 minutes."
+       "b": "Delay the pitch.",
+       "t": "Weinstein asks what the call interrupted <a class=\"cite\" data-l=\"c2113\">Jul 2024</a>. Spend the first 15 minutes listening."
       },
       {
-       "b": "Ask whether anyone measures it.",
-       "t": "Jen Abel asks if the problem is growing, who tracks it and what they have already tried <a class=\"cite\" data-l=\"c1707\">Nov 2024</a>. A tool or hire already bought is proof."
+       "b": "Ask who measures it.",
+       "t": "Jen Abel checks who tracks the problem, whether it’s growing and what they’ve tried <a class=\"cite\" data-l=\"c1707\">Nov 2024</a>."
       },
       {
-       "b": "State a guess and invite correction.",
-       "t": "Hilary Gridley makes a concrete claim about the person’s situation, then asks if they agree <a class=\"cite\" data-l=\"c1217\">Jun 2025</a>. It backfires if you only want a yes."
+       "b": "Invite correction.",
+       "t": "Hilary Gridley describes a specific situation for the buyer to challenge <a class=\"cite\" data-l=\"c1217\">Jun 2025</a>."
       },
       {
-       "b": "Ask about fear.",
-       "t": "Asking what is top of mind gets a rehearsed reply. Ask what they are scared of messing up, or what their boss is pushing <a class=\"cite\" data-l=\"c0576\">Jessica Fain, Mar 2026</a>."
+       "b": "Ask what worries them.",
+       "t": "What might go wrong? What is their boss pressing for <a class=\"cite\" data-l=\"c0576\">Jessica Fain, Mar 2026</a>?"
       },
       {
-       "b": "Argue against yourself.",
-       "t": "Tell them this may not be worth paying for <a class=\"cite\" data-l=\"c2243\">Jag Duggal, May 2024</a>. If they do not defend the idea, write down a no."
+       "b": "Challenge the price.",
+       "t": "Suggest the work may cost more than it’s worth <a class=\"cite\" data-l=\"c2243\">Jag Duggal, May 2024</a>. Listen for a defence."
       },
       {
        "b": "Count to six.",
-       "t": "Almost nobody can bear six seconds of silence, so they fill it with what they were holding back <a class=\"cite\" data-l=\"c2652\">Kim Scott, Dec 2023</a>."
+       "t": "Six seconds of silence can draw out a withheld answer <a class=\"cite\" data-l=\"c2652\">Kim Scott, Dec 2023</a>."
       },
       {
        "b": "Rescue a flat call.",
-       "t": "Ask what is on their list that they would pay someone to take away <a class=\"cite\" data-l=\"c0036\">Rob Snyder, Oct 2026</a>. Accept only work you would want five more of."
+       "t": "What would they pay to hand over <a class=\"cite\" data-l=\"c0036\">Rob Snyder, Oct 2026</a>? Choose work you’d want five more times."
       }
      ]
     },
@@ -180,28 +180,28 @@
      "h": "When a prospect says it sounds interesting",
      "items": [
       {
-       "b": "Hear it as a no.",
-       "t": "Todd Jackson counts only a wow, or a step the buyer starts, such as asking to meet again <a class=\"cite\" data-l=\"c2336\">Apr 2024</a>."
+       "b": "Watch who follows up.",
+       "t": "Todd Jackson counts enthusiasm or buyer-led steps such as requesting another meeting <a class=\"cite\" data-l=\"c2336\">Apr 2024</a>."
       },
       {
-       "b": "Track the questions they ask.",
-       "t": "Raaz Herzberg knew the idea was right when people asked the price, the start date and who to bring in <a class=\"cite\" data-l=\"c1723\">Nov 2024</a>."
+       "b": "Listen for buying questions.",
+       "t": "Raaz Herzberg listens for questions about price, start dates and colleagues <a class=\"cite\" data-l=\"c1723\">Nov 2024</a>."
       },
       {
-       "b": "Notice whose problem it is.",
-       "t": "Saying a friend has this problem is a polite pass. People who truly have it interrupt and correct your version <a class=\"cite\" data-l=\"c2187\">Uri Levine, Jun 2024</a>."
+       "b": "Whose problem is it?",
+       "t": "People correct details about their own problems. Referring to a friend can signal a pass <a class=\"cite\" data-l=\"c2187\">Uri Levine, Jun 2024</a>."
       },
       {
-       "b": "Find which part is wrong.",
-       "t": "Mike Maples, Jr. says it is the belief, the product or the person you asked <a class=\"cite\" data-l=\"c2128\">Jul 2024</a>. Ask three leads who shrugged for their top priority now."
+       "b": "Find the mismatch.",
+       "t": "Mike Maples, Jr. checks the belief, product and buyer <a class=\"cite\" data-l=\"c2128\">Jul 2024</a>. Ask three lukewarm leads about priorities."
       },
       {
-       "b": "Read the shape of your losses.",
-       "t": "Many leads who stall on price and comparison mean the offer is badly positioned <a class=\"cite\" data-l=\"c1267\">Krithika Shankarraman, May 2025</a>. Rewrite the page before you chase more leads."
+       "b": "Review lost deals.",
+       "t": "Repeated price comparisons suggest unclear positioning <a class=\"cite\" data-l=\"c1267\">Krithika Shankarraman, May 2025</a>. Rewrite the offer before chasing leads."
       },
       {
-       "b": "Ask the people who passed.",
-       "t": "Tal Raviv skipped the non-users once, and the team built for months on half the picture <a class=\"cite\" data-l=\"c1927\">Sep 2024</a>. Message five who went quiet and say you are not selling."
+       "b": "Ask people who passed.",
+       "t": "Tal Raviv spent months building without non-users’ views <a class=\"cite\" data-l=\"c1927\">Sep 2024</a>. Ask five quiet leads for feedback."
       }
      ]
     },
@@ -209,28 +209,28 @@
      "h": "When a client asks for a change",
      "items": [
       {
-       "b": "Shrink it to one moment.",
-       "t": "Basecamp users asked for a calendar, but needed to see free days. That became one small screen <a class=\"cite\" data-l=\"c1407\">Ryan Singer, Mar 2025</a>."
+       "b": "Find one useful moment.",
+       "t": "Basecamp users requesting calendars needed one screen showing free days <a class=\"cite\" data-l=\"c1407\">Ryan Singer, Mar 2025</a>."
       },
       {
-       "b": "Ask what goes wrong without it.",
-       "t": "Buyers often describe how their old tool worked, not what the job needs <a class=\"cite\" data-l=\"c0169\">Jack Gaul, Dec 2026</a>. Quote against the need."
+       "b": "Ask what would break.",
+       "t": "Buyers may describe their old tool <a class=\"cite\" data-l=\"c0169\">Jack Gaul, Dec 2026</a>. Price the job they need done."
       },
       {
-       "b": "Keep asking why.",
-       "t": "ProdPad’s users wanted to move many roadmap items at once. The cause was missed dates, so the timeline itself was dropped <a class=\"cite\" data-l=\"c3756\">Janna Bastow, Oct 2022</a>."
+       "b": "Trace the request.",
+       "t": "ProdPad dropped its timeline after tracing bulk editing requests to missed dates <a class=\"cite\" data-l=\"c3756\">Janna Bastow, Oct 2022</a>."
       },
       {
-       "b": "Test the request you keep refusing.",
-       "t": "Anchor refused podcast exports for about six months. A small test became the start of its steep growth <a class=\"cite\" data-l=\"c2871\">Maya Prohovnik, Sep 2023</a>."
+       "b": "Test a rejected request.",
+       "t": "Anchor resisted exports for about six months. Testing them helped podcast growth take off <a class=\"cite\" data-l=\"c2871\">Maya Prohovnik, Sep 2023</a>."
       },
       {
-       "b": "Look past price.",
-       "t": "A paying client who leaves over cost expected something they did not get, says Jason Cohen <a class=\"cite\" data-l=\"c0670\">Jan 2026</a>. This does not hold for people who never paid."
+       "b": "Ask departing clients about value.",
+       "t": "Jason Cohen sees unmet expectations behind paying clients’ price objections <a class=\"cite\" data-l=\"c0670\">Jan 2026</a>."
       },
       {
-       "b": "Serve near-fans, not everyone.",
-       "t": "Rahul Vohra fixes complaints from lukewarm users who want the same main benefit as the fans <a class=\"cite\" data-l=\"c1429\">Mar 2025</a>. Politely ignore the rest."
+       "b": "Listen to near-fans.",
+       "t": "Rahul Vohra prioritises lukewarm users seeking the benefit fans value <a class=\"cite\" data-l=\"c1429\">Mar 2025</a>."
       }
      ]
     },
@@ -239,27 +239,27 @@
      "items": [
       {
        "b": "Watch faces.",
-       "t": "Josh Woodward looks for eyes that light up or a lean forward, before any numbers <a class=\"cite\" data-l=\"c0254\">Oct 2026</a>. In person, also note who calls a friend over."
+       "t": "Josh Woodward looks for bright eyes or someone leaning forward <a class=\"cite\" data-l=\"c0254\">Oct 2026</a>."
       },
       {
-       "b": "Hide your favourite use.",
-       "t": "Roman Ugarte’s team kept quiet about how staff used the product, and built the idea in only after testers got there alone <a class=\"cite\" data-l=\"c0309\">Sep 2026</a>."
+       "b": "Let testers explore.",
+       "t": "Roman Ugarte’s team waited for testers to discover staff’s favourite use before building it in <a class=\"cite\" data-l=\"c0309\">Sep 2026</a>."
       },
       {
-       "b": "Welcome a split.",
-       "t": "Sam Schillace reads love and hate together as real impact, and mild approval as a small improvement <a class=\"cite\" data-l=\"c2554\">Jan 2024</a>. If ten people say nice, be bolder."
+       "b": "Notice divided reactions.",
+       "t": "Sam Schillace takes strong disagreement seriously <a class=\"cite\" data-l=\"c2554\">Jan 2024</a>. If ten people sound mildly pleased, try something bolder."
       },
       {
-       "b": "Show it before you make it.",
-       "t": "Zynga put locked art on the game board and counted clicks <a class=\"cite\" data-l=\"c0075\">Mark Pincus, Jun 2026</a>. It had millions of players, so use a place where you already have followers."
+       "b": "Show the idea early.",
+       "t": "Zynga counted clicks on locked game art <a class=\"cite\" data-l=\"c0075\">Mark Pincus, Jun 2026</a>. It had millions of players. Start with existing followers."
       },
       {
-       "b": "Use friends for bugs, not proof.",
-       "t": "Weinstein counts their praise as zero <a class=\"cite\" data-l=\"c2117\">Jul 2024</a>. Stein trusts only whether they still use it at day 30, 60 and 90 <a class=\"cite\" data-l=\"c0915\">Oct 2025</a>."
+       "b": "Ask friends about bugs.",
+       "t": "Weinstein values friends’ praise at zero <a class=\"cite\" data-l=\"c2117\">Jul 2024</a>. Stein checks use at day 30, 60 and 90 <a class=\"cite\" data-l=\"c0915\">Oct 2025</a>."
       },
       {
-       "b": "Invite in small batches.",
-       "t": "Linear let in about 10 people a week, so new users did not all hit the same bug <a class=\"cite\" data-l=\"c2833\">Karri Saarinen, Oct 2023</a>. Invite five, fix, then invite five more."
+       "b": "Invite small groups.",
+       "t": "Linear admitted about 10 people weekly to limit exposure to bugs <a class=\"cite\" data-l=\"c2833\">Karri Saarinen, Oct 2023</a>. Invite five, fix problems, then invite five more."
       }
      ]
     },
@@ -267,24 +267,24 @@
      "h": "When you plan your shop’s next product",
      "items": [
       {
-       "b": "Find the trigger.",
-       "t": "People agreed they should buy life insurance, but only the newly married or new parents were ready <a class=\"cite\" data-l=\"c1696\">Michael Margolis, Dec 2024</a>. For home goods, try a new flat, a wedding or a holiday."
+       "b": "Find the buying trigger.",
+       "t": "Marriage and parenthood prompted life insurance purchases <a class=\"cite\" data-l=\"c1696\">Michael Margolis, Dec 2024</a>. For home goods, consider moving flat."
       },
       {
-       "b": "Rebuild the moment they decided.",
-       "t": "Ask where they were, who was there and what brought it up <a class=\"cite\" data-l=\"c0910\">Robby Stein, Oct 2025</a>. Use that trigger to open your next post."
+       "b": "Revisit the decision.",
+       "t": "Ask where buyers were, who joined them and what prompted the conversation <a class=\"cite\" data-l=\"c0910\">Robby Stein, Oct 2025</a>."
       },
       {
-       "b": "Check the quality you are proud of.",
-       "t": "Print shops in Thailand cared that ink lasted and could be read, not that it was premium <a class=\"cite\" data-l=\"c2427\">Ray Cao, Mar 2024</a>. Ask three buyers what matters more than finish."
+       "b": "Check what quality means.",
+       "t": "Print shops in Thailand wanted lasting, legible ink <a class=\"cite\" data-l=\"c2427\">Ray Cao, Mar 2024</a>. Ask three buyers what matters more than finish."
       },
       {
-       "b": "Offer the next need early.",
-       "t": "Nesrine Changuel resisted Revolut for years, until it sold a travel data plan on landing <a class=\"cite\" data-l=\"c0942\">Sep 2025</a>. Add hooks or care notes to the order."
+       "b": "Anticipate the next need.",
+       "t": "Nesrine Changuel chose Revolut for travel data on landing <a class=\"cite\" data-l=\"c0942\">Sep 2025</a>. Include hooks or care notes with orders."
       },
       {
-       "b": "Test prices where people are waiting.",
-       "t": "A butter dish maker was quoted $10,000 for research and asked bored travellers at airport gates instead <a class=\"cite\" data-l=\"c2823\">Jason Feifer, Oct 2023</a>. Get permission, and remember that strangers may not be your buyers."
+       "b": "Ask waiting customers.",
+       "t": "Facing a $10,000 research quote, a butter dish maker asked airport travellers <a class=\"cite\" data-l=\"c2823\">Jason Feifer, Oct 2023</a>. Check permission and buyer fit."
       }
      ]
     },
@@ -293,23 +293,23 @@
      "items": [
       {
        "b": "Keep one sheet.",
-       "t": "Reviews, messages, lost deals and passing comments arrive whether you listen or not <a class=\"cite\" data-l=\"c2919\">Oji Udezue, Sep 2023</a>. Log the date, source, exact words and topic."
+       "t": "Collect reviews, messages and lost deals <a class=\"cite\" data-l=\"c2919\">Oji Udezue, Sep 2023</a>. Record date, source, exact words and topic."
       },
       {
-       "b": "Keep the raw words.",
-       "t": "A summary loses the emotion and the exact place people got stuck <a class=\"cite\" data-l=\"c1301\">Dmitry Zlokazov, May 2025</a>. Use AI to find phrases, then read or listen yourself."
+       "b": "Save original words.",
+       "t": "Summaries lose emotion and detail <a class=\"cite\" data-l=\"c1301\">Dmitry Zlokazov, May 2025</a>. Check AI-selected phrases against the recording."
       },
       {
        "b": "Search for three phrases.",
-       "t": "Look for could you also, can you also and is there a way to <a class=\"cite\" data-l=\"c0453\">Fiona Fung, Jun 2026</a>. One product leader told Snyder that every idea that worked came from such requests <a class=\"cite\" data-l=\"c0045\">Oct 2026</a>."
+       "t": "Look for could you also, can you also and is there a way to <a class=\"cite\" data-l=\"c0453\">Fiona Fung, Jun 2026</a>. One product leader traced every successful idea to such requests, says Snyder <a class=\"cite\" data-l=\"c0045\">Oct 2026</a>."
       },
       {
-       "b": "Build a list of willing people.",
-       "t": "Add a line to each order and handover asking to show them new things early <a class=\"cite\" data-l=\"c2721\">Melissa Perri and Denise Tilles, Nov 2023</a>."
+       "b": "Invite early testers.",
+       "t": "Ask buyers at handover if they’d like a preview <a class=\"cite\" data-l=\"c2721\">Melissa Perri and Denise Tilles, Nov 2023</a>."
       },
       {
-       "b": "Use your call recordings.",
-       "t": "Gong finds interviewees by searching past calls for customers who already asked <a class=\"cite\" data-l=\"c1627\">Eilon Reshef, Jan 2025</a>. Search your own call notes before you write to strangers."
+       "b": "Search call notes.",
+       "t": "Gong recruits customers who already asked about the feature <a class=\"cite\" data-l=\"c1627\">Eilon Reshef, Jan 2025</a>."
       }
      ]
     }
