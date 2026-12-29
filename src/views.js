@@ -138,7 +138,7 @@ ${front(JOB.founder.ground, 'About every hat', '<p class="lede">Most business ad
 <p>It is made by a listener, free to read, and not connected with Lenny Rachitsky or the podcast.</p>
 <h2>How it was made</h2><p>Software read every transcript from the first line to the last and wrote the lessons in short, plain words. AI did that reading and writing. Every quotation was then matched to its transcript, word for word.</p>
 ${Q.length ? `<p>The answers to <a href="${to('questions')}">${Q.length} questions</a> were written the same way, each from the lessons it links to, and every line was checked against them.</p>` : ''}
-<p>The pictures are not AI. Code inks every hat, stroke by stroke, in your browser as you look at it. No page here loads a picture file.</p></div><div>
+<p>The pictures are not AI images. AI helped write the drawing code, and that code inks every hat, stroke by stroke, in your browser as you look at it. No page here loads a picture file.</p></div><div>
 <h2>How far to trust it</h2><p>“Do this” lines are suggestions, not the guest’s words. Numbers are mostly a guest’s own account of their own company. Advice from 2022 and 2023 about AI tools, search and social media may be out of date, so every lesson carries its date.</p>
 <p>One episode is missing, with Jack Brody of Suno, because its transcript is for paying subscribers.</p>
 <h2>Where the words come from</h2><p>Transcripts come from Lenny’s public folder and <a href="https://github.com/LennysNewsletter/lennys-newsletterpodcastdata">starter pack</a>, and from <a href="https://github.com/ChatPRD/lennys-podcast-transcripts">ChatPRD’s copy</a>. They stay Lenny’s. This site holds only short quotations, each with its guest, date and time.</p>
