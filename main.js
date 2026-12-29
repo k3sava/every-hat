@@ -1,8 +1,8 @@
 /* Turns addresses into pages, and puts life into them. */
-import { JOBS, JOB } from './topics.js?v=0fe55227';
-import { ORDER } from './hats.js?v=0fe55227';
-import { Stage, hat, strip, calm } from './stage.js?v=0fe55227';
-import { V, cfg, citing, lesson, any, eplist, menu, qlist, icon, day, clock } from './views.js?v=0fe55227';
+import { JOBS, JOB } from './topics.js?v=2ef45967';
+import { ORDER } from './hats.js?v=2ef45967';
+import { Stage, hat, strip, calm } from './stage.js?v=2ef45967';
+import { V, cfg, citing, lesson, any, eplist, menu, qlist, icon, day, clock } from './views.js?v=2ef45967';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = $('#page'), root = document.documentElement, base = root.dataset.base; // set in the finished site, absent in the preview
@@ -75,7 +75,7 @@ function wake(name) {
     tag.hidden = false; const tw = tag.offsetWidth, x = Math.min(w - tw - 6, p.x + p.half + 8); tag.style.transform = `translate(${Math.max(4, x)}px,${p.y - tag.offsetHeight / 2}px)`;
   } }));
   $$('[data-face]').forEach(f => stages.push(new Stage(f, { ids: f.dataset.face.split(','), onColour: !('ink' in f.dataset), room: +f.dataset.room || 1, flip: 'flip' in f.dataset, card: 'card' in f.dataset, look: +f.dataset.look || 0 })));
-  strips(); if ($('[data-list]')) list(); if ($('#q')) seek(); if ($('#findep')) findep(); if ($('#keptlist')) keptlist(); spy();
+  strips(); if ($('[data-list]')) list(); if ($('#q')) seek(); if ($('#findep')) findep(); if ($('#keptlist')) keptlist(); if ($("[data-short]")) shorten(brief()); spy();
 }
 
 /* ---- a long list, a page at a time ---- */
@@ -144,6 +144,9 @@ async function strips() {
 }
 
 /* ---- keeping, copying, one at random ---- */
+/** Hide the proof and leave what to do, on every hat, until asked back. */
+const shorten = on => { root.toggleAttribute('data-brief', on); $$('[data-short]').forEach(b => b.setAttribute('aria-pressed', !!b.dataset.short === on)); };
+const brief = () => { try { return !!localStorage.getItem("everyhat-short"); } catch { return false; } };
 let kept = []; try { kept = JSON.parse(localStorage.getItem('everyhat-kept') || '[]'); } catch {}
 const save = () => { try { localStorage.setItem('everyhat-kept', JSON.stringify(kept)); } catch {} };
 function marks() { $$('[data-keep]').forEach(b => { const on = kept.includes(b.dataset.keep); b.setAttribute('aria-pressed', on); $('span', b).textContent = on ? 'Kept' : 'Keep'; }); const n = $$('[data-count]'); n.forEach(x => { x.textContent = kept.length || ''; x.hidden = !kept.length; }); }
@@ -171,6 +174,7 @@ document.addEventListener('click', e => {
   if ('again' in d) return show(here());
   if ('open' in d) { $('#menuwall').innerHTML ||= menu(); dlg.showModal(); $$('canvas.hat', dlg).forEach(c => { drawn.observe(c); sized.observe(c); }); return; }
   if ('close' in d) return dlg.close();
+  if ('short' in d) { shorten(!!d.short); try { localStorage.setItem('everyhat-short', d.short); } catch {} return; }
   if ('theme' in d) { const n = theme() === 'dark' ? 'light' : 'dark'; root.dataset.theme = n; try { localStorage.setItem('everyhat-theme', n); } catch {} return; }
   if (d.go) { e.preventDefault(); $('#' + d.go)?.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth' }); return; }
   if (t.tagName !== 'A' || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;

@@ -154,3 +154,8 @@ dialog { border: 0; padding: 0; color: var(--ink); background: var(--paper); wid
   .steps li { grid-template-columns: 40px minmax(0, 1fr); gap: 0 10px; padding: 18px 0; } .steps li::before { font-size: 44px; }
   .hero .find.big { margin-top: 16px; } .ask .words { padding-bottom: 16px; } .ask .portrait { height: 250px; }
 }
+
+/* Just what to do */
+.rules > header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 32px; margin-bottom: 28px; } .rules > header h2 { margin: 0; }
+.rules .do { margin: 0 0 10px; font-size: 1.050em; } .rules .why { color: var(--soft); }
+[data-brief] #holds .why, [data-brief] #use .why { display: none; } [data-brief] #holds li { padding: 18px 0 20px; } [data-brief] #holds .do { margin: 0; }
