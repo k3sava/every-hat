@@ -1,7 +1,7 @@
 {
  "lede": [
   {
-   "t": "Stop asking people whether they like your idea. Find people already paying for, hacking together or struggling through the job, who also have a reason to fix it this month. Then sell them the result, do it by hand, and build only the parts that repeat."
+   "t": "Find people who already spend time or money on the problem and need it fixed this month. Sell them the result, deliver it by hand, and build only the parts that repeat."
   }
  ],
  "parts": [
@@ -45,7 +45,7 @@
        "b": "Sell and deliver by hand before you build.",
        "t": "Crystal Widjaja’s team at Gojek sold a $10 subscription through 100 drivers in a WhatsApp group, with vouchers added by hand <a class=\"cite\" data-l=\"c3936\">Jul 2022</a>. Christian Idiodi’s team helped Starbucks hire 784 people in a week before writing code <a class=\"cite\" data-l=\"c2610\">Dec 2023</a>. Sebastian Barrios took taxi requests in an app and phoned the taxi companies <a class=\"cite\" data-l=\"c1236\">Jun 2025</a>.",
        "k": "Do this",
-       "d": "Pick one AI agent you want to build, deliver it by hand for two paying clients, and automate only the steps that repeat."
+       "d": "Offer one service to two paying clients and deliver it by hand. Automate only the steps that repeat."
       },
       {
        "b": "A few closely matched people beat a big survey.",

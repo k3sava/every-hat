@@ -1,7 +1,7 @@
 {
  "lede": [
   {
-   "t": "Stop competing on CVs. Pick five small companies working close to AI. Find one problem you can see from outside, and send the founder a small working fix. Aim at jobs that mix customers and building, offer a paid trial, and put what you shipped ahead of titles, years and schooling."
+   "t": "Stop competing on CVs. Pick five small companies working close to AI, and send each founder a working fix for one problem you can see from outside. Then offer a paid trial."
   }
  ],
  "parts": [
@@ -21,7 +21,7 @@
        "b": "Send something made for that company, not a list of past jobs.",
        "t": "Lazar Jovanovic saw a couple of people hired at Lovable after sending a small app about why they fit <a class=\"cite\" data-l=\"c0120\">Feb 2026</a>. Farhan Thawar says a tiny build on a company’s own tools teaches you something even if it fails, unlike ten CVs a day <a class=\"cite\" data-l=\"c1649\">Dec 2024</a>. Aman Khan adds that working prototypes prove you can do it and that you care, before anyone calls <a class=\"cite\" data-l=\"c1734\">Nov 2024</a>.",
        "k": "Do this",
-       "d": "For each of five companies, make one screen with the problem, a working fix and your first 30 days."
+       "d": "For each of five companies, make one screen: the problem, a working fix and your first 30 days."
       },
       {
        "b": "Go around the filter and write to the person with the problem.",
@@ -39,7 +39,7 @@
        "b": "Turn the interview towards their problem.",
        "t": "Jacob Warwick asks why they are in the room, what they have tried and what failed <a class=\"cite\" data-l=\"c4116\">Mar 2026</a>. Nan Yu asks about this quarter’s goals, so that hiring you becomes hiring the fix <a class=\"cite\" data-l=\"c1551\">Jan 2025</a>. April Dunford won seven startup marketing jobs by diagnosing weak positioning out loud <a class=\"cite\" data-l=\"c4090\">Jun 2022</a>. Do not promise a fix before you know the real problem.",
        "k": "Do this",
-       "d": "Write one page of questions and use it for job interviews and client calls alike."
+       "d": "Keep one page of questions, for job interviews and client calls alike."
       },
       {
        "b": "Say what changed because of you, with a number.",

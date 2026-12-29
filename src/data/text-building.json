@@ -1,7 +1,7 @@
 {
  "lede": [
   {
-   "t": "You do not need to write code, but you do need to say what finished means and make the AI prove it got there. Plan first, keep ten real test cases for each AI helper, and write every mistake into the instructions. Run two or three helpers you trust, not ten you have to babysit, and retry your failed ideas whenever a better model comes out."
+   "t": "You don’t need to write code. You do need to say what finished means and make the AI prove it got there. Run two or three helpers you trust, not ten you have to babysit."
   }
  ],
  "parts": [
@@ -27,7 +27,7 @@
        "b": "Make the AI check its own work.",
        "t": "The slow part now is you checking. Willison asks for red/green TDD, which means write a test, watch it fail, then write the code until it passes <a class=\"cite\" data-l=\"c0552\">Apr 2026</a>. Fiona Fung does the same with bugs <a class=\"cite\" data-l=\"c0452\">Jun 2026</a>. One engineer Embiricos describes kept asking Codex why it could not verify its work, and had it fix that <a class=\"cite\" data-l=\"c0755\">Dec 2025</a>.",
        "k": "Do this",
-       "d": "On your next bug, ask for a test that shows it. Accept the fix only after you see the failing run and the passing run."
+       "d": "On your next bug, watch the test fail before the fix and pass after it."
       },
       {
        "b": "Keep a small test set for every AI helper.",
@@ -51,7 +51,7 @@
        "b": "When it is stuck, stop arguing and change something.",
        "t": "Ben Mann’s success rate is much higher starting over than pushing on <a class=\"cite\" data-l=\"c1123\">Jul 2025</a>. Guillermo Rauch asks for a different approach, then tries a different company’s AI <a class=\"cite\" data-l=\"c1373\">Apr 2025</a>. Chip Huyen watched AI rewrite code when the real cause was the pricing plan of a hosting service <a class=\"cite\" data-l=\"c0880\">Oct 2025</a>.",
        "k": "Do this",
-       "d": "After two failed fixes, ask for causes outside the code, such as plan limits and permissions. Then open a new session with the original request and a line on what failed."
+       "d": "After two failed fixes, check permissions and plan limits. Then restart with the original request and a line on what failed."
       },
       {
        "b": "Have a second AI review what you cannot read.",
