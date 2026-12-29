@@ -4,8 +4,8 @@
 
 **Open it: https://k3sava.github.io/every-hat/**
 
-- Every hat, face and stroke is drawn live by code. `src/pen.js` is the pen, `src/hats.js` holds the hats, `src/stage.js` stacks them and lets them sway. No page loads a picture file.
-- The lessons were read and written with AI, in plain words, each with its guest, date and time. "Do this" lines are suggestions, not the guest's words.
+- Every hat, face and stroke is drawn live by code. `src/pen.js` is the pen, `src/hats.js` holds the hats, `src/stage.js` stacks them and lets them sway. No page loads a picture file. The drawing code was written with AI; Gemini did the current hats and layout.
+- The lessons were read and written with AI, in plain words, each with its guest, date and time. "Do this" lines are suggestions, not the guest's words. Codex edited the copy, and every edit was read against the original before it went in.
 - `src/data/answers.json` holds the answers. Each names the lessons it rests on, and the build stops if one is missing.
 - Every page is plain HTML that reads with scripts off. Short lesson pages that repeat an episode page say `noindex`; the strongest, and those an answer cites, are listed for search.
 - Made by a listener. Free to read, and not connected with Lenny Rachitsky or the podcast. The transcripts belong to Lenny and are not in here.
