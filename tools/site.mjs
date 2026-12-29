@@ -16,7 +16,7 @@ const from = trial || S + 'data/answers.json', A = fs.existsSync(from) ? JSON.pa
 const used = a => [...new Set([...(a.steps || []).flatMap(s => s.l || []), ...(a.evidence || []).map(x => x.l), ...(a.more || [])])];
 A.forEach(a => { if (!JOB[a.j]) throw Error(`${a.id}: no such hat ${a.j}`); used(a).forEach(id => { if (!byId[id]) throw Error(`${a.id}: no such lesson ${id}`); }); });
 A.sort((a, b) => JOBS.indexOf(JOB[a.j]) - JOBS.indexOf(JOB[b.j]));
-const Q = A.map(a => ({ id: a.id, j: a.j, q: a.q, short: a.short, l: used(a) }));
+const Q = A.map(a => ({ id: a.id, j: a.j, q: a.q, short: a.short, l: used(a), ...(a.find ? { k: a.find } : {}) }));
 
 /* ---- which lessons search engines are asked to list ----
    Every lesson is printed whole on its episode's page, so a page of its own is a near copy of about a hundred words.

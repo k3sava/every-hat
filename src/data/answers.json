@@ -46,6 +46,7 @@
    "product-market-fit",
    "first-customers"
   ],
+  "find": "idea worth validat demand build before prototype waitlist problem pay test validate validation startup idea",
   "more": [
    "c0341",
    "c0750"
@@ -97,6 +98,7 @@
    "explain-what-you-do",
    "product-market-fit"
   ],
+  "find": "interview ask customer question last time past story listen talk users ",
   "more": [
    "c1723"
   ]
@@ -148,6 +150,7 @@
    "idea-worth-building",
    "explain-what-you-do"
   ],
+  "find": "product-market fit market pull disappointed retention signs pmf",
   "more": [
    "c0724",
    "c1267"
@@ -198,6 +201,7 @@
    "what-to-charge",
    "prospect-went-quiet"
   ],
+  "find": "first ten customers early network friends outbound hand founder-led sell clients client lead leads find get",
   "more": [
    "c2438"
   ]
@@ -248,6 +252,7 @@
    "prospect-went-quiet",
    "explain-what-you-do"
   ],
+  "find": "cold email reply outreach message subject linkedin outbound nobody replies reply ignore ignored emails dm",
   "more": [
    "c0033",
    "c0019",
@@ -300,6 +305,7 @@
    "what-to-charge",
    "say-no"
   ],
+  "find": "stall quiet no decision follow deal indecision prospect ghost next step call ghost ghosted ghosting silent silence chasing follow-up followup invoice",
   "more": [
    "c0056"
   ]
@@ -350,6 +356,7 @@
    "explain-what-you-do",
    "build-a-community"
   ],
+  "find": "channel one marketing start focus seo ads content small ",
   "more": [
    "c3095",
    "c0022",
@@ -401,6 +408,7 @@
    "customer-interview-questions",
    "cold-email"
   ],
+  "find": "position explain category competitive alternative message words what you do clear positioning messaging pitch one-liner tagline",
   "more": [
    "c1182"
   ]
@@ -449,7 +457,8 @@
    "explain-what-you-do",
    "what-to-charge",
    "which-marketing-channel"
-  ]
+  ],
+  "find": "landing page headline homepage website copy conversion visitor website homepage convert conversions"
  },
  {
   "id": "customers-leaving",
@@ -497,6 +506,7 @@
    "product-market-fit",
    "what-to-charge"
   ],
+  "find": "churn retention cancel leave keep customers renew cancelling retention churned unsubscribe",
   "more": [
    "c2472"
   ]
@@ -547,6 +557,7 @@
    "word-of-mouth",
    "product-market-fit"
   ],
+  "find": "onboarding activation aha first new users setup habit signup ",
   "more": [
    "c2320"
   ]
@@ -597,6 +608,7 @@
    "build-a-community",
    "which-marketing-channel"
   ],
+  "find": "referral word mouth share invite recommend talk viral referrals viral recommend",
   "more": [
    "c3867",
    "c0948"
@@ -648,6 +660,7 @@
    "customers-leaving",
    "negotiate-salary"
   ],
+  "find": "price pricing charge raise willingness pay tier discount value prices raise rate rates fee fees quote expensive cheap freelance",
   "more": [
    "c3067",
    "c2834",
@@ -700,6 +713,7 @@
    "simple-strategy",
    "good-enough-to-ship"
   ],
+  "find": "prioriti build next roadmap bets choose impact feature backlog roadmap features prioritise prioritize backlog",
   "more": [
    "c0554",
    "c3936"
@@ -751,6 +765,7 @@
    "too-much-to-do",
    "numbers-to-track"
   ],
+  "find": "strategy page choices diagnosis write plan simple say no focus ",
   "more": [
    "c4058",
    "c2076"
@@ -802,6 +817,7 @@
    "ai-design-not-generic",
    "skills-that-matter"
   ],
+  "find": "taste learn copy great examples look study ",
   "more": [
    "c1890",
    "c0136",
@@ -854,6 +870,7 @@
    "what-to-build-next",
    "missed-deadlines"
   ],
+  "find": "ship quality good enough polish craft perfect release ",
   "more": [
    "c1318",
    "c2137"
@@ -904,6 +921,7 @@
    "better-ai-results",
    "landing-page"
   ],
+  "find": "ai design generic slop same look reference style slop bland looks same",
   "more": [
    "c2835"
   ]
@@ -955,6 +973,7 @@
    "better-ai-results",
    "ai-agent-access"
   ],
+  "find": "non-technical code vibe coding build app prototype lovable start plan vibe coding no-code nocode",
   "more": [
    "c1020",
    "c1776",
@@ -1006,6 +1025,7 @@
    "ai-design-not-generic",
    "build-app-without-coding"
   ],
+  "find": "prompt context examples ai results instructions model better claude ",
   "more": [
    "c0682"
   ]
@@ -1056,6 +1076,7 @@
    "build-app-without-coding",
    "prompt-injection"
   ],
+  "find": "eval test check errors ai output review look at ",
   "more": [
    "c0877",
    "c1017"
@@ -1106,7 +1127,8 @@
    "prompt-injection",
    "client-security-questions",
    "one-person-company"
-  ]
+  ],
+  "find": "agent access permission email files delete data allow limit "
  },
  {
   "id": "prompt-injection",
@@ -1155,6 +1177,7 @@
    "client-security-questions",
    "check-ai-work"
   ],
+  "find": "injection attack malicious agent instructions trick jailbreak ",
   "more": [
    "c0551"
   ]
@@ -1203,7 +1226,8 @@
    "ai-agent-access",
    "prompt-injection",
    "first-customers"
-  ]
+  ],
+  "find": "security client customers compliance soc trust enterprise data questionnaire soc gdpr privacy compliance"
  },
  {
   "id": "too-much-to-do",
@@ -1250,6 +1274,7 @@
    "time-to-focus",
    "say-no"
   ],
+  "find": "priorit focus everything overwhelm list time important one thing week busy overwhelmed overwhelm too much chaos juggling prioritise prioritize",
   "more": [
    "c3655"
   ]
@@ -1300,6 +1325,7 @@
    "good-enough-to-ship",
    "say-no"
   ],
+  "find": "deadline late estimate scope plan project slip appetite late deadline estimates",
   "more": [
    "c3277",
    "c1803"
@@ -1352,6 +1378,7 @@
    "customers-leaving",
    "product-market-fit"
   ],
+  "find": "metric north star track number measure input dashboard kpi kpis analytics metrics okr",
   "more": [
    "c1255",
    "c3040"
@@ -1402,6 +1429,7 @@
    "first-hire",
    "public-speaking"
   ],
+  "find": "feedback hard conversation candor honest criticism tell criticism difficult conversation",
   "more": [
    "c3464"
   ]
@@ -1451,6 +1479,7 @@
    "too-much-to-do",
    "prospect-went-quiet"
   ],
+  "find": "say no decline request refuse yes boss client ",
   "more": [
    "c2229"
   ]
@@ -1499,7 +1528,8 @@
    "one-person-company",
    "too-much-to-do",
    "hard-feedback"
-  ]
+  ],
+  "find": "first hire hiring when early contractor team recruit employee contractor freelancer delegate assistant"
  },
  {
   "id": "public-speaking",
@@ -1546,7 +1576,8 @@
    "tell-a-story",
    "writing-people-read",
    "hard-feedback"
-  ]
+  ],
+  "find": "speaking talk stage nervous voice audience rehearse present presentation presenting stage"
  },
  {
   "id": "writing-people-read",
@@ -1594,6 +1625,7 @@
    "tell-a-story",
    "landing-page"
   ],
+  "find": "write writing short memo reader edit clear sentence ",
   "more": [
    "c0409"
   ]
@@ -1644,6 +1676,7 @@
    "writing-people-read",
    "explain-what-you-do"
   ],
+  "find": "story storytelling pitch tension narrative listener change ",
   "more": [
    "c2496",
    "c3643"
@@ -1695,6 +1728,7 @@
    "too-much-to-do",
    "imposter-syndrome"
   ],
+  "find": "burnout rest energy tired overwork stress sustain exhausted stressed stress overworked tired",
   "more": [
    "c1822"
   ]
@@ -1745,6 +1779,7 @@
    "public-speaking",
    "quit-my-job"
   ],
+  "find": "impostor imposter doubt confidence inner critic fear voice imposter fraud confidence anxious",
   "more": [
    "c2042",
    "c1871"
@@ -1794,7 +1829,8 @@
    "too-much-to-do",
    "avoid-burnout",
    "missed-deadlines"
-  ]
+  ],
+  "find": "calendar time block focus deep meetings morning distraction hours distracted distraction productivity procrastinate procrastination"
  },
  {
   "id": "stand-out-for-a-job",
@@ -1841,6 +1877,7 @@
    "tell-a-story",
    "skills-that-matter"
   ],
+  "find": "apply application stand out resume portfolio referral hiring manager role cv resume hired interview hire me",
   "more": [
    "c3881"
   ]
@@ -1891,6 +1928,7 @@
    "what-to-charge",
    "get-promoted"
   ],
+  "find": "negotiat salary offer equity compensation ask counter pay raise offer",
   "more": [
    "c0029",
    "c1906",
@@ -1942,6 +1980,7 @@
    "stand-out-for-a-job",
    "skills-that-matter"
   ],
+  "find": "promot next level manager scope visib career sponsor ",
   "more": [
    "c0108"
   ]
@@ -1992,6 +2031,7 @@
    "one-person-company",
    "get-promoted"
   ],
+  "find": "ai jobs replace work automate employment unemploy replace replaced",
   "more": [
    "c0722"
   ]
@@ -2042,6 +2082,7 @@
    "develop-taste",
    "one-person-company"
   ],
+  "find": "skills matter ai judgment taste human future learn valuable ",
   "more": [
    "c2776"
   ]
@@ -2092,6 +2133,7 @@
    "ai-agent-access",
    "customers-leaving"
   ],
+  "find": "one person company solo agents team small run alone employees ",
   "more": [
    "c4168",
    "c0456"
@@ -2143,6 +2185,7 @@
    "idea-worth-building",
    "first-customers"
   ],
+  "find": "quit job start company leave savings risk side resign full-time leap",
   "more": [
    "c3667"
   ]
@@ -2192,7 +2235,8 @@
    "quit-my-job",
    "what-to-charge",
    "first-customers"
-  ]
+  ],
+  "find": "bootstrap raise venture funding investors profitable money vc funding investor"
  },
  {
   "id": "build-a-community",
@@ -2240,6 +2284,7 @@
    "word-of-mouth",
    "first-customers"
   ],
+  "find": "community audience newsletter following members podcast grow creator followers newsletter",
   "more": [
    "c2569",
    "c3649"
