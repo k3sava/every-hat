@@ -23,5 +23,5 @@
 @media (max-width: 760px) {
   .qlist, .evidence ul { grid-template-columns: minmax(0, 1fr); } .qlist a { min-height: 72px; padding: 16px 0 14px; } .qlist a:has(.hat) { grid-template-columns: 72px minmax(0, 1fr); gap: 0 14px; padding: 10px 0; } .qlist .hat { width: 72px; height: 52px; }
   .steps li { grid-template-columns: 40px minmax(0, 1fr); gap: 0 10px; padding: 18px 0; } .steps li::before { font-size: 44px; }
-  .hero .find.big { margin-top: 16px; } .ask .portrait { height: 220px; }
+  .hero .find.big { margin-top: 16px; } .ask .words { padding-bottom: 16px; } .ask .portrait { height: 250px; }
 }
