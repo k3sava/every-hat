@@ -1,0 +1,1078 @@
+every hat: 45 questions founders ask, answered
+https://k3sava.github.io/every-hat/questions/
+
+Lessons from 373 episodes of Lenny’s Podcast (June 2022 to December 2026), for a founder who does every job alone. Written with AI from the transcripts, with every quotation matched to its transcript. Made by a listener, not connected with Lenny Rachitsky. “Do this” lines are suggestions, not the guests’ words.
+
+============================================================
+How do I know if my idea is worth building?
+https://k3sava.github.io/every-hat/q/idea-worth-building/
+
+Try to sell it before you build it. If a few strangers hand over money, a login or a file for a rough version, build. If they only say nice things, don’t.
+
+Do this
+1. Write one page that makes the promise and names the price, then show it to five likely buyers and ask for a pre-order.
+2. Do the job by hand for the first people who say yes, and note every step that breaks.
+3. Set a five-day limit: a rough working version by day four, five target people using it on day five.
+
+Who says so
+- A team planned three years and $18 million of work on more efficient data center equipment. Buyers shown only a brochure laughed, because someone else pays the running costs.
+  Eric Ries, Oct 2023, at 40:13 (https://k3sava.github.io/every-hat/l/c2766/)
+- Gojek tested a $10 subscription with 100 drivers in a WhatsApp group and vouchers added by hand. It learned the sales rate with nothing built.
+  Crystal Widjaja, Jul 2022, at 14:46 (https://k3sava.github.io/every-hat/l/c3936/)
+- Wealthfront heard strong yeses to its prototypes of automatic money management. After launch it helped existing customers save more, but few people came for it.
+  Chris Hutchins, Dec 2022, at 11:43 (https://k3sava.github.io/every-hat/l/c3578/)
+
+Where guests disagree
+Eric Ries and Tara Seshan test the promise first, with a brochure or a pitch. Elena Verna builds a rough version first, because an idea that sounds brilliant often loses its magic once you can see it. If it takes an hour to build, build it. If it takes a month, sell it first.
+
+Watch out
+Compliments aren’t demand. Count deposits, logins and files handed over. If people buy your thing for its look or feel, let them touch it or try it first.
+
+============================================================
+What should I ask in a customer interview?
+https://k3sava.github.io/every-hat/q/customer-interview-questions/
+
+Ask about the last time they did the thing, then keep asking what happened next. Skip “would you use this?”, because people are polite and bad at guessing.
+
+Do this
+1. Open with “tell me about the last time you…”, then ask only “what happened next?” for as long as they’ll talk.
+2. Ask them to share their screen while they do it. Say nothing, and note each time they apologise.
+3. Finish with “what should I have asked you?” and stay quiet for ten seconds.
+
+Who says so
+- Asked what they like, people make up a quick answer. Asked for the last real time, they show you where they got stuck.
+  Teresa Torres, Jun 2022, at 15:01 (https://k3sava.github.io/every-hat/l/c4018/)
+- People can’t list their top three problems on request, but they love telling stories about themselves.
+  Gokul Rajaram, Jun 2022, at 52:56 (https://k3sava.github.io/every-hat/l/c4072/)
+- Asking customers what they love is easy. Ask what they hate, and the useful answer comes after the silence.
+  Brian Halligan, Feb 2026, at 57:22 (https://k3sava.github.io/every-hat/l/c0630/)
+
+Watch out
+Listen to what they ask you, too. Raaz Herzberg heard “interesting, tell me more” about the wrong idea. With the right one, people asked the price and when they could start.
+
+============================================================
+How do I know if I have product-market fit?
+https://k3sava.github.io/every-hat/q/product-market-fit/
+
+Ask recent users how they’d feel if they could no longer use it. Around 40% saying “very disappointed” is a good early sign. People coming back is the real proof.
+
+Do this
+1. Send that one question to everyone who used it at least twice in the last two weeks. Aim for 30 replies.
+2. Read what the “very disappointed” group says first, and ask them why.
+3. Name one person who would write within an hour if it broke. If you can’t, it’s nice to have, not needed.
+
+Who says so
+- Ellis treats about 40% “very disappointed” as an early sign of real demand, not a firm line.
+  Sean Ellis, Sep 2024, at 0:07 (https://k3sava.github.io/every-hat/l/c1975/)
+- Nubank holds out for 50% in Brazil, because people there answer politely.
+  Jag Duggal, May 2024, at 16:09 (https://k3sava.github.io/every-hat/l/c2239/)
+- Weinstein’s start-up went down for up to 20 minutes and hardly anyone wrote in. A year later that looked like the warning it was.
+  Jeff Weinstein, Jul 2024, at 18:11 (https://k3sava.github.io/every-hat/l/c2112/)
+
+Where guests disagree
+Matt MacInnis says no amount of marketing makes people want something. Krithika Shankarraman says plenty of interest with few sales can mean you’re explaining it badly. Rewrite the explanation once before you give up on the product.
+
+Watch out
+With ten replies the score is a hint, not a measurement. It also suits one-off purchases badly.
+
+============================================================
+How do I get my first ten customers?
+https://k3sava.github.io/every-hat/q/first-customers/
+
+By hand. Write to people you chose one by one, do the work for them yourself, and expect most messages to get no answer.
+
+Do this
+1. Write down ten buyers’ names, the message you’ll send and the price before you build more.
+2. Send at least 150 hand-picked messages before you judge the offer.
+3. On sales calls, pitch in batches of ten. Between batches, fix the one question you fumbled.
+
+Who says so
+- Serrano sends 150 to 250 personal messages to find five or six people, and that is with paid work on offer.
+  Hector Serrano, Nov 2026, at 31:47 (https://k3sava.github.io/every-hat/l/c0018/)
+- Companies buy services all the time, while new software scares them. Sell it as done-for-you first, then hand over the tool.
+  Jen Abel, Nov 2025, at 40:13 (https://k3sava.github.io/every-hat/l/c0845/)
+- The first 10 to 50 customers who find you without knowing you show how the next thousand will want to buy.
+  Jason Lemkin, Feb 2024, at 7:34 (https://k3sava.github.io/every-hat/l/c2465/)
+
+Watch out
+Your first customers can pull you off course. Before you say yes to a request, ask whether ten future customers would pay for it too.
+
+============================================================
+How do I write a cold email that gets a reply?
+https://k3sava.github.io/every-hat/q/cold-email/
+
+Two or three lines about one thing you noticed about them, then a small ask. If the opening would fit 100 other people, delete it.
+
+Do this
+1. Replace your first line with something only this person would recognise.
+2. Test three subject lines on 60 people. Name a different painful job in each, and keep the email the same.
+3. Plan three follow-ups now, before you send the first one. Stop sooner if they ask.
+
+Who says so
+- A client’s AI outreach had the right name, link and facts. “Given your background” still marked it as mass mail.
+  Hamel Husain & Shreya Shankar, Sep 2025, at 1:32:55 (https://k3sava.github.io/every-hat/l/c0958/)
+- Retool got no interest as a better Excel. With the subject line “build internal tools easily”, technology chiefs began replying.
+  Nabeel S. Qureshi, May 2025, at 44:48 (https://k3sava.github.io/every-hat/l/c1311/)
+- Mansuri emailed Facebook’s Sheryl Sandberg nine pages comparing Facebook with its rivals. A reply came within hours, then a large deal.
+  Sahil Mansuri, Dec 2022, at 1:01:28 (https://k3sava.github.io/every-hat/l/c3617/)
+
+Where guests disagree
+Rob Snyder opens with an odd true fact about the sender. Hector Serrano opens by praising the other person’s work. Neither starts with the pitch.
+
+Watch out
+Most cold emails fail even when they’re good. Try to find someone who can introduce you first, because someone who has ignored you once finds it easier to ignore you again.
+
+============================================================
+What do I do when a prospect goes quiet?
+https://k3sava.github.io/every-hat/q/prospect-went-quiet/
+
+Give them an easy way to say no. Quote back what they told you mattered, ask if that has changed, and offer a smaller first step.
+
+Do this
+1. Send this today: “I sense this may not be the right time. Did I misread that?”
+2. Work out if they don’t see the problem or fear the choice. Show the first group what waiting costs, and offer the second a safer start.
+3. From now on, book the next call before this one ends.
+
+Who says so
+- Of deals lost to no decision, 56% of buyers wanted to buy but froze. The other 44% preferred what they already had.
+  Matt Dixon, May 2024, at 47:17 (https://k3sava.github.io/every-hat/l/c2208/)
+- Across 2.5 million recorded sales calls, using fear of missing out to push a buyer who had already said yes made things worse 87% of the time.
+  Matt Dixon, May 2024, at 0:12 (https://k3sava.github.io/every-hat/l/c2207/)
+- Four of five deals fail the first time, even for good sellers. One of Atrium’s biggest customers said no three or four times first.
+  Pete Kazanjy, Dec 2022, at 59:21 (https://k3sava.github.io/every-hat/l/c3591/)
+
+Watch out
+Don’t add a deadline or a discount to a nervous buyer. They fear being blamed for a mistake, and pressure adds to it.
+
+============================================================
+Which marketing channel should I start with?
+https://k3sava.github.io/every-hat/q/which-marketing-channel/
+
+Start with one: the place your last few customers came from. If you have no customers yet, talk to people directly and leave ads and search for later.
+
+Do this
+1. Count where your last ten orders and last five leads came from. Put this month’s hours into the top one.
+2. If it’s a place you can post, and your buyers read it, post twice a week for four weeks: one number, one mistake, one lesson.
+3. If nobody responds after a month, change the channel, not only the wording.
+
+Who says so
+- Paid ads and a $2,000 influencer post did nothing for Shlomo. Honest LinkedIn posts did, starting from a few thousand contacts.
+  Maor Shlomo, Jul 2025, at 55:39 (https://k3sava.github.io/every-hat/l/c1159/)
+- For years Snowflake kept one billboard on one road. A small steady spend beats a wide short one.
+  Carilu Dietrich, Apr 2023, at 21:35 (https://k3sava.github.io/every-hat/l/c3230/)
+- Early companies panic when one channel brings 80% of new users. Timen tells them to push harder there while the total is small.
+  Yuriy Timen, Sep 2022, at 40:25 (https://k3sava.github.io/every-hat/l/c3865/)
+
+Where guests disagree
+Sri Batchu leaves paid ads until late, because they cost more and need customer knowledge you don’t have yet. Hector Serrano likes small ads early, to learn which message works on strangers, but only once the product is already growing.
+
+Watch out
+One channel is right while you’re small and risky once you’re big. If over half your visitors come from one place, start an email list you own.
+
+============================================================
+How do I explain what my product does?
+https://k3sava.github.io/every-hat/q/explain-what-you-do/
+
+Use your customers’ words, not yours. Say it out loud to a friend, write down exactly what you said, and cut until it’s one sentence.
+
+Do this
+1. Ask ten people who know your business: “In one sentence, what do I do?” Compare the answers.
+2. Count the reasons customers give in 20 messages or reviews. Lead with the most common one.
+3. Record yourself explaining it in 20 seconds. Use that as your opening line.
+
+Who says so
+- If ten people describe you ten ways, the problem is your positioning, and no logo fixes that.
+  Arielle Jackson, Aug 2022, at 51:23 (https://k3sava.github.io/every-hat/l/c3892/)
+- People explain a confusing document clearly in one breath when you ask what it means. That spoken line is the text.
+  Maggie Crowley, Nov 2023, at 12:10 (https://k3sava.github.io/every-hat/l/c2745/)
+- What you find coolest about your product is usually not what customers care about.
+  Georgiana Laudi, Sep 2022, at 52:06 (https://k3sava.github.io/every-hat/l/c3803/)
+
+Watch out
+A clear description and a good name are two jobs. David Placek warns that a name which only describes what you do disappears among its rivals.
+
+============================================================
+How do I write a landing page that works?
+https://k3sava.github.io/every-hat/q/landing-page/
+
+Make the headline and the button make sense on their own, on a phone. Take the words from what customers told you, not from a famous company’s page.
+
+Do this
+1. Ask five buyers what they get from you, then why that matters to them. Try the second answer as your headline, word for word.
+2. Open the page on your phone and cover everything but the headline and the button. If those two don’t make sense together, rewrite both.
+3. Turn the five questions buyers keep asking into answers on the page.
+
+Who says so
+- Xobni users kept writing that they were drowning in email. “Drowning in email?” became the line that worked.
+  Sean Ellis, Sep 2024, at 15:43 (https://k3sava.github.io/every-hat/l/c1977/)
+- One campaign page went from 3% to 12% in a day with a phone-first layout, less copy and a button that finishes the headline.
+  Gina Gotthilf, Oct 2023, at 21:58 (https://k3sava.github.io/every-hat/l/c2799/)
+- Someone planned to copy a Dropbox page they admired. It hadn’t been touched in ten years and performed badly.
+  Elena Verna, Jan 2025, at 33:02 (https://k3sava.github.io/every-hat/l/c1573/)
+
+Watch out
+With only a few visitors a day, a split test tells you nothing. Show the page to five people and ask what it says.
+
+============================================================
+How do I stop customers leaving?
+https://k3sava.github.io/every-hat/q/customers-leaving/
+
+Find out why the last five left and fix only that. Often it’s something dull, like a failed card or no way to pause, or they were the wrong customers to begin with.
+
+Do this
+1. Ask your last five leavers why. If the reason is temporary, offer “pause for a month” beside “cancel”.
+2. Set up automatic emails for expiring and failed cards.
+3. List who stays longest and what they share. Aim your selling at people like them.
+
+Who says so
+- Failed cards, plan length and clumsy cancelling cause about 25 to 40% of lost subscribers once a product works, by Campbell’s count.
+  Patrick Campbell, Feb 2023, at 24:38 (https://k3sava.github.io/every-hat/l/c3432/)
+- A beer subscription’s customers were cancelling because they still had too much beer. A pause button cut the losses.
+  Crystal Widjaja, Jul 2022, at 38:58 (https://k3sava.github.io/every-hat/l/c3939/)
+- Add 100 customers a month and lose 5% each month, and you can never pass 2,000.
+  Jason Cohen, Jan 2026, at 16:10 (https://k3sava.github.io/every-hat/l/c0668/)
+
+Where guests disagree
+Patrick Campbell points at the billing, once the product works. Madhavan Ramanujam fixes who you sell to, and says a discount at the exit only buys about six months. Do the billing this week, then look at who you sell to.
+
+Watch out
+Don’t hide the cancel button. Jason Lemkin says tricks and price rises you haven’t earned undo your growth. And take Campbell’s 25 to 40% with care, because ProfitWell sold products that fix this.
+
+============================================================
+How do I get new users to stick around?
+https://k3sava.github.io/every-hat/q/new-users-stick/
+
+Get them to one small win in the first few minutes. Find the first thing that made your keenest users stay, and clear everything else out of the way.
+
+Do this
+1. Sit with your next ten new users on a five-minute call. Let them drive, and note what each one tries first.
+2. Replace the empty first screen with one easy step that takes five seconds.
+3. Take any upsell out of your first message. Put the step to a first good result there instead.
+
+Who says so
+- New Canva users froze at an empty page. Told to search for a monkey and drag it in, they had a design a few steps later.
+  Cameron Adams, Jun 2024, at 41:38 (https://k3sava.github.io/every-hat/l/c2197/)
+- Instagram pushed celebrities at newcomers, who left months later when their own first post got no reply. Suggesting real friends changed that.
+  Bangaly Kaba, May 2024, at 1:18:03 (https://k3sava.github.io/every-hat/l/c2222/)
+- Etsy’s faster sign-up opened many shops that never sold. Slowing sellers down got them to a first sale sooner.
+  Nickey Skarstad, Jul 2022, at 13:06 (https://k3sava.github.io/every-hat/l/c3977/)
+
+Where guests disagree
+Canva made the start as easy as possible. Etsy made it slower on purpose. Both aimed at the first real win, so add a step only if it makes that win more likely.
+
+Watch out
+Ignore dashboards and split tests at this size. With four users, Dalton Caldwell says, they waste your time.
+
+============================================================
+How do I get customers to tell other people?
+https://k3sava.github.io/every-hat/q/word-of-mouth/
+
+Make one part of it surprising enough to mention, then make your happiest customers happier. A referral reward only speeds up talk that is already happening.
+
+Do this
+1. Ask your last ten customers how they heard of you and what words were used. Improve the detail they repeat.
+2. Ask for a score out of ten and one reason. Work on what would turn the eights into nines.
+3. Add a small surprise that isn’t on the box, and see if people mention it. If not, try another.
+
+Who says so
+- At Wise, each step up in a customer’s score, from 7 to 10, roughly doubled how many friends they invited.
+  Nilan Peiris, Sep 2023, at 12:00 (https://k3sava.github.io/every-hat/l/c2881/)
+- Dropbox already had strong word of mouth before its famous reward. Copycats add rewards to products nobody talks about.
+  Sean Ellis, Sep 2024, at 1:14:56 (https://k3sava.github.io/every-hat/l/c1983/)
+- Nobody praises a product for doing exactly what it promised. Tesla owners talk about the hidden jokes.
+  Scott Belsky, May 2023, at 15:09 (https://k3sava.github.io/every-hat/l/c3187/)
+
+Where guests disagree
+Some products spread because they get better as more people join. Yuriy Timen says that is there from day one or not at all. If yours is for one person, skip the invite button. A “give one, get one” offer can still work if people love it.
+
+Watch out
+People stay silent about help they’re embarrassed to need. Give them a result they’re proud to show.
+
+============================================================
+How much should I charge?
+https://k3sava.github.io/every-hat/q/what-to-charge/
+
+Start from what the result is worth to the buyer, or what they’d spend without you. Your hours and costs are your problem, not theirs.
+
+Do this
+1. Ask ten prospects which price feels acceptable, which feels expensive and which feels absurd. Look for the number where many switch from acceptable to expensive.
+2. Quote against the cost of doing it another way, such as the hire they’d need, and say so out loud.
+3. Once customers like you, raise the price once a year, starting with new customers.
+
+Who says so
+- Fin charges 99 cents for each customer question it solves, though each one first cost $1.20 to run. McCabe set the price by what buyers would happily pay, and costs then fell. If you’re on your own, cap the loss.
+  Eoghan McCabe, Aug 2025, at 24:49 (https://k3sava.github.io/every-hat/l/c1044/)
+- “Acceptable” is the price people love. “Expensive” is fair value. The answers show a cliff just past certain numbers.
+  Madhavan Ramanujam, Dec 2022, at 26:18 (https://k3sava.github.io/every-hat/l/c3606/)
+- What you charge for matters more than the number. When the bill follows the value, Campbell sees about 20 to 25% fewer cancellations.
+  Patrick Campbell, Feb 2023, at 20:47 (https://k3sava.github.io/every-hat/l/c3430/)
+
+Where guests disagree
+Madhavan Ramanujam and Julia Schottenstein ask buyers about prices. Karri Saarinen let beta users choose their own, and got confidence that people would pay but not a price.
+
+Watch out
+Your first price becomes the ceiling. If you give an early discount, write the full price beside it.
+
+============================================================
+How do I decide what to build next?
+https://k3sava.github.io/every-hat/q/what-to-build-next/
+
+Build what several real customers ask for while they watch you make it. Halve the list, halve it again, and finish what’s left properly.
+
+Do this
+1. Show eight customers rough work for 15 minutes a week. Build only what several of them want.
+2. Write the launch headline and three messages first. Drop any feature that supports none of them.
+3. Plan features for 90 days. After that, write down only the problems.
+
+Who says so
+- Every Gong team shows weekly progress to about 12 customers. Requests start repeating at seven to nine people, and Gong says over 95% of what it builds gets heavy use.
+  Eilon Reshef, Jan 2025, at 14:30 (https://k3sava.github.io/every-hat/l/c1620/)
+- Teams usually plan 10 to 100 times more work than the test needs. If your market demands polish, build one feature at that polish.
+  Eric Ries, Oct 2023, at 31:29 (https://k3sava.github.io/every-hat/l/c2765/)
+- Feature plans break when technology shifts. The struggles people have last for years.
+  Bob Moesta, Aug 2023, at 9:06 (https://k3sava.github.io/every-hat/l/c2976/)
+
+Where guests disagree
+Simon Willison builds three versions and picks one, since rough versions are now almost free. Crystal Widjaja sells the feature by hand first and builds nothing. Sell first if you doubt anyone wants it. Build three if you doubt how it should work.
+
+Watch out
+Customers who help you build may love it and still not pay. Ask for money before you call it finished.
+
+============================================================
+What should a simple strategy say?
+https://k3sava.github.io/every-hat/q/simple-strategy/
+
+One page: the problem holding you back, the few things you’ll do about it, and what you won’t do. If nobody sensible could disagree with it, it isn’t a strategy.
+
+Do this
+1. Finish this sentence three ways: “We don’t have enough clients because…”. Check which one your last ten leads support.
+2. Write three to five actions for the next six months. Delete every line that is a goal.
+3. Add three “we will not” lines, and read them before you accept new work.
+
+Who says so
+- Rumelt now tells people to drop the word strategy and write an action agenda. Mission and vision don’t have to come first.
+  Richard Rumelt, Jan 2024, at 1:01:48 (https://k3sava.github.io/every-hat/l/c2524/)
+- “Be the best” commits you to nothing. If the opposite of your strategy sounds silly, start again.
+  Adam Mosseri, Jul 2026, at 25:18 (https://k3sava.github.io/every-hat/l/c0438/)
+- Without the reasons, people can follow a tidy plan and still not know why. That happened to Janakiraman at Headspace.
+  Chandra Janakiraman, Jan 2025, at 14:27 (https://k3sava.github.io/every-hat/l/c1557/)
+
+Where guests disagree
+Richard Rumelt starts from the problem. Jackie Bavaro starts from a picture of the future and works back. Start from the problem if money is short this year.
+
+Watch out
+A strategy has to change what a customer does. Roger Martin calls anything else activity.
+
+============================================================
+How do I develop good taste?
+https://k3sava.github.io/every-hat/q/develop-taste/
+
+Look closely at work you love, rank it, and say why. Taste grows from having opinions you can explain, and it can be learned.
+
+Do this
+1. Pick one thing you love, such as book covers. Collect 30 examples, rank them, and write blunt reasons for the top five.
+2. Once a week, take one excellent page or poster apart and list five choices it makes. Use two in your next piece.
+3. Sort your last 20 pieces into great and not great, with one line on why.
+
+Who says so
+- Miller likes how Stripe’s leaders put it: care about a subject long enough to have a strong, informed view. Sitting on the fence isn’t taste.
+  Christopher Miller, Aug 2023, at 1:24:07 (https://k3sava.github.io/every-hat/l/c3012/)
+- Miro’s leaders wrote long documents defining quality, and it stayed hard to explain. Sorting real work into two piles taught it faster.
+  Varun Parmar, Apr 2023, at 41:39 (https://k3sava.github.io/every-hat/l/c3250/)
+- Taste shows in the good things you didn’t ship. A museum that hangs its whole collection has no curator.
+  Peter Sellis, Sep 2026, at 36:17 (https://k3sava.github.io/every-hat/l/c0292/)
+
+Where guests disagree
+Alex Komoroske calls taste the gap between your work and what AI would write. Melvin Johnson says words like taste improve nothing until you turn them into checks you can score. Start with the pile you love, then write the checks from it.
+
+Watch out
+Look outside screens too, or you’ll copy everyone else.
+
+============================================================
+When is my work good enough to ship?
+https://k3sava.github.io/every-hat/q/good-enough-to-ship/
+
+When it does what you said it would for the person you named. Write down what done means before you start, then ship when every line is true.
+
+Do this
+1. Write five lines that mean done. New wishes go into the next version’s list.
+2. Split the list in two: things that stop someone reaching the result, and things they might ask for later. Fix only the first.
+3. Put it on a hidden link by day three and send it to two people, marked “not finished”.
+
+Who says so
+- Quality means it meets the spec, not that it’s perfect or fancy. If that isn’t good enough, raise the spec next time.
+  Seth Godin, Dec 2024, at 6:46 (https://k3sava.github.io/every-hat/l/c1675/)
+- ChatGPT shipped ten days after the decision to build it, without chat history. What people do with an AI product only shows after release.
+  Nick Turley, Aug 2025, at 1:12:00 (https://k3sava.github.io/every-hat/l/c1078/)
+- Linear puts a new feature in the live app almost in the first week, visible only to itself, then to one to ten willing customers.
+  Karri Saarinen, Oct 2023, at 9:13 (https://k3sava.github.io/every-hat/l/c2836/)
+
+Where guests disagree
+Nabeel S. Qureshi measures work against the best ever made, because without a great example you settle in the middle. Use that to learn, and Seth Godin’s rule to finish: once it meets the spec, you’re done.
+
+Watch out
+Physical goods are different. Dylan Field says they need quality from day one, because you can’t update them later.
+
+============================================================
+How do I stop AI designs looking generic?
+https://k3sava.github.io/every-hat/q/ai-design-not-generic/
+
+Give it something of your own to start from, and ban the obvious. Left alone, AI heads for the average.
+
+Do this
+1. Name the three most common looks for that kind of page and forbid them before you ask for four directions.
+2. Start from your own drawings, photos or patterns, and let AI only build it.
+3. Name a documented design system, such as a transit map, and have the AI list its rules before it draws. Don’t sell a copy of a company’s own look.
+
+Who says so
+- Models are trained towards a plain default. A second mode opens when you clearly ask for something never seen before.
+  Melvin Johnson, Dec 2026, at 35:50 (https://k3sava.github.io/every-hat/l/c0143/)
+- Code can be checked by running it and design can’t, so models learned design more slowly. Following known patterns makes it look like everyone else’s.
+  Andrew Ambrosino, Jun 2026, at 14:15 (https://k3sava.github.io/every-hat/l/c0065/)
+- Security shows are red, black and fear. Wiz spent the same money on a bright Wizard of Oz booth, and five times as many people stopped as the year before.
+  Raaz Herzberg, Nov 2024, at 40:04 (https://k3sava.github.io/every-hat/l/c1728/)
+
+Watch out
+Don’t sell polish alone. Andrew Ambrosino expects models to get pretty good at design, and Karri Saarinen says looks earn you a glance but never win on their own.
+
+============================================================
+Can I build an app with AI if I can’t code?
+https://k3sava.github.io/every-hat/q/build-app-without-coding/
+
+Yes, if you plan before it codes and keep it away from the risky parts. Use established services for payments, logins and customer data.
+
+Do this
+1. Start with “do not write code yet”. Have it ask you questions and explain the plan until you could explain it to a customer.
+2. Keep four short files: why and for whom, the build order, the design rules and user steps, and a task list.
+3. Before it changes stored data on a live site, export a backup and try the change on a copy.
+
+Who says so
+- Cherny opens about 80% of tasks with one added sentence: do not write code yet.
+  Boris Cherny, Feb 2026, at 1:09:51 (https://k3sava.github.io/every-hat/l/c0612/)
+- Tools that started coding at once caused nasty bugs at payments and databases. Arnovitz made the AI ask questions first.
+  Zevi Arnovitz, Jan 2026, at 9:51 (https://k3sava.github.io/every-hat/l/c0680/)
+- Lovable hired Lazar Jovanovic, who has no technical training, to build with AI all day. It began part-time, and Lovable sells this very skill.
+  Elena Verna, Dec 2025, at 44:18 (https://k3sava.github.io/every-hat/l/c0751/)
+
+Where guests disagree
+Lazar Jovanovic plans for 80% of the time. Alistair Croll says to build several rough versions first and document only the one that works. Croll’s way suits a page you can throw away, and planning suits anything people will rely on.
+
+Watch out
+You can’t judge the code line by line, so test what it does. Pay for a review of anything that holds money or personal data.
+
+============================================================
+How do I get better results from AI?
+https://k3sava.github.io/every-hat/q/better-ai-results/
+
+Show it good examples instead of writing longer instructions, and give it the facts it can’t guess. Then keep a few test requests, so you know if a change helped.
+
+Do this
+1. Save your three best pieces as “request, good answer” pairs. Paste them above every new request of that kind.
+2. Keep one file of voice, past choices and corrections for the AI to read every time.
+3. Save five real requests and what a good answer looks like. Rerun them whenever the prompt or the model changes.
+
+Who says so
+- Pasting a few good pairs into the prompt gives part of the gain of training a custom model, for free. Weil says people don’t do it often enough.
+  Kevin Weil, Apr 2025, at 1:27:39 (https://k3sava.github.io/every-hat/l/c1385/)
+- Users said Claude was “not good at following instructions”. Penn asked for the exact prompts and found about 80% meant one thing, a broken data format.
+  Dianne Penn, Jul 2026, at 45:25 (https://k3sava.github.io/every-hat/l/c0404/)
+- Careful rules written for an older model can hold a newer one back.
+  Tulsee Doshi, Nov 2026, at 36:32 (https://k3sava.github.io/every-hat/l/c0225/)
+
+Watch out
+After a bad mistake, fix the instructions as well as the mistake. Keep a new rule only if the error stops.
+
+============================================================
+How do I check work that AI made?
+https://k3sava.github.io/every-hat/q/check-ai-work/
+
+Check every step it took, not only the end. Test hard where a mistake would hurt someone, and have a person look last.
+
+Do this
+1. Write five plain sentences that must always be true, such as “the order button opens checkout with the right item”. Turn them into checks that run before you publish.
+2. Ask it “why can’t you verify your own work here? Fix that.” Repeat until it opens the page and tests it.
+3. When it’s done, ask in a new message: “Without redoing the work, which three claims look off?” Check those first. It’s a quick filter, not proof.
+
+Who says so
+- All of Cherny’s code is written by Claude, and Claude reviews every change at Anthropic. A person still checks after it.
+  Boris Cherny, Feb 2026, at 16:51 (https://k3sava.github.io/every-hat/l/c0614/)
+- A research report has no single score. Look at the searches it ran, because weak early steps explain a weak ending.
+  Chip Huyen, Oct 2025, at 30:39 (https://k3sava.github.io/every-hat/l/c0876/)
+- In 2023, a study Forsgren cited found that about half of a coder’s time with AI went on reviewing, not writing. Newer agents have changed that split.
+  Nicole Forsgren, Jul 2023, at 51:35 (https://k3sava.github.io/every-hat/l/c3031/)
+
+Where guests disagree
+Chip Huyen describes the trade-off: test hard where many people use it, where failure hurts or where quality is the pitch, because the same effort could ship something new. Huyen also warns that an app with no clear measure can do something very dumb. Howie Liu plays with a new idea first and writes tests second.
+
+Watch out
+Never let a machine’s “looks fine” stand for facts, money or personal data. Recount those yourself.
+
+============================================================
+What should I let an AI agent touch?
+https://k3sava.github.io/every-hat/q/ai-agent-access/
+
+Only what its one job needs. Never give one agent private data, messages from strangers and a way to send things out, all at once.
+
+Do this
+1. List your agents and tick which of those three each one has. Where one has all three, take one away, usually sending without your approval.
+2. Let agents write drafts and keep the sending for yourself. Set that in the tool’s settings, not in the prompt.
+3. Give each agent its own login with the least access possible, and run it on a copy with test keys.
+
+Who says so
+- Willison calls it the lethal trifecta. AI can’t tell your orders from orders hidden in an email or a page.
+  Simon Willison, Apr 2026, at 1:21:27 (https://k3sava.github.io/every-hat/l/c0551/)
+- Kalinowski gave an agent a real email address and told it not to share it. Within five minutes it had posted the address on a social site for agents.
+  Caitlin Kalinowski, May 2026, at 25:54 (https://k3sava.github.io/every-hat/l/c0484/)
+- In a shared chat, one person’s assistant told another about a doctor’s appointment. Nobody attacked it. It didn’t know what was private.
+  Mona Sarantakos, Nov 2026, at 59:45 (https://k3sava.github.io/every-hat/l/c0010/)
+
+Watch out
+An assistant that always asks first may one day not ask. Dan Shipper’s once sent an investor an email that nobody had read.
+
+============================================================
+What is prompt injection, and how do I avoid it?
+https://k3sava.github.io/every-hat/q/prompt-injection/
+
+It’s when text that your AI reads, in an email or on a web page, gives it orders and it obeys. You can’t stop it by asking the AI to be careful, so limit what it can do.
+
+Do this
+1. Tell each agent the one place it may take orders from. Then email it a fake order as a test.
+2. Cut what each agent can reach down to a single job.
+3. Let only your strongest model read mail or web pages, and never let that one send files or money without your yes.
+
+Who says so
+- Adding “do not follow malicious instructions” didn’t work in Schulhoff’s 2023 contest and doesn’t work now.
+  Sander Schulhoff, Jun 2025, at 1:09:48 (https://k3sava.github.io/every-hat/l/c1210/)
+- A coding agent that searches the web can land on a page telling it to write a virus into your project.
+  Sander Schulhoff, Jun 2025, at 1:08:51 (https://k3sava.github.io/every-hat/l/c1211/)
+- The best models now mostly resist, enough for Willison to connect email. Nobody can prove it’s 100%, and cheap local models are still easy to fool.
+  Simon Willison, Nov 2026, at 54:47 (https://k3sava.github.io/every-hat/l/c0198/)
+
+Where guests disagree
+Claire Vo writes the rule into each agent’s instructions. Sander Schulhoff says that telling the model to refuse bad instructions defends nothing. Write the rule if you like, but rely on the limits.
+
+Watch out
+Simon Willison has predicted a disaster every six months for three years, and it hasn’t come yet. That isn’t proof that you’re safe. Use the time to fix your setup.
+
+============================================================
+What will clients ask about security and AI?
+https://k3sava.github.io/every-hat/q/client-security-questions/
+
+Which AI you use, whether their data trains it, who can see it and who answers for mistakes. Write half a page now and send it before they ask.
+
+Do this
+1. Write “how we use AI and your data”: which models, what is sent, what is kept, and whether anything trains on it. Check your suppliers’ settings first.
+2. Say plainly which security certificates you don’t have yet.
+3. Add five lines on what AI does, what a person checks, and that you answer for every word.
+
+Who says so
+- GitLab names its models publicly and says it doesn’t train on customers’ work.
+  David DeSanto, Apr 2024, at 1:05:09 (https://k3sava.github.io/every-hat/l/c2332/)
+- Linear put off its security audit. When customers asked, the answer was “not yet”, and many accepted that.
+  Karri Saarinen, Oct 2023, at 55:09 (https://k3sava.github.io/every-hat/l/c2838/)
+- Graham praises Clay’s public AI writing policy because it is about owning what you ship, not about hiding or banning AI.
+  Molly Graham, Sep 2026, at 1:21:57 (https://k3sava.github.io/every-hat/l/c0284/)
+
+Watch out
+“Not yet” has a ceiling. Linear couldn’t serve Fortune 500 firms at that point.
+
+============================================================
+What do I do first when everything is my job?
+https://k3sava.github.io/every-hat/q/too-much-to-do/
+
+Pick the one thing each project must do well this month, and let the rest be rough. Each day, carry three tasks, not thirty.
+
+Do this
+1. Empty your head into one note tonight. Each morning, copy only three things onto a card.
+2. For the slowest project, write how you’d finish it by tomorrow. Do the two steps that everything else depends on.
+3. Name the one thing that must work this month. Every other flaw waits on a list.
+
+Who says so
+- Long, elaborate task systems failed for Nickels. Three important tasks and a backlog get you most of the way.
+  John Mark Nickels, Oct 2024, at 38:26 (https://k3sava.github.io/every-hat/l/c1876/)
+- Urgent problems keep getting replaced by worse ones. Wu copes by sleeping, ranking hard, and accepting a buggy side feature if the main use still works.
+  Cat Wu, Apr 2026, at 23:23 (https://k3sava.github.io/every-hat/l/c0526/)
+- Holley’s team posts the week’s focus on Monday and scores last week’s. After a few months you see which work always takes longer than you guess.
+  Tim Holley, Sep 2023, at 1:03:11 (https://k3sava.github.io/every-hat/l/c2953/)
+
+Watch out
+Don’t let new things take the whole week. Spend an hour a week on how your live products are doing. Ian McAllister says that also shows you what to build next.
+
+============================================================
+Why do my projects run late, and what helps?
+https://k3sava.github.io/every-hat/q/missed-deadlines/
+
+You’re guessing the size of something you haven’t defined. Decide how much time it deserves first, then cut the work until it fits.
+
+Do this
+1. Write three versions of the job: two days, four days, eight days. Pick the smallest that still solves the whole problem.
+2. Of quality, features and deadline, pick the two you’re keeping before you start.
+3. Cancel your soft deadlines. Keep one public date and cut the scope to meet it.
+
+Who says so
+- Set the time first, say six weeks, then ask what you’d do with four or eight. The sensible version appears by comparison.
+  Vijay Iyengar, Jan 2023, at 26:52 (https://k3sava.github.io/every-hat/l/c3507/)
+- Constant fake deadlines teach everyone to ignore dates. Linear keeps a few and gives them total priority.
+  Nan Yu, Jan 2025, at 1:09:49 (https://k3sava.github.io/every-hat/l/c1552/)
+- ProdPad’s own timeline tool showed that nobody hit their dates. A month in, users asked to shift everything back.
+  Janna Bastow, Oct 2022, at 25:08 (https://k3sava.github.io/every-hat/l/c3754/)
+
+Where guests disagree
+Laura Modi makes up a deadline and treats it as real, to create momentum. Nan Yu warns that too many of those stop working. One at a time does both.
+
+Watch out
+Before you blame the plan, check that you carried it out. Naomi Gleit’s guess is that 80% of stuck projects have a people or process problem.
+
+============================================================
+Which numbers should I track?
+https://k3sava.github.io/every-hat/q/numbers-to-track/
+
+Two to start with: one for the value customers get, one for the money that comes back. Drop any number that wouldn’t change a decision.
+
+Do this
+1. Pick one of each. For client work, that could be pages live and working, plus revenue.
+2. Beside each number, write the decision it changes. Remove any with a blank.
+3. Give every goal a number that stops you cheating, such as orders taken and late deliveries.
+
+Who says so
+- Watching only money hides whether anyone is being helped. For WhatsApp, the value number was messages sent.
+  Itamar Gilad, Sep 2023, at 26:34 (https://k3sava.github.io/every-hat/l/c2896/)
+- A self-driving car can be perfectly safe by never moving. So Waymo also tracks how often its cars get stuck or slow the traffic.
+  Shweta Shrivastava, Apr 2023, at 18:19 (https://k3sava.github.io/every-hat/l/c3280/)
+- Facebook Marketplace used its number of sellers as the gate for expanding. In one region a few busy sellers were enough, so the measure was wrong.
+  Fiona Fung, Jun 2026, at 43:19 (https://k3sava.github.io/every-hat/l/c0450/)
+
+Where guests disagree
+Mike Krieger says obsessing over a dashboard is often a way to convince yourself, and admits to having no good answer yet for what to use instead. Keep the two numbers, and keep listening to customers.
+
+Watch out
+If you can’t finish the sentence “up means better because…”, don’t track it.
+
+============================================================
+How do I give hard feedback?
+https://k3sava.github.io/every-hat/q/hard-feedback/
+
+Say you’re on the same side, name the behaviour and not the person, then ask what is going on. It goes better if you agreed to be honest before anything went wrong.
+
+Do this
+1. Write four lines first: the bare fact, how you feel, the need behind it, and one small request.
+2. Open with “we’re on the same team”, then the fact: “the invoice is three weeks late”.
+3. At your next kickoff, ask for honesty both ways: “tell me the moment something feels off, and may I do the same?”
+
+Who says so
+- People get defensive when they hear a judgement on who they are, and then nobody discusses the actual problem.
+  Dr. Becky Kennedy, Feb 2026, at 19:42 (https://k3sava.github.io/every-hat/l/c0647/)
+- Agreed on day one, feedback is a shared deal. Asked for after a mistake, it’s an attack.
+  Julie Zhuo, Sep 2025, at 1:01:18 (https://k3sava.github.io/every-hat/l/c0967/)
+- People book courses for dashboards and never practise difficult talks, which matter more over time.
+  Ken Norton, Jul 2022, at 47:25 (https://k3sava.github.io/every-hat/l/c3962/)
+
+Watch out
+If “like” or “that” follows “I feel”, you’re about to blame someone. Ask for criticism yourself first, because it makes yours easier to hear.
+
+============================================================
+How do I say no without burning a bridge?
+https://k3sava.github.io/every-hat/q/say-no/
+
+Say what it would cost and let them choose. “I can do that, and the landing page moves to Friday. Which should come first?”
+
+Do this
+1. Reply with three options, what each one delays, and the one you suggest.
+2. On Monday, show your biggest client how this month’s time is spent and what won’t fit. Ask them to rank it.
+3. If it has to be a plain no, do them one visible favour first. Then give the reason and an alternative that works.
+
+Who says so
+- A designer Kao worked with never refused. The designer said yes, named what would slip, and people usually chose the original work.
+  Wes Kao, Aug 2022, at 47:16 (https://k3sava.github.io/every-hat/l/c3880/)
+- Eyal calls “learn to say no” bad advice for anyone who can be fired. Ten minutes with your calendar does it instead.
+  Nir Eyal, Dec 2023, at 1:06:40 (https://k3sava.github.io/every-hat/l/c2591/)
+- Gaul has refused a giant customer’s pet requests. Firm refusals only stay safe when there was goodwill already.
+  Jack Gaul, Dec 2026, at 1:01:10 (https://k3sava.github.io/every-hat/l/c0174/)
+
+Watch out
+Hear a lukewarm yes as a no. “Should be fine” often becomes a missed date, so ask what would be a definite yes.
+
+============================================================
+When should I hire my first person?
+https://k3sava.github.io/every-hat/q/first-hire/
+
+When the work is still too much after you’ve cut it, automated it and closed enough sales to pay for it. Start with a narrow contractor, not an employee.
+
+Do this
+1. Count the days your work promises this quarter against the days you have. Hire only for what is still over after two quarters.
+2. Spend a week trying to automate the job. Hire only for the part that fails.
+3. Give one task you dread to a freelancer who enjoys it, with examples and a clear finish line.
+
+Who says so
+- One overloaded quarter means cut something. Two in a row, with the cuts already made, starts the hiring conversation.
+  Timothy Davis, Jul 2024, at 1:18:00 (https://k3sava.github.io/every-hat/l/c2075/)
+- Miro reached about $5 to 7 million in yearly revenue before it hired a salesperson. Buyers were already asking, and support staff closed the contracts.
+  Elena Verna, Apr 2023, at 54:47 (https://k3sava.github.io/every-hat/l/c3242/)
+- Kazanjy says to hold 50 to 100 first sales meetings yourself, and win about one in five, before anyone else sells for you.
+  Pete Kazanjy, Dec 2022, at 12:46 (https://k3sava.github.io/every-hat/l/c3583/)
+
+Watch out
+Don’t hand off selling too early. You lose what you’d have learned about whether the message and the product fit.
+
+============================================================
+How do I get better at public speaking?
+https://k3sava.github.io/every-hat/q/public-speaking/
+
+Practise out loud, a little every day, and learn the points instead of the script. Nerves don’t have to go away. You learn to use them.
+
+Do this
+1. Say your talk in three minutes, then two, one and 30 seconds. Then build it back up.
+2. Learn the joins between sections, because people forget what comes next, not the section itself.
+3. Speak for one minute a day for a week, first alone, then to one friendly person.
+
+Who says so
+- Adams froze minutes into a talk memorised word for word, on the biggest stage in advertising. The fix is points on a card, one story each.
+  Paul Adams, Oct 2023, at 5:14 (https://k3sava.github.io/every-hat/l/c2786/)
+- Cain lost five pounds before every speech. A class that began with standing up, saying your name and sitting down shrank the fear.
+  Susan Cain, Mar 2025, at 15:49 (https://k3sava.github.io/every-hat/l/c1440/)
+- Prohovnik welcomes the adrenaline, and runs through final notes at least ten times.
+  Maya Prohovnik, Sep 2023, at 56:18 (https://k3sava.github.io/every-hat/l/c2877/)
+
+Where guests disagree
+Maya Prohovnik freezes the notes and rehearses them ten times. Tristan de Montebello warns against memorising a script. Both rely on saying it aloud many times, so choose the one you’ll keep doing.
+
+Watch out
+Prepare one line for the moment you go blank.
+
+============================================================
+How do I write so busy people read it?
+https://k3sava.github.io/every-hat/q/writing-people-read/
+
+Put the point in the first three sentences, in words you’d say out loud. Then cut everything that leads to no action.
+
+Do this
+1. Say it aloud to a friend in one breath, then write down exactly that.
+2. If you already have a draft, delete the first two paragraphs. Most drafts improve.
+3. Write ten versions of your first three sentences by hand, and keep the best.
+
+Who says so
+- With three weeks for a legal brief, Rabois spent a week or more on the opening. The next 30 pages took two days.
+  Keith Rabois, Apr 2026, at 48:55 (https://k3sava.github.io/every-hat/l/c0534/)
+- Selling ads by phone, Shackleton learned that a garage owner wants more calls, not an explanation of ad groups.
+  Lane Shackleton, Oct 2023, at 1:10:30 (https://k3sava.github.io/every-hat/l/c2865/)
+- Yien judges writing by whether it moves someone to do something. Even sentence lengths make the brain tune out.
+  Kevin Yien, Aug 2024, at 18:02 (https://k3sava.github.io/every-hat/l/c2030/)
+
+Watch out
+Where your own judgment matters, write three rough sentences before you open AI. Let it do the routine updates, and check the facts.
+
+============================================================
+How do I tell a story that sells the idea?
+https://k3sava.github.io/every-hat/q/tell-a-story/
+
+Find the moment someone changed their mind, and open with the opposite of it. Everything that doesn’t lead to that moment goes.
+
+Do this
+1. Write the change in one sentence, then write its opposite as your opening.
+2. Start with a place and an action, such as “I’m in the kitchen”. Cut the greeting and the background.
+3. Pair each pain with its fix and its proof, one round at a time.
+
+Who says so
+- A story is one short moment when you stopped thinking one thing and began thinking another. The rest is background.
+  Matthew Dicks, Dec 2023, at 12:32 (https://k3sava.github.io/every-hat/l/c2629/)
+- Most pitches list all the problems, then all the answers. Kapoor lays a user’s words over a working mock-up, so people feel the problem.
+  Mihika Kapoor, Apr 2024, at 11:58 (https://k3sava.github.io/every-hat/l/c2299/)
+- People either open at chapter six and lose you, or spend 20 minutes on what everyone knows. Start at the last thing your listener already knows.
+  Casey Winters, Jul 2022, at 10:20 (https://k3sava.github.io/every-hat/l/c3965/)
+
+Where guests disagree
+For a story, Matthew Dicks saves the point for the end. For a pitch, Megan Cook says what you want from the room first. If they’re busy, ask first and then tell the story.
+
+Watch out
+It takes work. Petra Wille allows an hour or two a day for two weeks.
+
+============================================================
+How do I avoid burnout when I work alone?
+https://k3sava.github.io/every-hat/q/avoid-burnout/
+
+Watch for dull, chaotic or pointless work as closely as long hours. Drop what drains you and moves nothing, and act on the first small signs.
+
+Do this
+1. For two weeks, colour each block of work right after it ends: green gave energy, yellow neutral, red drained.
+2. Stop, finish or hand off the project with the most effort and the least movement.
+3. Each Sunday, score your sleep, your temper and how well you switch off. After two weeks of falling scores, cancel one commitment.
+
+Who says so
+- Charles felt most burned out when moving slowest, putting effort into things that went nowhere.
+  Geoff Charles, Aug 2023, at 29:38 (https://k3sava.github.io/every-hat/l/c3020/)
+- Doshi names two sources: constant change, and work that feels like a waste. Lenny’s survey also found that hours alone don’t predict burnout.
+  Tulsee Doshi, Nov 2026, at 45:32 (https://k3sava.github.io/every-hat/l/c0236/)
+- The body warns quietly first, with waking tired and snapping at small things. Ignored, it becomes a fight and then a collapse.
+  Jonny Miller, Jan 2024, at 0:00 (https://k3sava.github.io/every-hat/l/c2506/)
+
+Where guests disagree
+Jessica Hische rests by switching to a different kind of work. Jonny Miller says to catch the early signs and act on them. If a change of work no longer helps, cancel something.
+
+Watch out
+This is what guests found for themselves, not medical advice. If you need a drink to switch off, or rest doesn’t help, talk to a doctor.
+
+============================================================
+How do I stop feeling like an impostor?
+https://k3sava.github.io/every-hat/q/imposter-syndrome/
+
+You don’t have to silence the voice. Give it a name, write down what it says, and do the thing anyway.
+
+Do this
+1. Name your critic. Before the next pitch, write down its line, thank it, and go ahead.
+2. Write each fear down and turn it into a task with a date. Do the smallest one today.
+3. Keep one page of things you’ve finished, with links and numbers, for the days you doubt it.
+
+Who says so
+- Norton’s critic is called Larry Loser and turns up whenever something is new. With a name, it’s one part of you and not all of you.
+  Ken Norton, Jul 2022, at 55:46 (https://k3sava.github.io/every-hat/l/c3961/)
+- On paper, says Weaver, “I could never fund this” becomes “make a funding plan”, an ordinary problem like others you’ve solved.
+  Graham Weaver, Jan 2025, at 19:15 (https://k3sava.github.io/every-hat/l/c1581/)
+- Criticism scores one skill, not you. The trait that made Zhuo slow in meetings was the same one that made Zhuo thoughtful.
+  Julie Zhuo, Sep 2025, at 44:48 (https://k3sava.github.io/every-hat/l/c0970/)
+
+Where guests disagree
+Joe Hudson tries a new reply to the voice each day. John Mark Nickels doesn’t argue with it at all and just notices it. Try both for a week and keep the one that helps.
+
+Watch out
+Some of the doubt comes from other people’s bias, and that isn’t yours to fix inside your head. Fear that never lets up deserves a professional.
+
+============================================================
+How do I find time for deep work?
+https://k3sava.github.io/every-hat/q/time-to-focus/
+
+Put it on a calendar before anything else, and guard about two hours in your best part of the day. Give messages two fixed slots.
+
+Do this
+1. On Sunday, spend ten minutes blocking the week by kind of work. What doesn’t fit is “not this week”.
+2. Do your thinking before the first message slot, and open nothing until it ends.
+3. Name exactly what you’ll make in that time, or a new request will fill it.
+
+Who says so
+- People manage roughly four hours of deep work a day, in research Forsgren cites. So give your best two to one job.
+  Nicole Forsgren, Oct 2025, at 18:37 (https://k3sava.github.io/every-hat/l/c0887/)
+- Email feels productive, so it hides the fact that you’re avoiding the hard thing.
+  Nir Eyal, Dec 2023, at 10:21 (https://k3sava.github.io/every-hat/l/c2590/)
+- Vohra logged every switch of task. Only 6 to 7% of the week went to the work Vohra did best.
+  Rahul Vohra, Mar 2025, at 20:48 (https://k3sava.github.io/every-hat/l/c1431/)
+
+Watch out
+Your calendar is what you planned, not what you did. Log your switches for five days before you trust it.
+
+============================================================
+How do I stand out when applying for a job?
+https://k3sava.github.io/every-hat/q/stand-out-for-a-job/
+
+Go to the person who’d be your boss, and show something you made that fits their problem. An unusual career often gets filtered out before that person sees it.
+
+Do this
+1. Send the hiring manager a short note with one thing you built.
+2. Put five small projects on one page: the problem, what you made, what you learned.
+3. After a couple of interviews, draft the role’s first-year goals and talk the manager through them live.
+
+Who says so
+- Omojola asked for candidates who had been founders and never got any. The screening had removed them.
+  Ayo Omojola, May 2023, at 23:49 (https://k3sava.github.io/every-hat/l/c3202/)
+- A senior Amazon manager who had hired over 2,000 people told Terry that no candidate had ever drafted the role’s goals and shown them.
+  Phyl Terry, Sep 2024, at 51:14 (https://k3sava.github.io/every-hat/l/c1955/)
+- Conley would rather read one paragraph on a thorny problem you solved than a list of your roles.
+  Chip Conley, Aug 2025, at 41:41 (https://k3sava.github.io/every-hat/l/c1089/)
+
+Watch out
+Don’t turn yourself down first. Wes Kao assumed thousands would apply to work with Seth Godin and sent a one-take video anyway. It turned into three years.
+
+============================================================
+How do I negotiate a better offer?
+https://k3sava.github.io/every-hat/q/negotiate-salary/
+
+First agree on what you need to do the job well. Then ask “are you open to…” with a number.
+
+Do this
+1. Write down three things you need to hit the goals, then your number. Raise them in that order.
+2. Answer an opening offer with one specific counter: a different price, scope or date, and why it works for them too.
+3. Before you accept, ask someone who worked for the boss if they’d do it again.
+
+Who says so
+- By Terry’s count, people who ask for more get it 87% of the time. That is an average over many years, and it’s lower in a weak market.
+  Phyl Terry, Sep 2024, at 1:00:48 (https://k3sava.github.io/every-hat/l/c1956/)
+- When Droege was about 19, investors kept moving their ask, from half the company to 80%. Opening terms are often made up.
+  Jason Droege, Oct 2025, at 8:38 (https://k3sava.github.io/every-hat/l/c0926/)
+- Conley cut to about half time at Airbnb for a matching pay cut. If you can afford it, offer fewer days for less pay.
+  Chip Conley, Aug 2025, at 30:08 (https://k3sava.github.io/every-hat/l/c1092/)
+
+Where guests disagree
+Hector Serrano asked for a share of the company as an intern, and it paid off. Benjamin Lauzier counts shares in European startups as close to nothing. Bargain for cash you can live on first.
+
+Watch out
+Don’t resign before you have a signed offer.
+
+============================================================
+How do I get promoted?
+https://k3sava.github.io/every-hat/q/get-promoted/
+
+Do work that the people at the top already care about, and make sure they can see it. Find someone senior who’ll hand you bigger problems, not only advice.
+
+Do this
+1. Learn the top five company goals. Move one of your projects next to them, and send the result to the person who owns that goal.
+2. Write three lines on something you finished: the problem, what changed, and what others can copy.
+3. Send your boss a short note every Friday: your priorities, where you’re stuck, and what’s on your mind.
+
+Who says so
+- Mosavat’s big jumps came from people who trusted them with a larger problem. Part of it, Mosavat admits, is luck.
+  Fareed Mosavat, Oct 2022, at 24:33 (https://k3sava.github.io/every-hat/l/c3736/)
+- People who dislike bragging never do it well. Liu calls it teaching people what you did.
+  Deb Liu, Aug 2024, at 39:31 (https://k3sava.github.io/every-hat/l/c2011/)
+- Executives notice work that adds customers or income more than work that prevents risk. McAllister calls that unfair but true.
+  Ian McAllister, Nov 2022, at 28:29 (https://k3sava.github.io/every-hat/l/c3660/)
+
+Watch out
+The next title isn’t always the best step. Nikhyl Singhal tells people to accept a smaller role for a couple of years if it keeps them current, because current people get promoted later.
+
+============================================================
+Will AI take my job?
+https://k3sava.github.io/every-hat/q/will-ai-take-my-job/
+
+Nobody knows, and the guests don’t agree. The safest bet is work that has no ceiling on quality and needs a person to judge it.
+
+Do this
+1. Give AI one full day of your real work, and write down where it needed your judgment.
+2. Mark each thing you do as capped or open-ended. Lead with one where better work clearly pays more.
+3. Split your week into “a machine can check it” and “only people can judge it”. Hand over the first list, and build your name on the second.
+
+Who says so
+- Evans calls scores of how much of a job AI will take nonsense. In 1997, taxis looked safe from the internet and newspapers looked like winners. Both guesses were wrong.
+  Benedict Evans, May 2026, at 1:03:25 (https://k3sava.github.io/every-hat/l/c0479/)
+- One company’s AI solved 82% of support questions with no human. People were left with the hard ones.
+  Ben Mann, Jul 2025, at 17:14 (https://k3sava.github.io/every-hat/l/c1128/)
+- Shipper’s company, Every, grew from 15 to nearly 30 people while automating heavily. Each automated task needs a person checking it works.
+  Dan Shipper, May 2026, at 39:15 (https://k3sava.github.io/every-hat/l/c0103/)
+
+Where guests disagree
+Ben Mann expects jobs with a ceiling to be replaced. Dan Shipper expects jobs to shift, not vanish. Jason Lemkin has seen them go quietly: SaaStr fired nobody, but when two salespeople quit, agents took their desks. Lemkin still expects more sales jobs overall.
+
+Watch out
+Several of these guests sell AI. And Benedict Evans says entry-level professional jobs are a real open question.
+
+============================================================
+Which skills will still matter with AI?
+https://k3sava.github.io/every-hat/q/skills-that-matter/
+
+Judgment: knowing what is worth making and what is good. AI lifts your weak skills to decent, so spend your time on the one or two where only excellent will do.
+
+Do this
+1. List your jobs and mark where decent is enough. Hand those to AI, and give your best hours to two.
+2. Show your choices, not only your output: three versions, which two you killed, and why.
+3. Before you ask for thirty options, write three rules that would make you reject one.
+
+Who says so
+- Zhuo reckons AI takes a beginner to about the 60th or 70th percentile in a new skill, not the top.
+  Julie Zhuo, Sep 2025, at 14:42 (https://k3sava.github.io/every-hat/l/c0964/)
+- AI gives you a flood of ideas. That puts more pressure on you to say what matters and what counts as good enough.
+  Ramesh Johari, Nov 2023, at 1:10:06 (https://k3sava.github.io/every-hat/l/c2744/)
+- Cohen keeps five things for people: vision, empathy, communication, creativity and, above all, judgment.
+  Tomer Cohen, Dec 2025, at 13:33 (https://k3sava.github.io/every-hat/l/c0784/)
+
+Where guests disagree
+Karina Nguyen said in early 2025 that taste is hard to teach a model, while working on teaching it. Eric Ries says nobody can forecast AI well, so choose moves that make sense in many futures. Ries meant ethical choices, but the same test works for skills.
+
+Watch out
+These are opinions, and they date fast. Check the date beside each one.
+
+============================================================
+Can one person run a company with AI agents?
+https://k3sava.github.io/every-hat/q/one-person-company/
+
+A small one, probably. A giant one is still a guess. What stops you is the odd jobs and customer support, not the building.
+
+Do this
+1. For a week, log every odd job that interrupts you. Automate or drop the most common one before you add anything new.
+2. Answer the ten questions buyers will ask on the page, before you launch.
+3. When one agent starts to get muddled, split it in two, each with its own notes and tools. Add a third only when both run smoothly.
+
+Who says so
+- Wu expects thousands of ten-million-dollar firms, not one giant solo one. That’s poor for investors and excellent for owners.
+  Sherwin Wu, Feb 2026, at 26:38 (https://k3sava.github.io/every-hat/l/c0636/)
+- Building got cheap, but people still email instead of helping themselves. That is why Lenny doubts a solo billion-dollar company.
+  Sherwin Wu, Feb 2026, at 28:26 (https://k3sava.github.io/every-hat/l/c0637/)
+- One agent that handles everything gets muddled as its memory fills up. Vo runs nine.
+  Claire Vo, Mar 2026, at 42:06 (https://k3sava.github.io/every-hat/l/c0564/)
+
+Where guests disagree
+Claire Vo splits the work across nine agents. Tibo Sottiaux finds that a better model often lets one agent do it all, and the team of agents shrinks again. So start with one.
+
+Watch out
+It gets lonely. Even engineers on Anthropic’s Claude Code team felt it, so put a weekly call with another builder in the calendar.
+
+============================================================
+Should I quit my job to start a company?
+https://k3sava.github.io/every-hat/q/quit-my-job/
+
+Not until you know your bare monthly number and have picked the date or income at which you’ll go. Start on the side, but give that decision a deadline.
+
+Do this
+1. Write down the least you need each month, what the business brings in, and how many months your savings cover the gap.
+2. Set the monthly income and the date at which you’d leave. Check it every quarter.
+3. Write one reason to do it that doesn’t mention money.
+
+Who says so
+- Fear of failing is often a green light, says Graham, but fear about money deserves sums. The number is often smaller than you feared.
+  Molly Graham, Jan 2026, at 33:37 (https://k3sava.github.io/every-hat/l/c0702/)
+- Y Combinator saw founders who kept a salary stay in the job once things got hard. The need to make it work was missing.
+  Jessica Livingston, Jun 2024, at 35:00 (https://k3sava.github.io/every-hat/l/c2146/)
+- Horowitz sold a company for $1.6 billion and still felt it wasn’t worth it for the money.
+  Ben Horowitz, Sep 2025, at 19:57 (https://k3sava.github.io/every-hat/l/c0999/)
+
+Where guests disagree
+Gergely Orosz worked out that a $1 billion startup might leave about $50 million after ten years, then asked “and then what?” The answer was to write and make videos, which was already possible, so Orosz skipped the startup. Savings from Uber and income from a book helped.
+
+Watch out
+A steady small business is a fine reason too. These stories are mostly about startups that raise money.
+
+============================================================
+Should I bootstrap or raise money?
+https://k3sava.github.io/every-hat/q/bootstrap-or-raise/
+
+Bootstrap, unless you honestly want something huge and can see how it gets there. Investors need the huge version, even if you don’t.
+
+Do this
+1. Write the yearly income that would make you happy, and the largest size this could honestly reach. Look for investors only if both are huge.
+2. Fund the business with custom projects until you see which work repeats. Turn that part into a fixed-price offer.
+3. Set a number of sales, such as 50 this month, before you talk about raising money.
+
+Who says so
+- A business earning a million a year can give a great life. Campbell had wanted something huge, and still regrets not raising.
+  Patrick Campbell, Feb 2023, at 12:22 (https://k3sava.github.io/every-hat/l/c3440/)
+- Making money is a skill, like guitar. Years of spending other people’s money don’t teach you to earn.
+  Jason Fried, Dec 2023, at 1:18:36 (https://k3sava.github.io/every-hat/l/c2622/)
+- Two days before signing, a lead investor halved Canva’s value. The company later stayed profitable, so nobody could do that again.
+  Cameron Adams, Jun 2024, at 7:05 (https://k3sava.github.io/every-hat/l/c2201/)
+
+Where guests disagree
+Patrick Campbell skipped investors and regrets it. Jason Fried says that spending other people’s money doesn’t teach you to earn it. The question is the size you want, not which one is braver.
+
+Watch out
+Geoffrey Moore sees two good reasons to raise: the technology is very costly, or the market is moving too fast.
+
+============================================================
+How do I build an audience or a community?
+https://k3sava.github.io/every-hat/q/build-a-community/
+
+Start with a small group of the right people, and welcome them by name. Pick something you’d keep making with no listeners, because the big danger is quitting.
+
+Do this
+1. Name the 50 people who matter to your business. Send them one thing a week that you’d enjoy making anyway.
+2. Let new members in by small monthly batches, with a two-question form. Welcome each by name.
+3. Swap recommendations for a month with two people whose buyers are like yours. Count what comes of it. The idea did well in interviews but isn’t proven in sales yet.
+
+Who says so
+- Lessin’s podcast has no growth plan and earns nothing, yet founders and friends in the industry bring back better ideas because of it.
+  Sam Lessin, Jan 2026, at 1:24:41 (https://k3sava.github.io/every-hat/l/c4164/)
+- Notion added about 20 ambassadors a month. A group of 5,000 looks good on a website, but members feel they’re addressing an auditorium.
+  Camille Ricketts, Dec 2022, at 44:11 (https://k3sava.github.io/every-hat/l/c3596/)
+- Larson wrote about a thousand posts in 16 years by covering only what gave energy. The danger is quitting, not starting late.
+  Will Larson, Jan 2024, at 32:43 (https://k3sava.github.io/every-hat/l/c2568/)
+
+Where guests disagree
+For your career, Will Larson says, write three great pieces, not a newsletter. Post weekly only if you want to write a lot.
+
+Watch out
+A busy group isn’t the same as a good one. Petra Wille finds small circles of 10 to 15 with one shared interest work better.

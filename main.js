@@ -2,27 +2,30 @@
 import { JOBS, JOB } from './topics.js';
 import { ORDER } from './hats.js';
 import { Stage, hat, strip, calm } from './stage.js';
-import { V, cfg, lesson, any, eplist, menu, icon, day, clock } from './views.js';
+import { V, cfg, citing, lesson, any, eplist, menu, qlist, icon, day, clock } from './views.js';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = $('#page'), root = document.documentElement, base = root.dataset.base; // set in the finished site, absent in the preview
-if (base) cfg.to = n => base + (n ? n.replace(/^([el])-/, '$1/') + '/' : '');
-const here = () => base ? location.pathname.slice(base.length).replace(/\/$/, '').replace(/^([el])\//, '$1-') : location.hash.slice(1);
+if (base) cfg.to = n => base + (n ? n.replace(/^([elq])-/, '$1/') + '/' : '');
+const here = () => base ? location.pathname.slice(base.length).replace(/\/$/, '').replace(/^([elq])\//, '$1-') : location.hash.slice(1);
 
 /* ---- what the pages are made of, fetched once ---- */
 const shelf = {};
 const get = f => shelf[f] ||= fetch((base || '') + 'data/' + f + '.json').then(r => { if (!r.ok) throw Error(f); return r.json(); }).catch(e => { delete shelf[f]; throw e; });
 const lessons = j => get('lessons-' + j);
+const ask = () => get('questions').catch(() => []);
 async function build(name) {
-  if (name === '' || name === 'hats') { const [meta, start, picks, E] = await Promise.all([get('meta'), get('text-start'), get('picks'), get('episodes')]); return V.home({ meta, start, E, pick: today(picks) }); }
-  if (JOB[name]) { const [text, meta] = await Promise.all([get('text-' + name), get('meta')]); return V.job({ id: name, text, meta }); }
+  if (name === '' || name === 'hats') { const [meta, start, picks, E] = await Promise.all([get('meta'), get('text-start'), get('picks'), get('episodes')]); return V.home({ meta, start, E, Q: await ask(), pick: today(picks) }); }
+  if (JOB[name]) { const [text, meta] = await Promise.all([get('text-' + name), get('meta')]); return V.job({ id: name, text, meta, Q: await ask() }); }
   if (name === 'episodes') { const [E, meta] = await Promise.all([get('episodes'), get('meta')]); return V.episodes({ E, meta }); }
-  if (name.startsWith('e-')) { const E = await get('episodes'), e = E.find(x => x.s === name.slice(2)); if (!e) return V.lost(); const i = E.indexOf(e); const L = (await Promise.all(e.j.map(lessons))).flat().filter(c => c.e === i).sort((a, b) => a.a - b.a); return V.episode({ e, E, L }); }
-  if (/^l-c\d+$/.test(name)) { const [E, I] = await Promise.all([get('episodes'), get('index')]), r = I.find(x => x[0] === name.slice(2)); if (!r) return V.lost(); const L = await lessons(JOBS[r[1]].id), c = L.find(x => x.id === r[0]); const near = (await Promise.all(E[c.e].j.map(lessons))).flat().filter(x => x.e === c.e && x.id !== c.id).sort((a, b) => b.s - a.s).slice(0, 4), k = L.indexOf(c); return V.one({ c, E, near, like: [1, 2, 3].map(n => L[(k + n * 7) % L.length]).filter(x => x.e !== c.e) }); }
+  if (name.startsWith('e-')) { const E = await get('episodes'), e = E.find(x => x.s === name.slice(2)); if (!e) return V.lost(); const i = E.indexOf(e); const L = (await Promise.all(e.j.map(lessons))).flat().filter(c => c.e === i).sort((a, b) => a.a - b.a); return V.episode({ e, E, L, Q: citing(await ask(), L.map(c => c.id)) }); }
+  if (/^l-c\d+$/.test(name)) { const [E, I] = await Promise.all([get('episodes'), get('index')]), r = I.find(x => x[0] === name.slice(2)); if (!r) return V.lost(); const L = await lessons(JOBS[r[1]].id), c = L.find(x => x.id === r[0]); const near = (await Promise.all(E[c.e].j.map(lessons))).flat().filter(x => x.e === c.e && x.id !== c.id).sort((a, b) => b.s - a.s).slice(0, 4), k = L.indexOf(c); return V.one({ c, E, near, Q: citing(await ask(), [c.id]), like: [1, 2, 3].map(n => L[(k + n * 7) % L.length]).filter(x => x.e !== c.e) }); }
+  if (name === 'questions') return V.questions({ Q: await ask() });
+  if (name.startsWith('q-')) { const a = (await get('answers')).find(x => x.id === name.slice(2)); if (!a) return V.lost(); const Q = await ask(), ids = Q.find(q => q.id === a.id).l; return V.q({ a, Q, E: await get('episodes'), by: Object.fromEntries((await find([...(a.more || []), ...ids])).map(c => [c.id, c])), date: new Date().toISOString().slice(0, 10) }); }
   if (name === 'search') return V.search({ meta: await get('meta') });
   if (name === 'arguments') return V.arguments({ args: await get('arguments') });
   if (name === 'start') return V.start({ text: await get('text-fourteen') });
-  if (name === 'about') return V.about({ meta: await get('meta') });
+  if (name === 'about') return V.about({ meta: await get('meta'), Q: await ask() });
   if (name === 'kept') return V.kept();
   return V.lost();
 }
@@ -36,7 +39,7 @@ async function show(name, { keep = false } = {}) {
   try { v = await build(name); } catch { v = { title: 'Lost the line', on: '', html: `<section class="top"><h1>That didn’t load</h1><p class="lede">The connection dropped. Try again.</p><p class="acts"><button class="btn" data-again>Try again</button></p></section>` }; }
   if (me !== turn) return;
   stages.forEach(s => s.stop()); stages = [];
-  page.innerHTML = v.html; document.title = name ? v.title + ' · every hat' : 'every hat'; dress(v, name);
+  page.innerHTML = v.html; document.title = v.title + ' · every hat'; dress(v, name);
   scrollTo(0, keep ? spots[name] || 0 : 0);
   if (name === 'hats') $('#hats')?.scrollIntoView();
   if (flood.classList.contains('on')) { flood.classList.add('gone'); setTimeout(() => flood.className = '', 260); }
@@ -84,50 +87,58 @@ function rows(box, all, E, opt, say) {
   add(); if (!all.length && say) box.innerHTML = `<p class="none">${say}</p>`;
 }
 const words = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/[^a-z0-9$%]+/).filter(Boolean);
+const STOP = new Set('a an and are as at be but by can could do does for from get how i if im in is it its me my of on or our should so that the their them they this to up us was we what when where which who why will with would you your'.split(' '));
+/** The words that matter in what was typed, cut back so that price also finds pricing. */
+const stems = s => { const w = words(s), k = w.filter(x => !STOP.has(x)); return (k.length ? k : w).map(x => x.length > 4 ? x.replace(/(ing|ers?|ed|es|s|e)$/, '') : x); };
+/** Everything that has all the words, or, when nothing does, what has most of them. */
+const best = (a, w, t) => { a.forEach(c => { c._n = w.filter(x => t(c).includes(' ' + x)).length; }); const all = a.filter(c => c._n === w.length); if (all.length > 5 || w.length < 3) return all; const top = Math.max(0, ...a.map(c => c._n)); return a.filter(c => c._n > 1 && c._n >= top - 1).sort((x, y) => y._n - x._n); };
 const text = (c, E) => c._ ||= ' ' + words([c.t, c.i, c.d, c.l, c.q, E[c.e].g, E[c.e].w, JOB[c.j].name].join(' ')).join(' ');
-const hit = (c, E, w) => { const t = text(c, E); return w.every(x => t.includes(' ' + x)); };
-const rank = (c, w) => { const t = ' ' + words(c.t).join(' '); return c.s + w.filter(x => t.includes(' ' + x)).length * 3; };
+const rank = (c, w) => { const t = ' ' + words(c.t).join(' '); return c._n * 6 + c.s + w.filter(x => t.includes(' ' + x)).length * 3; };
 
 async function list() {
-  const box = $('[data-list]'), id = box.dataset.list, bar = $('[data-filter]'), [L, E] = await Promise.all([lessons(id), get('episodes')]); let w = '', q = '';
-  const draw = () => { const k = words(q); let a = L.filter(c => (!w || c.w === w) && hit(c, E, k)); if (k.length) a = [...a].sort((m, n) => rank(n, k) - rank(m, k)); rows(box, a, E, { job: false }, 'Nothing under this hat matches. Try one shorter word.'); };
+  const box = $('[data-list]'), id = box.dataset.list, bar = $('[data-filter]'); if (base) await near(bar); const [L, E] = await Promise.all([lessons(id), get('episodes')]); let w = '', q = '';
+  const draw = () => { const k = stems(q); let a = best(L.filter(c => !w || c.w === w), k, c => text(c, E)); if (k.length) a = [...a].sort((m, n) => rank(n, k) - rank(m, k)); rows(box, a, E, { job: false }, 'Nothing under this hat matches. Try one shorter word.'); };
   bar.onclick = e => { const b = e.target.closest('[data-w]'); if (!b) return; w = b.dataset.w; $$('[data-w]', bar).forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); };
   $('input', bar).oninput = e => { q = e.target.value; draw(); }; draw();
 }
 
 let last = { q: '', j: '' };
 async function seek() {
-  const q = $('#q'), say = $('#nq'), box = $('#found'), tries = $('#tries'), E = await get('episodes'), all = []; let id;
-  q.value = last.q; if (matchMedia('(hover:hover)').matches) q.focus();
+  const q = $('#q'), say = $('#nq'), box = $('#found'), tries = $('#tries'), qs = $('#foundq'), Q = await ask(), all = []; let id, E, started;
+  const T = Q.map(x => ' ' + words([x.q, x.short, JOB[x.j].name].join(' ')).join(' ')), asked = new URLSearchParams(location.search).get('q'); q.value = asked ?? last.q; if (matchMedia('(hover:hover)').matches) q.focus();
   const TRY = ['pricing', 'cold email', 'naming', 'first customers', 'burnout', 'AI agents', 'saying no', 'interview', 'churn', 'landing page'];
   tries.innerHTML = '<p>People get stuck on</p>' + TRY.map(t => `<button>${t}</button>`).join('');
   tries.onclick = e => { if (e.target.tagName === 'BUTTON') { q.value = e.target.textContent; draw(); scrollTo(0, 0); } };
   const draw = () => {
-    last.q = q.value; const w = words(q.value), idle = !w.length && !last.j; tries.hidden = !idle;
+    last.q = q.value; const w = stems(q.value), idle = !w.length && !last.j; tries.hidden = !idle;
     $$('#jobs button').forEach(b => b.setAttribute('aria-pressed', b.dataset.j === last.j));
-    if (idle) { box.innerHTML = ''; say.textContent = all.done ? '4,173 lessons, ready' : 'Getting the lessons ready'; return; }
-    const a = all.filter(c => (!last.j || c.j === last.j) && hit(c, E, w)).sort((m, n) => rank(n, w) - rank(m, w));
-    say.textContent = `${a.length.toLocaleString('en-US')} ${a.length === 1 ? 'lesson' : 'lessons'}${all.done ? '' : ' so far'}`; rows(box, a, E, {}, all.done ? 'No lesson has all those words. Try one shorter word.' : '');
+    const k = idle ? [] : best(Q.filter(x => !last.j || x.j === last.j), w, x => T[Q.indexOf(x)]).slice(0, 6); qs.hidden = !k.length; $('div', qs).innerHTML = qlist(k, { short: true });
+    if (idle) { box.innerHTML = ''; say.textContent = '4,173 lessons to look through'; return; }
+    if (!E) { say.textContent = 'Looking'; load(); return; }
+    const a = best(all.filter(c => !last.j || c.j === last.j), w, c => text(c, E)).sort((m, n) => rank(n, w) - rank(m, w));
+    say.textContent = `${a.length.toLocaleString('en-US')} ${a.length === 1 ? 'lesson' : 'lessons'}${all.done ? '' : ' so far'}`; rows(box, a, E, {}, all.done ? 'Nothing matches. Try one shorter word.' : '');
   };
   q.oninput = () => { clearTimeout(id); id = setTimeout(draw, 90); };
   $('#jobs').onclick = e => { const b = e.target.closest('button'); if (!b) return; last.j = last.j === b.dataset.j ? '' : b.dataset.j; draw(); };
-  draw(); await Promise.all(JOBS.map(j => lessons(j.id).then(L => { all.push(...L); if (q.isConnected && (q.value || last.j)) { clearTimeout(id); id = setTimeout(draw, 60); } }))); all.done = true; if (q.isConnected) draw();
+  async function load() { if (started) return; started = true; E = await get('episodes'); await Promise.all(JOBS.map(j => lessons(j.id).then(L => { all.push(...L); if (q.isConnected && (q.value || last.j)) { clearTimeout(id); id = setTimeout(draw, 60); } }))); all.done = true; if (q.isConnected) draw(); }
+  draw();
 }
 async function findep() {
   const E = await get('episodes'), q = $('#findep'), box = $('#eplist'), say = $('#nep'), T = E.map(e => ' ' + words([e.g, e.w, e.b, e.t].join(' ')).join(' '));
-  q.oninput = () => { const w = words(q.value), a = E.filter((e, i) => w.every(x => T[i].includes(' ' + x))); box.innerHTML = a.length ? eplist(a) : '<li class="none">No guest or subject matches. Try a last name.</li>'; say.textContent = w.length ? `${a.length} of ${E.length}` : ''; };
+  q.oninput = () => { const w = stems(q.value), a = E.filter((e, i) => w.every(x => T[i].includes(' ' + x))); box.innerHTML = a.length ? eplist(a) : '<li class="none">No guest or subject matches. Try a last name.</li>'; say.textContent = w.length ? `${a.length} of ${E.length}` : ''; };
 }
 
+const near = el => new Promise(ok => { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); ok(); } }, { rootMargin: '600px' }); io.observe(el); });
 /* ---- the years ---- */
 let restrip;
 async function strips() {
-  const box = $('[data-strips]'); restrip = null; if (!box) return; const E = await get('episodes'), tip = $('#tip'), cvs = $$('canvas', box); let hot = -1; const map = new Map();
+  const box = $('[data-strips]'); restrip = null; if (!box) return; await near(box); const E = await get('episodes'), tip = $('#tip'), cvs = $$('canvas', box); let hot = -1; const map = new Map();
   const draw = c => map.set(c, strip(c, E, c.dataset.year, hot, JOB)); cvs.forEach(draw); restrip = () => cvs.forEach(draw);
   new ResizeObserver(() => box.isConnected && cvs.forEach(draw)).observe(box);
-  const near = (c, e) => { const x = e.clientX - c.getBoundingClientRect().left; return (map.get(c) || []).reduce((b, p) => Math.abs(p[0] - x) < Math.abs(b[0] - x) ? p : b, [1e9, -1])[1]; };
+  const close = (c, e) => { const x = e.clientX - c.getBoundingClientRect().left; return (map.get(c) || []).reduce((b, p) => Math.abs(p[0] - x) < Math.abs(b[0] - x) ? p : b, [1e9, -1])[1]; };
   const set = i => { if (i === hot) return; hot = i; cvs.forEach(draw); const e = E[i]; tip.innerHTML = e ? `<b></b> <span></span>` : 'Point at a stroke, or press one'; if (e) { $('b', tip).textContent = e.g; $('span', tip).textContent = `${day(e.d)}, ${e.n} lessons. ${e.b}`; } };
   tip.textContent = matchMedia('(hover:hover)').matches ? 'Point at a stroke, then press it' : 'Slide a finger along a year';
-  cvs.forEach(c => { c.onpointermove = e => set(near(c, e)); c.onpointerdown = e => set(near(c, e)); if (matchMedia('(hover:hover)').matches) c.onclick = e => E[hot] && go('e-' + E[hot].s, e); });
+  cvs.forEach(c => { c.onpointermove = e => set(close(c, e)); c.onpointerdown = e => set(close(c, e)); if (matchMedia('(hover:hover)').matches) c.onclick = e => E[hot] && go('e-' + E[hot].s, e); });
   tip.onclick = e => E[hot] && go('e-' + E[hot].s, e);
 }
 
@@ -162,7 +173,7 @@ document.addEventListener('click', e => {
   if ('theme' in d) { const n = theme() === 'dark' ? 'light' : 'dark'; root.dataset.theme = n; try { localStorage.setItem('everyhat-theme', n); } catch {} return; }
   if (d.go) { e.preventDefault(); $('#' + d.go)?.scrollIntoView({ behavior: calm.matches ? 'auto' : 'smooth' }); return; }
   if (t.tagName !== 'A' || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
-  const h = t.getAttribute('href') || ''; const name = base ? (h.startsWith(base) && t.origin === location.origin ? h.slice(base.length).replace(/\/$/, '').replace(/^([el])\//, '$1-') : null) : h.startsWith('#') ? h.slice(1) : null;
+  const h = t.getAttribute('href') || ''; const name = base ? (h.startsWith(base) && t.origin === location.origin ? h.slice(base.length).replace(/\/$/, '').replace(/^([elq])\//, '$1-') : null) : h.startsWith('#') ? h.slice(1) : null;
   if (name === null) { if (/^https/.test(h)) { t.target = '_blank'; t.rel = 'noopener'; } return; }
   e.preventDefault(); if (dlg.open) dlg.close(); go(name, e, d.job && JOB[d.job].ground);
 });
@@ -186,4 +197,4 @@ if (matchMedia('(hover:hover)').matches) {
 function spy() { const links = $$('.in a'); if (!links.length) return; const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) links.forEach(a => a.classList.toggle('at', a.dataset.go === x.target.id)); }), { rootMargin: '-20% 0px -70%' }); links.forEach(a => { const s = $('#' + a.dataset.go); if (s) io.observe(s); }); }
 
 try { const t = localStorage.getItem('everyhat-theme'); if (t && !root.dataset.theme) root.dataset.theme = t; } catch {}
-if (base) { const n = here(); dress({ on: page.dataset.on, ground: page.dataset.ground }, n); if ($('#any')) get('picks').then(async p => { $('#any').innerHTML = any(today(p), await get('episodes')); $$('#any canvas.hat').forEach(c => { drawn.observe(c); sized.observe(c); }); }); } else show(here());
+if (base) { const n = here(); dress({ on: page.dataset.on, ground: page.dataset.ground }, n); if ($('#any')) near($('#any')).then(() => get('picks')).then(async p => { $('#any').innerHTML = any(today(p), await get('episodes')); $$('#any canvas.hat').forEach(c => { drawn.observe(c); sized.observe(c); }); }); } else show(here());
