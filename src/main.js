@@ -39,7 +39,7 @@ async function show(name, { keep = false } = {}) {
   try { v = await build(name); } catch { v = { title: 'Lost the line', on: '', html: `<section class="top"><h1>That didn’t load</h1><p class="lede">The connection dropped. Try again.</p><p class="acts"><button class="btn" data-again>Try again</button></p></section>` }; }
   if (me !== turn) return;
   stages.forEach(s => s.stop()); stages = [];
-  page.innerHTML = v.html; document.title = v.title + ' · every hat'; dress(v, name);
+  page.innerHTML = v.html; document.title = v.title + ' · wear any hat'; dress(v, name);
   scrollTo(0, keep ? spots[name] || 0 : 0);
   if (name === 'hats') $('#hats')?.scrollIntoView();
   if (flood.classList.contains('on')) { flood.classList.add('gone'); setTimeout(() => flood.className = '', 260); }

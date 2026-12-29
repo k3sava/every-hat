@@ -6,7 +6,7 @@ import { shell } from '../src/shell.js'; import { V, cfg, citing, day, clock } f
 import { names, people, alike, claims } from './depth.mjs';
 
 const home = new URL(fs.readFileSync(new URL('../ADDRESS', import.meta.url), 'utf8').trim());
-const base = process.argv[2] || home.pathname, origin = process.argv[3] || home.origin, trial = process.argv[4], today = new Date().toISOString().slice(0, 10), SITE = 'every hat';
+const base = process.argv[2] || home.pathname, origin = process.argv[3] || home.origin, trial = process.argv[4], today = new Date().toISOString().slice(0, 10), SITE = 'wear any hat';
 const S = new URL('../src/', import.meta.url).pathname, O = new URL('../dist/', import.meta.url).pathname, DATES = new URL('dates.json', import.meta.url).pathname;
 const D = f => JSON.parse(fs.readFileSync(S + 'data/' + f + '.json', 'utf8')), url = n => base + (n ? n.replace(/^([elqg])-/, '$1/') + '/' : ''), full = n => origin + url(n);
 cfg.to = url;
@@ -71,7 +71,7 @@ for (const a of A) put('q-' + a.id, date => V.q({ a, by: Object.fromEntries([...
 put('episodes', V.episodes({ E, meta }), `What ${meta.episodes} episodes of Lenny’s Podcast teach, June 2022 to December 2026. Find a guest or a subject and read the lessons in minutes.`, { ld: shelf('episodes'), crumb: [['episodes', 'Episodes']] });
 put('arguments', V.arguments({ args }), `${args.reduce((n, a) => n + a.items.length, 0)} questions the guests answer differently, from pricing to hiring, with what to do if you work alone.`, { ld: shelf('arguments'), crumb: [['arguments', 'Arguments']] });
 put('start', V.start({ text: D('text-fourteen') }), 'Short on time? These fourteen episodes cover the most ground for someone who does every job alone, with what each one is good for.', { ld: article('start'), crumb: [['start', 'Fourteen to start with']] });
-put('about', V.about({ meta, Q }), 'What every hat is, how AI read the transcripts and wrote the lessons, and how far to trust them.', { crumb: [['about', 'About']] });
+put('about', V.about({ meta, Q }), 'What wear any hat is, how AI read the transcripts and wrote the lessons, and how far to trust them.', { crumb: [['about', 'About']] });
 put('search', V.search({ meta }), 'Search 4,173 lessons.', { list: false }); put('kept', V.kept(), 'The lessons you kept.', { list: false });
 E.forEach((e, i) => put('e-' + e.s, V.episode({ e, E, L: by[i] || [], Q: citing(Q, (by[i] || []).map(c => c.id)), who: behind(e) }), `${e.g}, ${e.w}. ${e.b}`, { ld: article('e-' + e.s, { citation: source([i]) }), crumb: [['episodes', 'Episodes'], ['e-' + e.s, e.g]] }));
 for (const c of all) { const j = JOB[c.j], run = by[c.e], at = run.indexOf(c), on = listed(c); put('l-' + c.id, V.one({ c, story: stories[c.id] || '', E, who: behind(E[c.e]), run: run.slice(Math.max(0, at - 3), at + 4), like: like[c.id], held: held[c.id], fought: fought[c.id], shows, Q: citing(Q, [c.id]) }), `${c.i} From ${E[c.e].g} on Lenny’s Podcast.`, { list: on, ...(on ? { ld: article('l-' + c.id, { citation: source([c.e]) }), crumb: [[j.id, j.name], ['l-' + c.id, c.t]] } : {}) }); }

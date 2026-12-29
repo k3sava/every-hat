@@ -164,7 +164,7 @@ ${front('#ffe45c', 'Fourteen to start with', text.lede.map(r => `<p class="lede"
 <section class="band use"><h2>${eps.h}</h2><p class="note">${eps.groups[0].items.map(r => cites(r.t)).join(' ')}</p><div class="cols">${eps.groups.slice(1).map(g => `<section><h3>${g.h}</h3><ul>${g.items.map(r => r.b ? `<li><b>${cites(r.b)}</b> ${cites(r.t || '')}${(r.q || []).map(quote).join('')}</li>` : `<li class="weak">${cites(r.t)}</li>`).join('')}</ul></section>`).join('')}</div></section>` }; },
 
   about: ({ meta, Q = [] }) => ({ title: 'How these lessons were made, and how far to trust them', on: 'about', html: `
-${front(JOB.founder.ground, 'About every hat', '<p class="lede">Most business advice is written for teams. This is for the person who is the team.</p>', face('founder'))}
+${front(JOB.founder.ground, 'About wear any hat', '<p class="lede">Most business advice is written for teams. This is for the person who is the team.</p>', face('founder'))}
 <section class="band about"><div>
 <h2>What it is</h2><p>${num(meta.lessons)} lessons from ${meta.episodes} episodes of <a href="https://www.lennysnewsletter.com/podcast">Lenny’s Podcast</a>, June 2022 to December 2026, sorted into the fifteen jobs one founder does. Lenny Rachitsky asks the questions and the guests have the answers. If something here helps, go and listen to the whole conversation.</p>
 <p>It is made by a listener, free to read, and not connected with Lenny Rachitsky or the podcast.</p>
