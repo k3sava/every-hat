@@ -1,0 +1,439 @@
+{
+ "lede": [
+  {
+   "t": "Settle who decides, what it costs and how you will disagree before any work starts. After that, repeat people’s views back before giving yours, and send bad news the day you know it. Bring in help late, through a small paid job, and check your own brief before you blame anyone."
+  }
+ ],
+ "parts": [
+  {
+   "h": "What holds across episodes",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "Say their view back before you give yours.",
+       "t": "Annie Duke <a class=\"cite\" data-l=\"c2272\">May 2024</a> finds people accept decisions they dislike once they feel heard. Matt Mochary <a class=\"cite\" data-l=\"c3684\">Nov 2022</a> repeats the harsher thought the person was too polite to say, then asks if that is close. Nikhyl Singhal <a class=\"cite\" data-l=\"c3133\">Jun 2023</a> praises the same habit, because it makes people safe enough to tell you the rest. Then act on it or explain why not.",
+       "k": "Do this",
+       "d": "Answer the next lukewarm client reply by naming the blunt version, such as the page looking generic for the price."
+      },
+      {
+       "b": "Answer an extra request with what it would push out.",
+       "t": "Wes Kao <a class=\"cite\" data-l=\"c3880\">Aug 2022</a> watched a designer say yes to everything, then name the page that would wait. The asker usually kept the original work. Jessica Lachs <a class=\"cite\" data-l=\"c2107\">Jul 2024</a> shows the team’s current jobs and lets the other person choose. Matt LeMay <a class=\"cite\" data-l=\"c1071\">Aug 2025</a> offers three options with costs and a pick, because a flat no loses trust. Nir Eyal <a class=\"cite\" data-l=\"c2591\">Dec 2023</a> says anyone who can be fired should ask the boss to rank the work.",
+       "k": "Do this",
+       "d": "Reply to the next add-on with the new date for the current job, and ask which comes first."
+      },
+      {
+       "b": "Name one decider before you show any work.",
+       "t": "Sanchan Saxena <a class=\"cite\" data-l=\"c4013\">Jul 2022</a> says group approval ships whatever annoys people least, so Coinbase named one person per project. Heidi Helfand <a class=\"cite\" data-l=\"c2536\">Jan 2024</a> splits it into who asks, who advises, who decides and who does it. Seth Godin <a class=\"cite\" data-l=\"c1680\">Dec 2024</a> adds a second question: whose taste counts? Agree that the target buyers are the judge, not the boss.",
+       "k": "Do this",
+       "d": "Add one line for the decider’s name to every proposal, and do not start until it is filled."
+      },
+      {
+       "b": "Send bad news early, with the number and the fix.",
+       "t": "Uri Levine <a class=\"cite\" data-l=\"c1521\">Feb 2025</a> says everyone already senses a crisis, so hiding facts costs trust. Mochary <a class=\"cite\" data-l=\"c3683\">Nov 2022</a> says boards thanked chief executives every time they shared a problem with a plan. Casey Winters <a class=\"cite\" data-l=\"c3967\">Jul 2022</a> saw managers cope in silence, then get no understanding when the goal was missed.",
+       "k": "Do this",
+       "d": "Tell one client about a slip today, in five lines: problem, number, cause, fix, date."
+      },
+      {
+       "b": "Send a short note on a fixed day, before anyone asks.",
+       "t": "Andrew Bosworth <a class=\"cite\" data-l=\"c2435\">Mar 2024</a> likes five to ten lines that need no reply. Peter Deng <a class=\"cite\" data-l=\"c1201\">Jun 2025</a> says you will do it, are doing it, then did it, in the same words. Tanguy Crusson <a class=\"cite\" data-l=\"c2172\">Jun 2024</a> sent weekly proof and saved features for quiet weeks. Maggie Crowley <a class=\"cite\" data-l=\"c2746\">Nov 2023</a> returns later with results, which few people do.",
+       "k": "Do this",
+       "d": "Every Friday, send each client what finished, what is next and what is in the way."
+      },
+      {
+       "b": "Win the yes before the meeting, with something unfinished.",
+       "t": "Tara Seshan <a class=\"cite\" data-l=\"c0343\">Aug 2026</a> takes a 70 percent draft to the people whose yes is needed. A perfect one leaves them nothing to add. Megan Cook <a class=\"cite\" data-l=\"c2494\">Feb 2024</a> shows rough ideas early, and those people later argue for them. Chandra Janakiraman <a class=\"cite\" data-l=\"c1560\">Jan 2025</a> shows the draft alone to the two or three who could block it.",
+       "k": "Do this",
+       "d": "Send your next proposal early to the two people who decide, with three open questions."
+      },
+      {
+       "b": "When you clash, look for the belief that differs.",
+       "t": "Tobi Lütke <a class=\"cite\" data-l=\"c1542\">Feb 2025</a> stops and finds the point where two views split. Mihika Kapoor <a class=\"cite\" data-l=\"c2307\">Apr 2024</a> says people with the same assumptions reach the same plan. Julie Zhuo <a class=\"cite\" data-l=\"c0963\">Sep 2025</a> breaks a doubtful order into guesses and tests the shakiest one. If the same small fight keeps returning, Jackie Bavaro <a class=\"cite\" data-l=\"c4061\">Jun 2022</a> says a bigger choice was never made.",
+       "k": "Do this",
+       "d": "With a partner, each write three beliefs behind your view, then check the one that differs."
+      },
+      {
+       "b": "Give feedback as fact, effect and next step.",
+       "t": "Kim Scott <a class=\"cite\" data-l=\"c2654\">Dec 2023</a>, Paige Costello <a class=\"cite\" data-l=\"c3081\">Jul 2023</a> and Matt Abrahams <a class=\"cite\" data-l=\"c2376\">Mar 2024</a> teach nearly the same order. Carole Robin <a class=\"cite\" data-l=\"c2290\">Apr 2024</a> explains why it works. You know what you saw and felt, never what was in the other person’s head.",
+       "k": "Do this",
+       "d": "Rewrite one complaint you are holding as what happened, how it hit you and what you want next."
+      },
+      {
+       "b": "Try people on a small paid job before you commit.",
+       "t": "Farhan Thawar <a class=\"cite\" data-l=\"c1658\">Dec 2024</a> says earlier firms lost 20% of hires within 90 days. With trials on real work it fell under 1%. Nir Eyal <a class=\"cite\" data-l=\"c2594\">Dec 2023</a> pays people for a small project and judges the output. Jessica Livingston <a class=\"cite\" data-l=\"c2147\">Jun 2024</a> calls partners with no shared history a massive red flag.",
+       "k": "Do this",
+       "d": "Give two freelancers the same paid half-day task and compare. Finish one paid job with anyone before you share ownership."
+      },
+      {
+       "b": "When help goes wrong, check the setup first.",
+       "t": "Anuj Rathi <a class=\"cite\" data-l=\"c2668\">Dec 2023</a> blames the setup for 70 to 80 percent of failures. Molly Graham <a class=\"cite\" data-l=\"c0710\">Jan 2026</a> puts about 80% of team trouble down to unclear goals, jobs or decisions. Both figures are impressions, not studies. Deb Liu <a class=\"cite\" data-l=\"c3934\">Aug 2022</a> saw the same good people behave differently under different rewards.",
+       "k": "Do this",
+       "d": "Take the last job a freelancer or AI agent got wrong, list what they lacked, and rerun it with a better brief."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Where guests disagree",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "How closely should you steer a helper?",
+       "t": "Molly Graham <a class=\"cite\" data-l=\"c0283\">Sep 2026</a> says hand over the whole outcome and stay away, though only with senior people. Casey Winters <a class=\"cite\" data-l=\"c3317\">Mar 2023</a> says direct closely until their decisions beat yours. Ravi Mehta <a class=\"cite\" data-l=\"c3520\">Jan 2023</a> steps in hard for a short time and explains the rule behind each fix.",
+       "k": "For one person",
+       "d": "Go Mehta’s way with freelancers and AI agents, because each fix becomes a written rule you can reuse."
+      },
+      {
+       "b": "When should you add a person?",
+       "t": "Varun Mohan <a class=\"cite\" data-l=\"c1370\">Apr 2025</a> waits until work is truly drowning. Jiaona Zhang <a class=\"cite\" data-l=\"c3093\">Jul 2023</a> waits for results already reached, after hiring for six months at WeWork and cutting for the next six. Paul Millerd <a class=\"cite\" data-l=\"c2716\">Nov 2023</a> uses narrow contractors much sooner, for tasks they enjoy and Millerd is bad at.",
+       "k": "For one person",
+       "d": "Buy single jobs now and no ongoing help yet, because every added person also needs briefing."
+      },
+      {
+       "b": "Should you keep arguing with a boss?",
+       "t": "Vlad Loktev <a class=\"cite\" data-l=\"c1990\">Sep 2024</a> always spoke up with missing facts, and could shrug off being fired. Hilary Gridley <a class=\"cite\" data-l=\"c1218\">Jun 2025</a> says argue hard first, then accept you are not the main character. Tom Verrilli <a class=\"cite\" data-l=\"c0397\">Aug 2026</a> asks whether the boss’s mind is made up.",
+       "k": "For one person",
+       "d": "Ask Verrilli’s question of a main client too, then bring one new fact or stop, because that client pays you."
+      },
+      {
+       "b": "Which tells you more, a reference or a trial?",
+       "t": "Shishir Mehrotra <a class=\"cite\" data-l=\"c3911\">Aug 2022</a> ranks references first and work samples second. Lauren Ipsen <a class=\"cite\" data-l=\"c3709\">Nov 2022</a> found chosen referees almost always praise.",
+       "k": "For one person",
+       "d": "Run the paid task first, then call one client they did not suggest, because the task shows skill and the call shows habits."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Lessons to use",
+   "groups": [
+    {
+     "h": "",
+     "items": []
+    },
+    {
+     "h": "Before you start work for a client",
+     "items": [
+      {
+       "b": "Find the person who wanted this job.",
+       "t": "In-house designers feel robbed when an outsider gets the best work, and may replace it later. Call them first and give them a visible part <a class=\"cite\" data-l=\"c1813\">Jessica Hische, Oct 2024</a>."
+      },
+      {
+       "b": "Ask for ten ranked problems, not a presentation.",
+       "t": "An invitation to present brings 50 slides. A form with ten numbered blanks makes the client do the thinking <a class=\"cite\" data-l=\"c2674\">Ebi Atawodi, Dec 2023</a>."
+      },
+      {
+       "b": "Ask for their favourite idea.",
+       "t": "Senior people nearly always have one and feel shy about saying it. Ask also what failure would look like <a class=\"cite\" data-l=\"c1559\">Chandra Janakiraman, Jan 2025</a>."
+      },
+      {
+       "b": "Write down what each side expects.",
+       "t": "You and the client each list your own job and what you expect back. Compare on the first call, so gaps show before blame does <a class=\"cite\" data-l=\"c3289\">Nikita Miller, Apr 2023</a>."
+      },
+      {
+       "b": "Set limits on your side, not theirs.",
+       "t": "Asking for no late changes hands them the power. Saying late changes go into the next round needs nothing from them <a class=\"cite\" data-l=\"c0645\">Dr. Becky Kennedy, Feb 2026</a>. Expect complaints."
+      },
+      {
+       "b": "Agree to be honest on day one.",
+       "t": "Feedback agreed at kickoff is a shared deal. After a mistake, it feels like an attack <a class=\"cite\" data-l=\"c0967\">Julie Zhuo, Sep 2025</a>."
+      },
+      {
+       "b": "Ask how to earn a gold star.",
+       "t": "Much friction is about style, such as when to message and what annoys them. Nobody knows until someone says it <a class=\"cite\" data-l=\"c1616\">Alisa Cohn, Jan 2025</a>."
+      }
+     ]
+    },
+    {
+     "h": "When a client dislikes what you made",
+     "items": [
+      {
+       "b": "Ask what led them there.",
+       "t": "Leaders state guesses as facts. The question can uncover a meeting, a board worry or an old scar, and that is what you fix <a class=\"cite\" data-l=\"c0577\">Jessica Fain, Mar 2026</a>."
+      },
+      {
+       "b": "Check whether they are confused or disagree.",
+       "t": "People often say something is unclear when they mean no. If confused, explain. If they disagree, stop explaining <a class=\"cite\" data-l=\"c1968\">Tomer Cohen, Sep 2024</a>."
+      },
+      {
+       "b": "Show them their bad idea.",
+       "t": "Some people must see it in purple before they let it go. Mock it up fast beside yours, and cap the rounds in the contract <a class=\"cite\" data-l=\"c1812\">Jessica Hische, Oct 2024</a>."
+      },
+      {
+       "b": "Have them sort their comments.",
+       "t": "Paige Costello <a class=\"cite\" data-l=\"c3077\">Jul 2023</a> asks whether each one is a must, a should or a consider. Do the musts, price the shoulds and park the rest."
+      },
+      {
+       "b": "Start with the part you accept.",
+       "t": "A bare thank you sounds like a brush-off. Name the five or ten percent you agree with, then return later with reasons on the rest <a class=\"cite\" data-l=\"c2657\">Kim Scott, Dec 2023</a>."
+      },
+      {
+       "b": "Match their brand before you send a sample.",
+       "t": "People filter out a prototype with the wrong fonts and buttons without judging the idea <a class=\"cite\" data-l=\"c0901\">Dylan Field, Oct 2025</a>."
+      }
+     ]
+    },
+    {
+     "h": "When you need a yes inside a bigger company",
+     "items": [
+      {
+       "b": "Arm your one supporter.",
+       "t": "Business deals involve five to seven people. The others can only kill it, so write short answers your contact can forward <a class=\"cite\" data-l=\"c2794\">April Dunford, Oct 2023</a>. Before about ten deals, ask the contact what those objections are."
+      },
+      {
+       "b": "Ask who could say no.",
+       "t": "Jen Abel <a class=\"cite\" data-l=\"c0057\">Aug 2026</a> asks the contact who might stop the deal, then offers that person 15 or 20 minutes to be heard."
+      },
+      {
+       "b": "Let the buyer shape the price.",
+       "t": "Offer open choices on size and timing, and trade any discount for a longer deal <a class=\"cite\" data-l=\"c0849\">Jen Abel, Nov 2025</a>."
+      },
+      {
+       "b": "Learn what your contact’s boss is judged on.",
+       "t": "Go two levels up, then report only what matters to them <a class=\"cite\" data-l=\"c3737\">Fareed Mosavat, Oct 2022</a>."
+      },
+      {
+       "b": "Say what waiting costs.",
+       "t": "Crusson pitched a sensible idea for months. Nobody refused and nobody decided, until another team explained why it had to be now <a class=\"cite\" data-l=\"c2168\">Tanguy Crusson, Jun 2024</a>."
+      },
+      {
+       "b": "Let someone they trust say it.",
+       "t": "At Pinterest, nobody believed Winters until growth heads at Dropbox and Facebook said the same things <a class=\"cite\" data-l=\"c3315\">Casey Winters, Mar 2023</a>."
+      },
+      {
+       "b": "Rehearse against their past objections.",
+       "t": "A Webflow colleague fed old reviews to a custom AI tool, and product managers now test pitches on it <a class=\"cite\" data-l=\"c0578\">Jessica Fain, Mar 2026</a>. Check first that client notes may go into one."
+      }
+     ]
+    },
+    {
+     "h": "If you have a boss or one main client",
+     "items": [
+      {
+       "b": "Report in the word leaders keep repeating.",
+       "t": "The same result is saved time to an engineer and a smaller cloud bill to an executive <a class=\"cite\" data-l=\"c0892\">Nicole Forsgren, Oct 2025</a>."
+      },
+      {
+       "b": "Put revenue on the first line.",
+       "t": "Carilu Dietrich <a class=\"cite\" data-l=\"c3236\">Apr 2023</a> says marketing heads mostly lose their jobs when the chief executive sees no partner in revenue. Leads come last."
+      },
+      {
+       "b": "Bring an answer to correct.",
+       "t": "Asking what to do gives your boss all the thinking. Say what you would do and ask where the gaps are <a class=\"cite\" data-l=\"c1403\">Wes Kao, Apr 2025</a>."
+      },
+      {
+       "b": "State a preference and admit it is not your call.",
+       "t": "Kenneth Berger <a class=\"cite\" data-l=\"c2231\">May 2024</a> finds this works better than staying silent or hiding behind data."
+      },
+      {
+       "b": "Ask for a one-quarter trial.",
+       "t": "Own one number, choose the work yourself, and agree to go back to normal if it fails <a class=\"cite\" data-l=\"c3890\">Marty Cagan, Aug 2022</a>."
+      },
+      {
+       "b": "Turn your ask into a policy.",
+       "t": "One marketing chief could not get severance alone, then won it for the whole leadership team <a class=\"cite\" data-l=\"c4120\">Jacob Warwick, Mar 2026</a>. Jacob Warwick says this is not common."
+      },
+      {
+       "b": "Credit people by name.",
+       "t": "Godin’s newsletter named every engineer who helped. About 40 were working on the project within four months, none reporting to Godin <a class=\"cite\" data-l=\"c1679\">Seth Godin, Dec 2024</a>."
+      }
+     ]
+    },
+    {
+     "h": "When a talk turns tense",
+     "items": [
+      {
+       "b": "Phone the angriest person.",
+       "t": "A Google policy head skipped the email, listened and gave the real reasons. The furious engineer changed sides and told everyone <a class=\"cite\" data-l=\"c1913\">Tamar Yehoshua, Sep 2024</a>."
+      },
+      {
+       "b": "Treat a lukewarm yes as a no.",
+       "t": "Ask what date or scope would be a definite yes, and write down that answer <a class=\"cite\" data-l=\"c2229\">Kenneth Berger, May 2024</a>."
+      },
+      {
+       "b": "Ask whether it was a mistake.",
+       "t": "One client was about to give up $90,000 when agreed severance came back halved. That question let the other side fix it without a fight <a class=\"cite\" data-l=\"c4119\">Jacob Warwick, Mar 2026</a>."
+      },
+      {
+       "b": "Stop when the mood shifts.",
+       "t": "Say you feel the change, repeat why this helps them, and offer to finish tomorrow. Keep the point open <a class=\"cite\" data-l=\"c1612\">Alisa Cohn, Jan 2025</a>."
+      },
+      {
+       "b": "Never settle a price live with a stronger negotiator.",
+       "t": "Be warm, ask for it in writing, and answer tomorrow <a class=\"cite\" data-l=\"c1686\">Jonathan Lowenhar, Dec 2024</a>."
+      },
+      {
+       "b": "After a bad call, send proof, not an explanation.",
+       "t": "Gridley laughed at a CTO’s idea, then quickly sent research that built on it <a class=\"cite\" data-l=\"c1214\">Hilary Gridley, Jun 2025</a>."
+      },
+      {
+       "b": "Apologise in four parts.",
+       "t": "Say what you did, how it landed, no excuse, and what changes <a class=\"cite\" data-l=\"c0646\">Dr. Becky Kennedy, Feb 2026</a>."
+      },
+      {
+       "b": "Practise the talk with AI.",
+       "t": "Dianne Penn <a class=\"cite\" data-l=\"c0410\">Jul 2026</a> uses a saved instruction built on one book about hard conversations. Leave out names and private details."
+      }
+     ]
+    },
+    {
+     "h": "Before you pay a freelancer",
+     "items": [
+      {
+       "b": "Try to automate the job for a week.",
+       "t": "Claire Vo <a class=\"cite\" data-l=\"c2353\">Apr 2024</a> cites a company that required this before any job was posted. It is second-hand. Hire only for the part that fails."
+      },
+      {
+       "b": "Do the job badly yourself first.",
+       "t": "Kevin Aluwi <a class=\"cite\" data-l=\"c3327\">Mar 2023</a> ran ads and wrote copy to learn what good looked like. Your failures become the test task."
+      },
+      {
+       "b": "Ask referees about the first review.",
+       "t": "Asking what criticism you will be giving assumes there is some, so it is hard to dodge <a class=\"cite\" data-l=\"c2785\">Paul Adams, Oct 2023</a>."
+      },
+      {
+       "b": "Borrow an expert for an hour.",
+       "t": "You cannot judge a coder or security person alone. A trusted engineer can check their work quickly <a class=\"cite\" data-l=\"c3125\">Luc Levesque, Jun 2023</a>."
+      },
+      {
+       "b": "Give feedback halfway through the trial.",
+       "t": "Whether they use it often shows how working together will feel <a class=\"cite\" data-l=\"c3113\">Melissa Tan, Jun 2023</a>."
+      },
+      {
+       "b": "Score traits before trusting your gut.",
+       "t": "Annie Duke <a class=\"cite\" data-l=\"c2275\">May 2024</a>, quoting from memory, says this lifted hiring success from about 50 to 65 percent."
+      },
+      {
+       "b": "Set a 30-day check.",
+       "t": "Ask one yes or no question: knowing what you know now, would you choose them again <a class=\"cite\" data-l=\"c2190\">Uri Levine, Jun 2024</a>?"
+      }
+     ]
+    },
+    {
+     "h": "Once someone works with you",
+     "items": [
+      {
+       "b": "Book the disagreement.",
+       "t": "Cook meets two close colleagues for 30 minutes a week, expecting conflict. Problems stay small <a class=\"cite\" data-l=\"c2501\">Megan Cook, Feb 2024</a>."
+      },
+      {
+       "b": "Swap sides before you argue.",
+       "t": "Each partner gives the three best reasons for the other’s choice. Then name who decides and by when <a class=\"cite\" data-l=\"c3461\">Keith Yandell, Feb 2023</a>."
+      },
+      {
+       "b": "Play for many rounds.",
+       "t": "Lütke says grabbing extra once costs far more than many rounds of fair dealing. Shopify and Stripe each assumed the other would win <a class=\"cite\" data-l=\"c1543\">Tobi Lütke, Feb 2025</a>."
+      },
+      {
+       "b": "State the consequence once, calmly.",
+       "t": "Tell a late freelancer that after Friday the job goes to someone else. Respect includes letting them choose <a class=\"cite\" data-l=\"c2236\">Kenneth Berger, May 2024</a>."
+      },
+      {
+       "b": "Watch how you react to their choices.",
+       "t": "If you are furious whenever someone decides differently, nobody will decide without you <a class=\"cite\" data-l=\"c1323\">Jerry Colonna, May 2025</a>."
+      },
+      {
+       "b": "Pay finders for clients who stay.",
+       "t": "Hold part of any commission until the client buys again <a class=\"cite\" data-l=\"c3623\">Sahil Mansuri, Dec 2022</a>. It needs clients first."
+      }
+     ]
+    },
+    {
+     "h": "When you want to meet someone who could hire you",
+     "items": [
+      {
+       "b": "List ten people who could change your year.",
+       "t": "Plan one useful thing to send each <a class=\"cite\" data-l=\"c2176\">Jeffrey Pfeffer, Jun 2024</a>."
+      },
+      {
+       "b": "Ask for advice, not introductions.",
+       "t": "Phyl Terry <a class=\"cite\" data-l=\"c1959\">Sep 2024</a> ignored requests for contacts. Anyone prepared who asked what Terry would do in their place would have got a call."
+      },
+      {
+       "b": "Offer help to the expert everyone asks for favours.",
+       "t": "Bob Moesta did this with Clay Christensen and got 27 years of quarterly meetings <a class=\"cite\" data-l=\"c2979\">Bob Moesta, Aug 2023</a>."
+      },
+      {
+       "b": "Name the awkward thing first.",
+       "t": "Tal Raviv told the whole story of a failed team, own mistakes included, and had the job two days later <a class=\"cite\" data-l=\"c1928\">Tal Raviv, Sep 2024</a>. Your version may be a gap in your CV."
+      },
+      {
+       "b": "Check that a founder can be argued with.",
+       "t": "Ask when someone on the team last changed their mind <a class=\"cite\" data-l=\"c3149\">Jeremy Henrickson, Jun 2023</a>."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Worth quoting",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "q": [
+        {
+         "id": "c0645",
+         "q": "Boundaries are what you tell someone else you will do, and it requires the other person to do nothing.",
+         "g": "Dr. Becky Kennedy",
+         "d": "Feb 2026",
+         "a": "42:21"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c2651",
+         "q": "What could I do or stop doing that would make it easier to work with me?",
+         "g": "Kim Scott",
+         "d": "Dec 2023",
+         "a": "37:35"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c2657",
+         "q": "it’s not disagreement that poses a risk to our relationships. It’s unspoken disagreement.",
+         "g": "Kim Scott",
+         "d": "Dec 2023",
+         "a": "47:10"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c2548",
+         "q": "Angry emails are easy. Sitting three feet from someone and being angry with them face-to-face is hard.",
+         "g": "Ethan Evans",
+         "d": "Jan 2024",
+         "a": "49:05"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c3204",
+         "q": "My biggest thing, and I say this all the time, is when you’re hiring you pick the people, but they pick when.",
+         "g": "Ayo Omojola",
+         "d": "May 2023",
+         "a": "28:46"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

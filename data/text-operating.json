@@ -1,0 +1,398 @@
+{
+ "lede": [
+  {
+   "t": "Set how many days a job is worth before you start. Keep about three things live, and show each to strangers while it is still rough. Your sites are too small for statistics, so watch five people, make one bold change and compare before with after. Keep only the numbers that would change your Monday, and spend the saved hours on the slowest step between request and delivery."
+  }
+ ],
+ "parts": [
+  {
+   "h": "What holds across episodes",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "Decide what a job is worth in days, then cut it until it fits.",
+       "t": "Asking how long something takes lets it grow. Ryan Singer sets the most time worth spending, then shapes a version that fits <a class=\"cite\" data-l=\"c1405\">Mar 2025</a>. Jason Fried does the same, with six weeks as the ceiling and one or two as normal <a class=\"cite\" data-l=\"c2619\">Dec 2023</a>. Nan Yu expects a rough working version by the first tenth of the time <a class=\"cite\" data-l=\"c1545\">Jan 2025</a>.",
+       "k": "Do this",
+       "d": "Write the number of days your next page or product is worth, and put the one-tenth date in your calendar."
+      },
+      {
+       "b": "Keep about three things live and name what you are leaving alone.",
+       "t": "Molly Graham says Facebook ran on the same three goals for five years, with one that won every clash <a class=\"cite\" data-l=\"c0704\">Jan 2026</a>. Brian Chesky listed every Airbnb project on one sheet and kept about a fifth <a class=\"cite\" data-l=\"c2724\">Nov 2023</a>. Vlad Loktev agreed each week which fires to let burn <a class=\"cite\" data-l=\"c1987\">Sep 2024</a>.",
+       "k": "Do this",
+       "d": "List everything open, keep three, and write a restart month beside the rest."
+      },
+      {
+       "b": "Plan the next few weeks closely and leave the rest vague.",
+       "t": "Janna Bastow’s planning tool showed that nobody hit their dates, so now, next and later replaced them <a class=\"cite\" data-l=\"c3754\">Oct 2022</a>. Calendly gives dates only for the stage in front of it <a class=\"cite\" data-l=\"c3412\">Annie Pearl, Feb 2023</a>. Lane Shackleton <a class=\"cite\" data-l=\"c2868\">Oct 2023</a> and Gustav Söderström <a class=\"cite\" data-l=\"c3180\">May 2023</a> both cap planning at a tenth of the time planned.",
+       "k": "Do this",
+       "d": "Put all your work in three columns, and date only events, seasonal orders and client deadlines."
+      },
+      {
+       "b": "Put a rough version in front of strangers before you polish it.",
+       "t": "You cannot tell which parts deserve polish until people use them. Nick Turley shipped ChatGPT ten days after deciding to, without chat history <a class=\"cite\" data-l=\"c1078\">Aug 2025</a>. Grant Lee tested rough versions on about 20 likely users who had no reason to be kind <a class=\"cite\" data-l=\"c0835\">Nov 2025</a>. Mayur Kamat warns against anything that takes six months to reach a user <a class=\"cite\" data-l=\"c1277\">May 2025</a>.",
+       "k": "Do this",
+       "d": "Any project with no user in the next four weeks gets cut to a piece that has one."
+      },
+      {
+       "b": "Speed up the slowest step, which is rarely the building.",
+       "t": "AI makes building faster, and the queue moves to approvals, content or checking <a class=\"cite\" data-l=\"c1064\">Brian Balfour, Aug 2025</a>. Varun Mohan’s sum: cut 30 units of coding to three and the whole job still takes 73 of 100 <a class=\"cite\" data-l=\"c1368\">Apr 2025</a>. Nicole Forsgren saw a feared system rebuild avoided by replacing a walked-over paper form with an email <a class=\"cite\" data-l=\"c0889\">Oct 2025</a>.",
+       "k": "Do this",
+       "d": "Time one client page from request to live, and fix the longest wait first."
+      },
+      {
+       "b": "Do it by hand until it breaks, then automate.",
+       "t": "Uber signed up drivers one at a time, then in classes. It built software only at about a thousand licence checks a week <a class=\"cite\" data-l=\"c2052\">Brian Tolkin, Aug 2024</a>. Revolut opened two countries the hard way before writing the recipe <a class=\"cite\" data-l=\"c1300\">Dmitry Zlokazov, May 2025</a>. Dhanji Prasanna adds a question before both: does the task need doing at all <a class=\"cite\" data-l=\"c0863\">Oct 2025</a>?",
+       "k": "Do this",
+       "d": "Stop one chore you want to automate for two weeks, and automate it only if someone misses it."
+      },
+      {
+       "b": "Skip split tests at your size.",
+       "t": "A split test shows two versions to different visitors at the same time. Ronny Kohavi says the maths needs tens of thousands of users, and about 200,000 to spot a 5% lift in shop sales <a class=\"cite\" data-l=\"c3034\">Jul 2023</a>. Elena Verna skips any test that cannot finish in a month <a class=\"cite\" data-l=\"c1569\">Jan 2025</a>. Jason Cohen says small tests mostly crown false winners <a class=\"cite\" data-l=\"c0677\">Jan 2026</a>.",
+       "k": "Do this",
+       "d": "Make one large change, note today’s numbers, and check again on days 1, 7 and 28."
+      },
+      {
+       "b": "Use numbers to find the problem and people to explain it.",
+       "t": "Julie Zhuo says data shows where people stop and never what to make instead <a class=\"cite\" data-l=\"c0965\">Sep 2025</a>. Maggie Crowley would take ten conversations over any dashboard when the question is why <a class=\"cite\" data-l=\"c2751\">Nov 2023</a>. At Facebook, one watched user overturned a plan to treat hidden posts as bad posts <a class=\"cite\" data-l=\"c2579\">Judd Antin, Jan 2024</a>.",
+       "k": "Do this",
+       "d": "Take your most puzzling number, and watch five people use that page before you change it."
+      },
+      {
+       "b": "Drop any number that would not change your next step.",
+       "t": "Crystal Widjaja calls the rest entertainment <a class=\"cite\" data-l=\"c3942\">Jul 2022</a>. Tom Verrilli asks what you would do if a test passed and if it failed, and skips it when the answers match <a class=\"cite\" data-l=\"c0387\">Aug 2026</a>. Will Larson’s group at Stripe studied outages so closely that it forgot to prevent them <a class=\"cite\" data-l=\"c2567\">Jan 2024</a>.",
+       "k": "Do this",
+       "d": "Write the decision beside every chart you own, and delete each chart with a blank."
+      },
+      {
+       "b": "Pair every goal with a number that catches cheating.",
+       "t": "A self-driving car is perfectly safe if it never moves, so Waymo also counts how often cars get stuck <a class=\"cite\" data-l=\"c3280\">Shweta Shrivastava, Apr 2023</a>. Kohavi sets a damage measure beside revenue <a class=\"cite\" data-l=\"c3039\">Jul 2023</a>. Airbnb Experiences ranked review scores above bookings early on <a class=\"cite\" data-l=\"c3978\">Nickey Skarstad, Jul 2022</a>.",
+       "k": "Do this",
+       "d": "Track orders taken beside late deliveries, and pages shipped beside client revisions, every Friday."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Where guests disagree",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "How rough can a first version be?",
+       "t": "Daniel Lereya says a wow at first showing means you built too much <a class=\"cite\" data-l=\"c1355\">Apr 2025</a>. Anuj Rathi would rather think harder and ship something better <a class=\"cite\" data-l=\"c2666\">Dec 2023</a>. Dylan Field holds two of quality, features and deadline, but says physical goods need quality from day one <a class=\"cite\" data-l=\"c2137\">Jun 2024</a>.",
+       "k": "For one person",
+       "d": "Ship web pages and small tools rough, and get physical goods and orders right first time, because a bad object cannot be updated."
+      },
+      {
+       "b": "Numbers or judgement?",
+       "t": "Karri Saarinen runs no split tests and sets no targets for single features <a class=\"cite\" data-l=\"c2844\">Oct 2023</a>. Matt LeMay wants every goal one sum away from the money <a class=\"cite\" data-l=\"c1068\">Aug 2025</a>. Archie Abrams says either can work, and having neither is the worst case <a class=\"cite\" data-l=\"c1759\">Nov 2024</a>.",
+       "k": "For one person",
+       "d": "Run whatever must pay this month on numbers and creative work on written standards, because only the first has bills waiting on it."
+      },
+      {
+       "b": "Can you trust before and after?",
+       "t": "Luc Levesque ships many clear improvements at once and compares the weeks either side <a class=\"cite\" data-l=\"c3122\">Jun 2023</a>. Mayur Kamat saw sign-up rates fall after a real improvement, because Bitcoin had crashed <a class=\"cite\" data-l=\"c1279\">May 2025</a>.",
+       "k": "For one person",
+       "d": "Compare before and after, write down holidays and sales, and treat small shifts as hints, because you lack the traffic for anything better."
+      },
+      {
+       "b": "Test with everything, or with one thing?",
+       "t": "Sri Batchu throws every effort at one try so a failure settles the matter <a class=\"cite\" data-l=\"c3096\">Jun 2023</a>. Jackson Shuttleworth strips version one until it tests only the main idea <a class=\"cite\" data-l=\"c1667\">Dec 2024</a>. Yet a badge test at the same company, Duolingo, was too thin to say anything <a class=\"cite\" data-l=\"c2801\">Gina Gotthilf, Oct 2023</a>.",
+       "k": "For one person",
+       "d": "Go all in on a kind of client and strip down a new product, because clients are few and small builds are cheap."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Lessons to use",
+   "groups": [
+    {
+     "h": "",
+     "items": []
+    },
+    {
+     "h": "Before you start building",
+     "items": [
+      {
+       "b": "Do the part most likely to fail first.",
+       "t": "A laptop architect Caitlin Kalinowski admired began by proving the cables fit through the hinge <a class=\"cite\" data-l=\"c0482\">May 2026</a>. For you that may be payment, or whether a stranger cares."
+      },
+      {
+       "b": "Write the launch announcement first.",
+       "t": "Amazon staff write the news, the problem and the fix before building. If you would not want it after reading, stop <a class=\"cite\" data-l=\"c3819\">Jason Shah, Sep 2022</a>."
+      },
+      {
+       "b": "Imagine it already failed.",
+       "t": "Give everyone five silent minutes to say what killed it, then plan against the top two answers <a class=\"cite\" data-l=\"c4092\">Shreyas Doshi, Jun 2022</a>."
+      },
+      {
+       "b": "Write your guess down with a number.",
+       "t": "Eric Ries remembered being right in an old meeting until the whiteboard turned up and proved otherwise <a class=\"cite\" data-l=\"c2770\">Oct 2023</a>."
+      },
+      {
+       "b": "Draw nine boxes.",
+       "t": "Fill them with the main chunks of work. An overfull plan shows on day one <a class=\"cite\" data-l=\"c1410\">Ryan Singer, Mar 2025</a>."
+      },
+      {
+       "b": "Finish everything that needs no decision.",
+       "t": "Before an event, do the printing, price tags and packing early. A surprise will need the spare days <a class=\"cite\" data-l=\"c0487\">Caitlin Kalinowski, May 2026</a>."
+      }
+     ]
+    },
+    {
+     "h": "On Monday, with every job pulling at you",
+     "items": [
+      {
+       "b": "Split what you want to do from what is needed.",
+       "t": "Maor Shlomo wanted to code when the business needed marketing, and asked this daily <a class=\"cite\" data-l=\"c1156\">Jul 2025</a>."
+      },
+      {
+       "b": "Plan on a calendar, since a list never runs out of room.",
+       "t": "Nir Eyal spends about ten minutes each Sunday placing time for self, people and work <a class=\"cite\" data-l=\"c2588\">Dec 2023</a>."
+      },
+      {
+       "b": "Divide ten dollars by last week’s hours.",
+       "t": "Anything that got ten cents had about 20 minutes and will not move <a class=\"cite\" data-l=\"c2503\">Megan Cook, Feb 2024</a>. Pause it or pay it properly."
+      },
+      {
+       "b": "Watch for fake work.",
+       "t": "Tidying a tracker feels like working. Stewart Butterfield admits doing it, usually when out of tasks known to be worth doing <a class=\"cite\" data-l=\"c0814\">Nov 2025</a>."
+      },
+      {
+       "b": "Use one small routine everywhere.",
+       "t": "Claire Hughes Johnson ran very different teams with the same goals, metrics and reviews <a class=\"cite\" data-l=\"c3390\">Mar 2023</a>. Try four lines per project: goal, number, next step, blocked by."
+      },
+      {
+       "b": "Replace the missing boss with a public promise.",
+       "t": "Gergely Orosz promised readers a weekly post and wrote four or five books’ worth in a year <a class=\"cite\" data-l=\"c3663\">Nov 2022</a>. It also made holidays hard."
+      },
+      {
+       "b": "Review lessons on Friday and leave out activity.",
+       "t": "Write what you learned, what proves it, and what you will do differently <a class=\"cite\" data-l=\"c3700\">Ben Williams, Nov 2022</a>."
+      }
+     ]
+    },
+    {
+     "h": "While a client job is open",
+     "items": [
+      {
+       "b": "Get the goal agreed before showing a design.",
+       "t": "Nickey Skarstad says this first check saves the most time <a class=\"cite\" data-l=\"c3980\">Jul 2022</a>. Send five lines and wait for a written yes."
+      },
+      {
+       "b": "Pin down vague requests.",
+       "t": "Nicole Forsgren says unclear goals are the biggest problem for 80% of the people they work with <a class=\"cite\" data-l=\"c3028\">Jul 2023</a>. Offer three meanings of better and get one chosen."
+      },
+      {
+       "b": "Ask for feedback at 20% and 80%.",
+       "t": "At 99% nobody can change anything, so the review is worthless <a class=\"cite\" data-l=\"c1273\">Krithika Shankarraman, May 2025</a>."
+      },
+      {
+       "b": "Name one approver and at most three reviewers.",
+       "t": "Asana cut its approval chains this way, and Paige Costello says pace and quality both rose <a class=\"cite\" data-l=\"c3080\">Jul 2023</a>."
+      },
+      {
+       "b": "Quote the demo and the finished job separately.",
+       "t": "First demos now take hours, while finished work takes longer than before <a class=\"cite\" data-l=\"c1290\">Aparna Chennapragada, May 2025</a>. This was seen inside very large companies."
+      },
+      {
+       "b": "End calls with three questions.",
+       "t": "What did we decide, who does what by when, and who else needs to know <a class=\"cite\" data-l=\"c1610\">Alisa Cohn, Jan 2025</a>?"
+      }
+     ]
+    },
+    {
+     "h": "When something breaks or a customer complains",
+     "items": [
+      {
+       "b": "Say it is your fault, then name the hour of your next update.",
+       "t": "Ethan Evans did this after a launch failed in front of Jeff Bezos, and each kept promise bought another hour <a class=\"cite\" data-l=\"c2547\">Jan 2024</a>."
+      },
+      {
+       "b": "Keep a chart of bad days.",
+       "t": "Count broken pages, late deliveries and failed payments by type, and remove the tallest bar first <a class=\"cite\" data-l=\"c2120\">Jeff Weinstein, Jul 2024</a>."
+      },
+      {
+       "b": "Treat each support message as a bill for something unclear.",
+       "t": "Wise cut those costs around 20% a year by fixing causes <a class=\"cite\" data-l=\"c2885\">Nilan Peiris, Sep 2023</a>. Sort your last 30 WhatsApp questions and answer the top one on the page."
+      },
+      {
+       "b": "Track orders that needed no help.",
+       "t": "Stripe Atlas went from 15% to 85% of founders with no support ticket, by its own count <a class=\"cite\" data-l=\"c2119\">Jeff Weinstein, Jul 2024</a>. Never reach the number by hiding your contact button."
+      },
+      {
+       "b": "Let AI draft replies while you correct them.",
+       "t": "OpenAI’s support bot answered what it was sure of and drafted the rest for a person <a class=\"cite\" data-l=\"c1389\">Kevin Weil, Apr 2025</a>. Automate only the repeats."
+      },
+      {
+       "b": "Find the reply time that loses the sale.",
+       "t": "Lyft’s bookings stopped improving once a driver was two minutes away <a class=\"cite\" data-l=\"c1898\">Benjamin Lauzier, Sep 2024</a>. Compare reply minutes with orders across 30 old chats."
+      },
+      {
+       "b": "Buy from yourself on a cheap phone.",
+       "t": "Amazon leaders placed real orders before launches and wrote long notes on what went wrong <a class=\"cite\" data-l=\"c3827\">Jason Shah, Sep 2022</a>."
+      }
+     ]
+    },
+    {
+     "h": "When you ask people what they think",
+     "items": [
+      {
+       "b": "Discount a definite yes.",
+       "t": "People who say five out of five buy 30 to 50% of the time, and fours buy 10 to 20% <a class=\"cite\" data-l=\"c3607\">Madhavan Ramanujam, Dec 2022</a>. This is a consultant’s rule of thumb."
+      },
+      {
+       "b": "Ask people who walked away what happened.",
+       "t": "After ten or more failed tests, one plain email told LogMeIn that people doubted its product was free <a class=\"cite\" data-l=\"c1980\">Sean Ellis, Sep 2024</a>. Fixing that lifted downloads 300%."
+      },
+      {
+       "b": "Offer no list of reasons.",
+       "t": "Jason Cohen’s top cancel reason was simply the first in the list <a class=\"cite\" data-l=\"c0669\">Jan 2026</a>."
+      },
+      {
+       "b": "Show two versions and ask for a pick.",
+       "t": "People give unsteady scores but choose easily <a class=\"cite\" data-l=\"c0878\">Chip Huyen, Oct 2025</a>. Use it for designs and headlines."
+      },
+      {
+       "b": "Stop when you can predict the next answer.",
+       "t": "That was Nick Turley’s rule <a class=\"cite\" data-l=\"c1081\">Aug 2025</a>. Shaun Clowes puts it at 7 to 14 interviews for one type of customer <a class=\"cite\" data-l=\"c1631\">Dec 2024</a>."
+      },
+      {
+       "b": "Ask AI where your plan disagrees with customers.",
+       "t": "Clowes pastes in interviews and the strategy, and asks only for mismatches <a class=\"cite\" data-l=\"c1630\">Dec 2024</a>. Remove client names first."
+      },
+      {
+       "b": "Read the odd details yourself.",
+       "t": "AI finds themes well and misses the unusual remark worth acting on <a class=\"cite\" data-l=\"c0674\">Jason Cohen, Jan 2026</a>."
+      }
+     ]
+    },
+    {
+     "h": "When you open your visitor numbers",
+     "items": [
+      {
+       "b": "Doubt a sudden jump.",
+       "t": "Ronny Kohavi says nine in ten huge results turned out to be flaws <a class=\"cite\" data-l=\"c3036\">Jul 2023</a>. Check for bots, double counting and your own visits."
+      },
+      {
+       "b": "Test the tracking by clicking.",
+       "t": "Albert Cheng’s team spent three months with its return measure set up backwards <a class=\"cite\" data-l=\"c0934\">Oct 2025</a>. Do each key action once and see that it lands."
+      },
+      {
+       "b": "Ask who never made it into the data.",
+       "t": "Someone who cannot load your form never appears as a lost order <a class=\"cite\" data-l=\"c2105\">Jessica Lachs, Jul 2024</a>. Try it on slow internet."
+      },
+      {
+       "b": "Count people and ignore the rate.",
+       "t": "The easiest way to raise a percentage is to make the step before it harder <a class=\"cite\" data-l=\"c1751\">Archie Abrams, Nov 2024</a>."
+      },
+      {
+       "b": "Ask every buyer how they found you.",
+       "t": "Visitors sent by AI answers often type your name later, so tools credit Google or nobody <a class=\"cite\" data-l=\"c0989\">Ethan Smith, Sep 2025</a>."
+      },
+      {
+       "b": "Check old wins again.",
+       "t": "At Shopify, 30 to 40% of early lifts were gone within a year <a class=\"cite\" data-l=\"c1752\">Archie Abrams, Nov 2024</a>."
+      }
+     ]
+    },
+    {
+     "h": "When AI does part of the work",
+     "items": [
+      {
+       "b": "Save every edit you make to a draft.",
+       "t": "Your changes show exactly where the AI is weak <a class=\"cite\" data-l=\"c0691\">Aishwarya Naresh Reganti and Kiriti Badam, Jan 2026</a>. After ten jobs, turn the three commonest edits into rules."
+      },
+      {
+       "b": "Budget for checking.",
+       "t": "SaaStr’s 20 agents need 10 to 15 hours of review a week, with results about equal to the ten people before them <a class=\"cite\" data-l=\"c0716\">Jason Lemkin, Jan 2026</a>."
+      },
+      {
+       "b": "Inspect a few outputs to the bottom.",
+       "t": "Dmitry Zlokazov digs fully into 7 to 10 of about a hundred projects <a class=\"cite\" data-l=\"c1299\">May 2025</a>. Pick two outputs a week and check every line and link."
+      },
+      {
+       "b": "Cap what runs at once.",
+       "t": "Spare hands drift to tasks nobody needs <a class=\"cite\" data-l=\"c0734\">Matt MacInnis, Dec 2025</a>. Keep five builds going until one ships."
+      },
+      {
+       "b": "Keep paying for boring tools.",
+       "t": "Upkeep usually costs more attention than the fee you save <a class=\"cite\" data-l=\"c0868\">Dhanji R. Prasanna, Oct 2025</a>. A cheap tool you barely use may be worth replacing."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Worth quoting",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "q": [
+        {
+         "id": "c3754",
+         "q": "The further out you plan, the more you’re making it up. We know this.",
+         "g": "Janna Bastow",
+         "d": "Oct 2022",
+         "a": "25:08"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c2576",
+         "q": "We don’t validate, we falsify. We are looking to be wrong.",
+         "g": "Judd Antin",
+         "d": "Jan 2024",
+         "a": "25:49"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c3101",
+         "q": "in many ways you ship your calendar",
+         "g": "Sri Batchu",
+         "d": "Jun 2023",
+         "a": "20:31"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c0498",
+         "q": "So if someone tells you, “I’m serious about something,” great. Now show me the apparatus.",
+         "g": "Eric Ries",
+         "d": "May 2026",
+         "a": "54:13"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c3529",
+         "q": "you only need to reduce the uncertainty to an acceptable amount to be able to make the next decision that you need to make.",
+         "g": "John Cutler",
+         "d": "Jan 2023",
+         "a": "1:33:02"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

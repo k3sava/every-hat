@@ -1,0 +1,390 @@
+{
+ "lede": [
+  {
+   "t": "Run fewer things at once, do the hard one before you open messages, and put rest and people in the calendar before work. That is where these guests keep landing, whatever their job. Hours matter, but so do dull work, constant changes of plan, and effort that moves nothing."
+  }
+ ],
+ "parts": [
+  {
+   "h": "What holds across episodes",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "Cut projects before you tidy your system.",
+       "t": "Shreyas Doshi was stressed for 16 or 17 years despite good lists and calendars, because no system survives too much scope <a class=\"cite\" data-l=\"c1783\">Oct 2024</a>. Tristan de Montebello finds that a painfully short list gets more finished <a class=\"cite\" data-l=\"c1855\">Oct 2024</a>. Jason Feifer adds the upkeep test: ask who will keep a thing running before you build it <a class=\"cite\" data-l=\"c2832\">Oct 2023</a>.",
+       "k": "Do this",
+       "d": "Keep only two projects active for four weeks. Put the rest on a page called not now."
+      },
+      {
+       "b": "Track how work feels, not only how long it takes.",
+       "t": "Nickey Skarstad coloured every meeting green, yellow or red, and saw that a good company still held the wrong job <a class=\"cite\" data-l=\"c3976\">Jul 2022</a>. Matt Mochary colours each hour, removes the reds, and repeats until about 80% is green <a class=\"cite\" data-l=\"c3687\">Nov 2022</a>. Rachel Lockett uses a nightly list of five things that fed you and five that drained you <a class=\"cite\" data-l=\"c0800\">Nov 2025</a>.",
+       "k": "Do this",
+       "d": "Colour every block for two weeks, then drop, automate or hand over the most common red. Work that pays the bills can be red and still need doing."
+      },
+      {
+       "b": "Give the hardest job your first slot, before any inbox.",
+       "t": "Stripe’s John Collison told Jeff Weinstein to stop clearing problems three to 100 and stay stuck on one and two <a class=\"cite\" data-l=\"c2123\">Jul 2024</a>. Jake Knapp and John Zeratsky pick one highlight the night before and give it 60 to 90 minutes <a class=\"cite\" data-l=\"c2474\">Feb 2024</a>. Nir Eyal calls work messages the worst distraction, because they feel useful <a class=\"cite\" data-l=\"c2590\">Dec 2023</a>.",
+       "k": "Do this",
+       "d": "Tonight, write tomorrow’s one job on paper. Tomorrow, set a five-minute timer on it before you open anything, as Ada Chen Rekhi does <a class=\"cite\" data-l=\"c3267\">Apr 2023</a>."
+      },
+      {
+       "b": "Set a limit on AI agents and an hour when they stop.",
+       "t": "Simon Willison has 25 years of experience and is worn out by 11 am after running four agents <a class=\"cite\" data-l=\"c0556\">Apr 2026</a>. Later in the year Willison described losing sleep because an idle agent felt like waste <a class=\"cite\" data-l=\"c0193\">Nov 2026</a>. Molly Graham argues that agents use the same headspace as people you manage, though nobody has measured it <a class=\"cite\" data-l=\"c0276\">Sep 2026</a>.",
+       "k": "Do this",
+       "d": "Run two at once this week. After dinner, start nothing unless you can name one person who needs it."
+      },
+      {
+       "b": "Burnout has causes other than long hours.",
+       "t": "Tulsee Doshi names two: constant churn, and work that feels like a waste <a class=\"cite\" data-l=\"c0236\">Nov 2026</a>. Geoff Charles felt most burned out when effort moved nothing <a class=\"cite\" data-l=\"c3020\">Aug 2023</a>. Jessica Hische says sameness wears people out faster than hours, and rests by switching to a different kind of work <a class=\"cite\" data-l=\"c1822\">Oct 2024</a>. None of this replaces sleep.",
+       "k": "Do this",
+       "d": "Plan each day as three unlike blocks, such as writing, handwork and selling. Kill or finish the project with most effort and least movement."
+      },
+      {
+       "b": "Write a worry down until it becomes a sum or a task.",
+       "t": "Graham Weaver lists every fear about a project, and most turn into to-do items <a class=\"cite\" data-l=\"c1581\">Jan 2025</a>. Chip Conley sorts worry into four columns: know, do not know, can affect, cannot affect <a class=\"cite\" data-l=\"c1098\">Aug 2025</a>. For money fear, Molly Graham works out the least needed each month and asks whether you could earn it <a class=\"cite\" data-l=\"c0702\">Jan 2026</a>.",
+       "k": "Do this",
+       "d": "Write your bare monthly number, what your business brings in, and how many months of savings cover the gap. That gives you a real date for any big decision about your work."
+      },
+      {
+       "b": "Take a small step first and let the mood follow.",
+       "t": "Hilary Gridley borrows this from therapy: action lifts the mood, not the other way round <a class=\"cite\" data-l=\"c1215\">Jun 2025</a>. Donna Lichaw shrank an executive’s scary change to thirty seconds and tried it in the room <a class=\"cite\" data-l=\"c2450\">Feb 2024</a>. Jason Shah saw visible progress lift a team when speeches and perks did not <a class=\"cite\" data-l=\"c3826\">Sep 2022</a>.",
+       "k": "Do this",
+       "d": "When a prospect goes quiet, publish the smallest open item you have before you reopen the inbox."
+      },
+      {
+       "b": "Book rest and people first, and defend them on busy days.",
+       "t": "Amol Avasare takes two short breaks even on the wildest days, a habit learned while recovering from an injury <a class=\"cite\" data-l=\"c0549\">Apr 2026</a>. Jonny Miller treats a long push as borrowed money and books the repayment in advance <a class=\"cite\" data-l=\"c2507\">Jan 2024</a>. Eyal puts friends and family in the week before work, because friendships end from neglect more than from fights <a class=\"cite\" data-l=\"c2596\">Dec 2023</a>.",
+       "k": "Do this",
+       "d": "Before the next launch or busy season, block the recovery days and tell one person the dates."
+      },
+      {
+       "b": "Working alone needs a small group of equals.",
+       "t": "Gustaf Alströmer describes startup groups of about seven that meet every two weeks to report goals, hits and misses <a class=\"cite\" data-l=\"c3403\">Mar 2023</a>. Jerry Colonna wants a group where you say the truth and nobody rushes to fix it <a class=\"cite\" data-l=\"c1328\">May 2025</a>. Fiona Fung saw engineers on the Claude Code team feel alone with their agents until they built side by side over lunch <a class=\"cite\" data-l=\"c0456\">Jun 2026</a>. Colonna and Graham sell groups like this, so weigh that.",
+       "k": "Do this",
+       "d": "Invite three solo builders to one hour every two weeks. Ask for last goals, hit or missed, and what got in the way."
+      },
+      {
+       "b": "Reaching the target will not settle how you feel.",
+       "t": "Weaver got the big payout after 15 years, was thrilled for a couple of days, then felt low because nothing inside had changed <a class=\"cite\" data-l=\"c1586\">Jan 2025</a>. Andrew Wilkinson had the same worries at $15M in yearly sales as at nearly $300M <a class=\"cite\" data-l=\"c1178\">Jul 2025</a>. Andy Johns kept finding another summit until it became dangerous <a class=\"cite\" data-l=\"c2931\">Sep 2023</a>. All three speak after making money, which does ease bills.",
+       "k": "Do this",
+       "d": "Write a stopping line for this year for income, hours and number of projects. Rest when you hit one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Where guests disagree",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "Rules or wanting it:",
+       "t": "Alex Komoroske says a rule you always keep beats one you sometimes keep, with one named exception built in <a class=\"cite\" data-l=\"c1896\">Oct 2024</a>. Kenneth Berger says discipline lasts a week, and only something you want lasts a year <a class=\"cite\" data-l=\"c2237\">May 2024</a>.",
+       "k": "For one person",
+       "d": "Use flat rules for invoices, backups and message hours, and follow interest in creative work, because dull jobs never become wants."
+      },
+      {
+       "b": "Fix a weak spot or work around it:",
+       "t": "Lichaw says fixing what is broken mostly wastes energy, so automate it <a class=\"cite\" data-l=\"c2449\">Feb 2024</a>. Vikrama Dhiman says learn the skill your background never taught you <a class=\"cite\" data-l=\"c2255\">May 2024</a>. Andrew Bosworth gave disliked work six months and came to love some of it <a class=\"cite\" data-l=\"c2440\">Mar 2024</a>.",
+       "k": "For one person",
+       "d": "Give one avoided hat two hours a week for six months, then decide, because you have no colleague to hand it to yet. Security and tax stay on the list either way."
+      },
+      {
+       "b": "All in or a steady pace:",
+       "t": "Eoghan McCabe says winning in AI companies now takes 12 hours a day, every day, so pay the price or get out <a class=\"cite\" data-l=\"c1053\">Aug 2025</a>. Vlad Loktev cut hours after hitting rock bottom and got more done, though only after years of long days <a class=\"cite\" data-l=\"c1997\">Sep 2024</a>. Josh Woodward calls a sprint season, then calls it over <a class=\"cite\" data-l=\"c0264\">Oct 2026</a>.",
+       "k": "For one person",
+       "d": "Choose seasons with a written end date, because your edge is taste and trust, not outlasting funded teams."
+      },
+      {
+       "b": "Say yes or say no:",
+       "t": "Matthew Dicks says yes first, since a yes can still become a no <a class=\"cite\" data-l=\"c2638\">Dec 2023</a>. Susan Cain says agree only if you would do it tomorrow <a class=\"cite\" data-l=\"c1439\">Mar 2025</a>.",
+       "k": "For one person",
+       "d": "Use Cain’s test by default, because you already do every job. Keep Dicks for one-off trials you turned down out of fear."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Lessons to use",
+   "groups": [
+    {
+     "h": "",
+     "items": []
+    },
+    {
+     "h": "When you sit down and cannot start",
+     "items": [
+      {
+       "b": "Have someone sit with you.",
+       "t": "Matt Mochary books a person to be present during the hour kept for the top goal. They can do their own work. A silent video call with a friend will do <a class=\"cite\" data-l=\"c3686\">Nov 2022</a>."
+      },
+      {
+       "b": "Say not yet, then wait ten minutes.",
+       "t": "When you reach for the phone, start a timer and name the feeling in one word. The urge often fades by itself <a class=\"cite\" data-l=\"c2587\">Nir Eyal, Dec 2023</a>."
+      },
+      {
+       "b": "Put obstacles in front of the feed.",
+       "t": "John Zeratsky deleted apps, stays logged out and hides the LinkedIn feed with a browser extension. Willpower loses to an endless page <a class=\"cite\" data-l=\"c2476\">Feb 2024</a>."
+      },
+      {
+       "b": "Put the router on a plug timer.",
+       "t": "Eyal’s has gone off at 10 pm for years, using a timer that cost about ten dollars. Leave agents and anything else that must stay online on another plug <a class=\"cite\" data-l=\"c2592\">Dec 2023</a>."
+      },
+      {
+       "b": "List what you dodge.",
+       "t": "Claire Vo treats avoidance as a signal that a task should be dropped or given to a system <a class=\"cite\" data-l=\"c0572\">Mar 2026</a>."
+      },
+      {
+       "b": "Remove the excuse of no time.",
+       "t": "Clear small jobs for two days. On the third morning, take only the nagging task to a cafe <a class=\"cite\" data-l=\"c4094\">Shreyas Doshi, Jun 2022</a>."
+      }
+     ]
+    },
+    {
+     "h": "Before you agree to something new",
+     "items": [
+      {
+       "b": "Name what a free hour is for.",
+       "t": "An unnamed hour fills itself. Block two hours with the exact piece written in, so a no becomes a yes to that <a class=\"cite\" data-l=\"c0803\">Rachel Lockett, Nov 2025</a>."
+      },
+      {
+       "b": "Check whether a call only flatters you.",
+       "t": "Ivan Zhao filled days with investors who called, until one said Zhao wanted validation, not money. Mark last month’s calls as earns, teaches or flatters <a class=\"cite\" data-l=\"c1477\">Mar 2025</a>."
+      },
+      {
+       "b": "Give extra work an end date.",
+       "t": "Melissa Tan accepts a gap for a quarter and says upfront that someone else must own it afterwards. Try it on duties you drifted into <a class=\"cite\" data-l=\"c3115\">Jun 2023</a>."
+      },
+      {
+       "b": "Price in your mornings.",
+       "t": "Jeffrey Pfeffer says you can have power or control of your time, not both. Before you chase a bigger title, write what you would stop deciding for yourself <a class=\"cite\" data-l=\"c2184\">Jun 2024</a>."
+      },
+      {
+       "b": "Build stock before promising a series.",
+       "t": "Lenny pictures next week’s post as a boulder rolling behind. Finish four pieces before you announce anything weekly <a class=\"cite\" data-l=\"c4130\">Mar 2026</a>."
+      },
+      {
+       "b": "Decide if it needs to grow.",
+       "t": "Jason Cohen says a flat business is fine if you are still learning. That is easier to say after two big companies <a class=\"cite\" data-l=\"c0679\">Jan 2026</a>."
+      }
+     ]
+    },
+    {
+     "h": "Before a pitch or an interview",
+     "items": [
+      {
+       "b": "Breathe out for twice as long as you breathe in.",
+       "t": "Four in, hold four, eight out, for a minute or two. Practise on calm mornings so it is there when you need it <a class=\"cite\" data-l=\"c2505\">Jonny Miller, Jan 2024</a>."
+      },
+      {
+       "b": "Give them something to do first.",
+       "t": "Nerves peak just before you speak and in the first minute. Open with a question or something in their hands <a class=\"cite\" data-l=\"c2373\">Matt Abrahams, Mar 2024</a>."
+      },
+      {
+       "b": "Aim to be plain.",
+       "t": "Judging each sentence while you say it eats your attention. Just answer the question <a class=\"cite\" data-l=\"c2372\">Matt Abrahams, Mar 2024</a>."
+      },
+      {
+       "b": "Start where you know most.",
+       "t": "Sriram Krishnan still feels undeserving in new jobs, and opens with a subject they have truly worked on <a class=\"cite\" data-l=\"c3368\">Mar 2023</a>."
+      },
+      {
+       "b": "Play a funny clip right before.",
+       "t": "Nancy Duarte saves clips unwatched, because laughing resets the nerves <a class=\"cite\" data-l=\"c3160\">Jun 2023</a>."
+      },
+      {
+       "b": "Debrief with a friend straight after.",
+       "t": "One candidate called an interview a disaster in the same message that said they were through to the next round. Report the words said before how you felt <a class=\"cite\" data-l=\"c1963\">Phyl Terry, Sep 2024</a>."
+      }
+     ]
+    },
+    {
+     "h": "After a rejection or harsh comment",
+     "items": [
+      {
+       "b": "Time your recovery.",
+       "t": "Nilan Peiris measures how fast you get up, not how often you fall. Allow an hour to be annoyed, then write the next step <a class=\"cite\" data-l=\"c2891\">Sep 2023</a>."
+      },
+      {
+       "b": "Send nothing for a day.",
+       "t": "Let it hurt, then ask one curious question about where the feedback came from <a class=\"cite\" data-l=\"c1835\">Anneka Gupta, Oct 2024</a>."
+      },
+      {
+       "b": "Hold big reactions for two weeks.",
+       "t": "Molly Graham acts only on feelings that last longer than that. A missed payment or an unsafe site gets fixed the same day <a class=\"cite\" data-l=\"c0703\">Jan 2026</a>."
+      },
+      {
+       "b": "Read it as a score on one skill.",
+       "t": "Julie Zhuo sees a person as many separate scales. Being slow in meetings was the same trait as being thoughtful <a class=\"cite\" data-l=\"c0970\">Sep 2025</a>."
+      },
+      {
+       "b": "Pick whose opinion counts.",
+       "t": "Kunal Shah changes at once for people who have done better, ignores strangers, and hears customers separately <a class=\"cite\" data-l=\"c2390\">Mar 2024</a>."
+      },
+      {
+       "b": "Check what you threw away.",
+       "t": "Nikhyl Singhal says people dismiss criticism that clashes with a known strength. The real problem often sits in that pile <a class=\"cite\" data-l=\"c3132\">Jun 2023</a>."
+      }
+     ]
+    },
+    {
+     "h": "While you are learning a new hat",
+     "items": [
+      {
+       "b": "Keep a file of corrections.",
+       "t": "A young writer at Every put each edit into a prompt and checked new drafts against it. Dan Shipper, the boss, says that made a year of progress in two months <a class=\"cite\" data-l=\"c1136\">Jul 2025</a>."
+      },
+      {
+       "b": "Turn a free course outline into a tutor.",
+       "t": "Paste it into AI, take one lesson, explain it back and ask what you got wrong. Ask for blunt marking, because it is too gentle <a class=\"cite\" data-l=\"c0966\">Julie Zhuo, Sep 2025</a>."
+      },
+      {
+       "b": "Practise where you stumble.",
+       "t": "Use two-minute drills that you fail about half the time, with instant feedback <a class=\"cite\" data-l=\"c1853\">Tristan de Montebello, Oct 2024</a>."
+      },
+      {
+       "b": "Count attempts in hundreds.",
+       "t": "Logan Kilpatrick treats five failures as no tries at all. Draw 100 boxes for cold messages, and change something as you go <a class=\"cite\" data-l=\"c2491\">Feb 2024</a>."
+      },
+      {
+       "b": "Use one method for a year.",
+       "t": "Someone Petra Wille coaches stopped reading widely and applied one customer research book again and again <a class=\"cite\" data-l=\"c3642\">Nov 2022</a>."
+      },
+      {
+       "b": "Finish loops before you read more.",
+       "t": "John Cutler counts trips from bet to result. Ship one idea from this library before you open another card <a class=\"cite\" data-l=\"c3524\">Jan 2023</a>."
+      }
+     ]
+    },
+    {
+     "h": "When creative work starts to feel like another shift",
+     "items": [
+      {
+       "b": "Define success as something you control.",
+       "t": "For the next project, write that it worked if you finished it and learned one technique. Look at visits after seven days <a class=\"cite\" data-l=\"c1321\">Jerry Colonna, May 2025</a>."
+      },
+      {
+       "b": "Keep one project where money talk is banned.",
+       "t": "Hari Srinivasan makes books and board games as art. One bedtime-story book reached about half a million readers anyway <a class=\"cite\" data-l=\"c3063\">Jul 2023</a>."
+      },
+      {
+       "b": "Set a tight limit.",
+       "t": "One colour, one interaction, one day. Tara Seshan watched a film made in the 1950s with one hand-held camera and felt short of excuses <a class=\"cite\" data-l=\"c0354\">Aug 2026</a>."
+      },
+      {
+       "b": "Use a two-hour idea session.",
+       "t": "Sleep well, have one coffee, and have somewhere to be straight after <a class=\"cite\" data-l=\"c4133\">Lenny Rachitsky, Mar 2026</a>."
+      },
+      {
+       "b": "Solve one hard thing a day without AI.",
+       "t": "Noam Segal thinks each problem you hand over lowers your belief in yourself. The survey did not test that directly <a class=\"cite\" data-l=\"c0429\">Jul 2026</a>."
+      },
+      {
+       "b": "Invent small celebrations.",
+       "t": "Long projects hide their progress. Name the next three milestones and how you will mark each one <a class=\"cite\" data-l=\"c4035\">Brandon Chu, Jun 2022</a>."
+      }
+     ]
+    },
+    {
+     "h": "On your Sunday check of the week",
+     "items": [
+      {
+       "b": "Score the basics.",
+       "t": "Jonny Miller scores the quiet signs first, such as sleep, a short temper and trouble switching off. If scores fall two weeks running, cancel one commitment <a class=\"cite\" data-l=\"c2506\">Jan 2024</a>."
+      },
+      {
+       "b": "See which habit goes first when you are busy.",
+       "t": "Years of weekly goals showed Christina Wodtke that self-care stopped every time. Make yours a named weekly goal <a class=\"cite\" data-l=\"c3364\">Mar 2023</a>."
+      },
+      {
+       "b": "Write what the week is for.",
+       "t": "Nikita Miller dropped the word balance and names what this week is for. Tell the people who will get less of you <a class=\"cite\" data-l=\"c3292\">Apr 2023</a>."
+      },
+      {
+       "b": "Ask what being overloaded gives you.",
+       "t": "Colonna notices that people complain of being busy, yet feel uneasy with an empty calendar. Money and family pressure are real causes too <a class=\"cite\" data-l=\"c1319\">May 2025</a>."
+      },
+      {
+       "b": "Leave no loose end undecided.",
+       "t": "Maya Prohovnik ends each day by marking every leftover do, delegate, defer or delete <a class=\"cite\" data-l=\"c2878\">Sep 2023</a>."
+      },
+      {
+       "b": "Know when to bring in help.",
+       "t": "In real distress, Andy Johns says see whichever professional is available first. Otherwise, try two or three therapists and pick the one you feel safe with <a class=\"cite\" data-l=\"c2930\">Sep 2023</a>."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Worth quoting",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "q": [
+        {
+         "id": "c0702",
+         "q": "“Specific financial anxiety is much more useful than existential financial anxiety.”",
+         "g": "Molly Graham",
+         "d": "Jan 2026",
+         "a": "33:37"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c2123",
+         "q": "You are one of the best people I’ve ever worked with at solving problems three through 100, but I need you stuck on problems one and two.",
+         "g": "Jeff Weinstein",
+         "d": "Jul 2024",
+         "a": "2:32:29"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c0652",
+         "q": "This feels hard because it is hard, not because I’m doing something wrong.",
+         "g": "Dr. Becky Kennedy",
+         "d": "Feb 2026",
+         "a": "1:28:52"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c1948",
+         "q": "overwork kind of lets you just sidestep doing the hard work of figuring out what’s important in the first place.",
+         "g": "Camille Fournier",
+         "d": "Sep 2024",
+         "a": "45:51"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c2832",
+         "q": "What’s the point of building something if you can’t maintain it?",
+         "g": "Jason Feifer",
+         "d": "Oct 2023",
+         "a": "1:34:10"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

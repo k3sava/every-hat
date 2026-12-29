@@ -1,0 +1,21 @@
+# every hat
+
+> 4,173 lessons from 373 episodes of Lenny’s Podcast, sorted into the fifteen jobs one founder does. Made by a listener, not connected with Lenny Rachitsky.
+
+- [Finding what people want](https://k3sava.github.io/every-hat/demand/): Go and look before you build.
+- [Selling](https://k3sava.github.io/every-hat/selling/): From the first message to the signed deal.
+- [Marketing and brand](https://k3sava.github.io/every-hat/marketing/): Being noticed, named and remembered.
+- [Growth and keeping people](https://k3sava.github.io/every-hat/growth/): When people come once and don’t come back.
+- [Strategy and pricing](https://k3sava.github.io/every-hat/strategy/): What to pick, what to drop, what to charge.
+- [Design and taste](https://k3sava.github.io/every-hat/design/): Deciding what good looks like.
+- [Building with AI](https://k3sava.github.io/every-hat/building/): Shipping software when you don’t write code.
+- [Security and trust](https://k3sava.github.io/every-hat/security/): What AI may touch, and what clients will ask.
+- [Running the work](https://k3sava.github.io/every-hat/operating/): Plans, deadlines and simple numbers.
+- [Clients, bosses and helpers](https://k3sava.github.io/every-hat/people/): Hard talks, and the first person you pay.
+- [Writing and speaking](https://k3sava.github.io/every-hat/speaking/): Decks, updates, pages and calls.
+- [Energy and focus](https://k3sava.github.io/every-hat/self/): Doing all of this without burning out.
+- [Careers and pay](https://k3sava.github.io/every-hat/careers/): Finding the next role, and what to ask for.
+- [Where AI and work are going](https://k3sava.github.io/every-hat/future/): What guests expect, and how sure they are.
+- [Founder life, art and community](https://k3sava.github.io/every-hat/founder/): Money, making things and the people around you.
+- [Arguments](https://k3sava.github.io/every-hat/arguments/)
+- [Episodes](https://k3sava.github.io/every-hat/episodes/)

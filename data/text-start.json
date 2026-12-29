@@ -1,0 +1,105 @@
+{
+ "lede": [
+  {
+   "t": "Do fewer things, sell to people who are already stuck, and put your own hand on whatever customers see. That is where 373 episodes meet for someone who does every job alone. Making things is now cheap, so choosing, trust and proof are what people pay for."
+  }
+ ],
+ "parts": [
+  {
+   "h": "The ten moves that matter most",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "Keep two projects active at once.",
+       "t": "Good lists cannot rescue too much work <a class=\"cite\" data-l=\"c1783\">Shreyas Doshi, Oct 2024</a>. A painfully short list gets more finished <a class=\"cite\" data-l=\"c1855\">Tristan de Montebello, Oct 2024</a>.",
+       "k": "Do this",
+       "d": "Give the project with the best real signal half your hours for four weeks. Put the rest on a page called not now."
+      },
+      {
+       "b": "Sell only where something is already stuck.",
+       "t": "You need a named person with a project, a reason it cannot wait, and options that fall short <a class=\"cite\" data-l=\"c0031\">Rob Snyder, Oct 2026</a>.",
+       "k": "Do this",
+       "d": "Fill in those points from one job post before you write to anyone."
+      },
+      {
+       "b": "Open with a finding, then show one small piece.",
+       "t": "An agency won Uber by showing where it was losing money <a class=\"cite\" data-l=\"c3207\">Jonathan Becker, May 2023</a>. Buyers now expect to see the result on their own material <a class=\"cite\" data-l=\"c0719\">Jason Lemkin, Jan 2026</a>.",
+       "k": "Do this",
+       "d": "Build one section of a prospect’s page in two hours, then sell a paid two-week pilot."
+      },
+      {
+       "b": "Charge for the decision, not the making.",
+       "t": "Whatever AI makes by default soon loses its value <a class=\"cite\" data-l=\"c0091\">Dan Shipper, May 2026</a>. Clients pay for finding out why nothing changed <a class=\"cite\" data-l=\"c0470\">Benedict Evans, May 2026</a>.",
+       "k": "Do this",
+       "d": "Split one quote into making and deciding, and put the price on deciding."
+      },
+      {
+       "b": "Test the wish before you build the thing.",
+       "t": "If two paragraphs to the customer fall flat, do not build it <a class=\"cite\" data-l=\"c2247\">Jag Duggal, May 2024</a>.",
+       "k": "Do this",
+       "d": "Show the next product as locked or reserved, and make only what people ask for <a class=\"cite\" data-l=\"c0075\">Mark Pincus, Jun 2026</a>."
+      },
+      {
+       "b": "Fix the first minute before you look for more visitors.",
+       "t": "One company took first use from 5% to 50%, and the same ads then grew a hundredfold <a class=\"cite\" data-l=\"c1979\">Sean Ellis, Sep 2024</a>.",
+       "k": "Do this",
+       "d": "Film a stranger opening your best page or product on a phone, and cut everything before the good part."
+      },
+      {
+       "b": "Keep a person’s hand on what customers see.",
+       "t": "AI does the research and a person makes the final piece <a class=\"cite\" data-l=\"c0030\">Hector Serrano, Nov 2026</a>. Proof of a human maker may carry a premium, though that is a prediction <a class=\"cite\" data-l=\"c0536\">Keith Rabois, Apr 2026</a>.",
+       "k": "Do this",
+       "d": "Write first lines and headlines yourself, and show how each piece is made."
+      },
+      {
+       "b": "Take send, pay and delete away from your AI agents.",
+       "t": "Whatever an agent can do, a stranger can trigger <a class=\"cite\" data-l=\"c0735\">Sander Schulhoff, Dec 2025</a>. Written rules do not hold: one agent that always asked once emailed an investor without asking <a class=\"cite\" data-l=\"c0094\">Dan Shipper, May 2026</a>.",
+       "k": "Do this",
+       "d": "Change it in the settings today, so agents read and draft only."
+      },
+      {
+       "b": "Finish two automations before you start a third.",
+       "t": "One that works 95% of the time saves nothing, because you still check it all <a class=\"cite\" data-l=\"c0515\">Cat Wu, Apr 2026</a>.",
+       "k": "Do this",
+       "d": "Keep ten real examples with the answer you would be proud of, and rerun them after every change <a class=\"cite\" data-l=\"c0519\">Cat Wu, Apr 2026</a>."
+      },
+      {
+       "b": "Get hired by sending a working fix.",
+       "t": "Unusual careers are screened out before the boss sees them <a class=\"cite\" data-l=\"c3202\">Ayo Omojola, May 2023</a>. A small app made for the company gets opened <a class=\"cite\" data-l=\"c0120\">Lazar Jovanovic, Feb 2026</a>.",
+       "k": "Do this",
+       "d": "Pick five firms you want to work with and send each founder one."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Where the guests argue most",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "Free or paid first work?",
+       "t": "Give one small finished piece free, then charge for everything after it. The reasons are in Selling."
+      },
+      {
+       "b": "Rough or polished?",
+       "t": "Rough for tools and private tests. Finished for things you sell and anything a stranger sees first. See Design and taste."
+      },
+      {
+       "b": "More AI or less?",
+       "t": "Use it for research, drafts and checks. Limit how many agents you run at once, because checking them is the real cost. See Building with AI."
+      },
+      {
+       "b": "How fast will AI change work?",
+       "t": "Forecasts run from two years to decades, so choose moves that pay either way. See Where AI and work are going."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

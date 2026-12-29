@@ -1,0 +1,398 @@
+{
+ "lede": [
+  {
+   "t": "Write to a short list of people who truly fit, and open with something you found out about their business. Spend the first call on their problem, then show one small finished piece made from their own material. Sell that as a paid job with an end date, and never hang up without the next call booked. Most lost deals go to nobody, because the buyer was afraid of choosing badly, so remove risk and drop the pressure."
+  }
+ ],
+ "parts": [
+  {
+   "h": "What holds across episodes",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "Your main rival is a buyer too nervous to choose.",
+       "t": "April Dunford <a class=\"cite\" data-l=\"c2788\">Oct 2023</a> says 40 to 60 percent of business purchases end in no decision. Matt Dixon <a class=\"cite\" data-l=\"c2208\">May 2024</a> splits those lost buyers: 44 percent preferred what they had, and 56 percent wanted to buy but froze. Rory Sutherland <a class=\"cite\" data-l=\"c2098\">Jul 2024</a> explains the fear: if an unknown supplier fails, the person who picked it gets blamed.",
+       "k": "Do this",
+       "d": "Tag each stalled lead as unconvinced or afraid. Send the first the cost of staying put, and the second a smaller first step with a refund rule."
+      },
+      {
+       "b": "Find the problem before you name a price or show a page.",
+       "t": "Jeff Patton <a class=\"cite\" data-l=\"c0151\">Dec 2026</a> compares it to a doctor asking where it hurts. A client who asks for a page is naming their own prescription. Richard Rumelt <a class=\"cite\" data-l=\"c2527\">Jan 2024</a> asks what makes the goal hard until the real answer comes. Marty Cagan <a class=\"cite\" data-l=\"c3885\">Aug 2022</a> asks which number should move.",
+       "k": "Do this",
+       "d": "On your next call, ask what makes it hard twice, then ask which number should change. Build the proposal on those answers."
+      },
+      {
+       "b": "Show a small working piece made for them, fast.",
+       "t": "Jack Gaul <a class=\"cite\" data-l=\"c0167\">Dec 2026</a> hears a request on Monday and has the customer clicking through it on Wednesday. Oji and Ezinne Udezue <a class=\"cite\" data-l=\"c1005\">Sep 2025</a> describe a company that sends a prototype four hours after a pitch call. Jason Lemkin <a class=\"cite\" data-l=\"c0719\">Jan 2026</a> says buyers now expect to see it working on their own material before they sign.",
+       "k": "Do this",
+       "d": "Build one section of the prospect’s real page in two hours, then stop. Free work can be taken and used, so cap it."
+      },
+      {
+       "b": "Open with a finding they did not have.",
+       "t": "Jonathan Becker <a class=\"cite\" data-l=\"c3207\">May 2023</a> showed Uber a costly hole in its referral scheme and kept the client for 10 years. Becker had been earning from that hole first, so copy only the disclosure. Sahil Mansuri <a class=\"cite\" data-l=\"c3617\">Dec 2022</a> emailed Facebook a nine-page comparison and won a large deal. Jeanne DeWitt Grosser <a class=\"cite\" data-l=\"c0790\">Nov 2025</a> says Vercel shows firms how their site speed ranks against peers.",
+       "k": "Do this",
+       "d": "Score ten prospects against three rivals each on speed and message clarity. Send each one their row and one fix."
+      },
+      {
+       "b": "Choose people by hand, then write enough notes to learn something.",
+       "t": "Adam Ward <a class=\"cite\" data-l=\"c0371\">Aug 2026</a> says of hiring that whoever answers a mass message is rarely your best match. Name 50 who fit. Jen Abel <a class=\"cite\" data-l=\"c1703\">Nov 2024</a> starts with 30 people and 15 to 20 minutes on each note. Gustaf Alströmer <a class=\"cite\" data-l=\"c3399\">Mar 2023</a> reckons nine in ten will ignore anything new, as a rule of thumb. Hector Serrano <a class=\"cite\" data-l=\"c0018\">Nov 2026</a> sends 150 to 250 targeted messages to land five or six creators, and that is for paid work.",
+       "k": "Do this",
+       "d": "Send five careful notes every weekday. Do not judge the offer before 50."
+      },
+      {
+       "b": "Shrink the first yes to something short, priced and dated.",
+       "t": "Jessica Fain <a class=\"cite\" data-l=\"c0582\">Mar 2026</a> turns a frightening project into a one-week test with a fixed report date. Melissa Tan <a class=\"cite\" data-l=\"c3106\">Jun 2023</a> starts clients on one quarter that either side can stop. Madhavan Ramanujam <a class=\"cite\" data-l=\"c1115\">Jul 2025</a> charges for the trial, because a fee removes the merely curious.",
+       "k": "Do this",
+       "d": "Write one page offering a paid two-week pilot. State the measure, the price and the day you both decide. Add that full pricing comes later."
+      },
+      {
+       "b": "Get a clear yes or no, and put every no in the calendar.",
+       "t": "Lemkin <a class=\"cite\" data-l=\"c2462\">Feb 2024</a> never leaves a call without a booked next step. Abel <a class=\"cite\" data-l=\"c1708\">Nov 2024</a> hears a promise to email you as a soft no nine times in ten. Pete Kazanjy <a class=\"cite\" data-l=\"c3591\">Dec 2022</a> says one of Atrium’s biggest customers refused three or four times first. Nan Yu <a class=\"cite\" data-l=\"c1550\">Jan 2025</a> logs the reason for each no and returns when it expires.",
+       "k": "Do this",
+       "d": "Message every open lead today and say a no is fine. Close the silent ones after seven days, with a reason and a return date."
+      },
+      {
+       "b": "Sell finished work.",
+       "t": "Roman Ugarte <a class=\"cite\" data-l=\"c0315\">Sep 2026</a> says work that is 90 percent done still weighs on the client. Ethan Smith <a class=\"cite\" data-l=\"c3630\">Dec 2022</a> says most consulting advice never goes live. Dalton Caldwell <a class=\"cite\" data-l=\"c2319\">Apr 2024</a> counts a sale only once the thing is running, as Stripe’s founders did by installing it themselves.",
+       "k": "Do this",
+       "d": "Narrow one offer until it needs no client fixes. Put it live yourself on a shared screen."
+      },
+      {
+       "b": "Decide who you will refuse before you start.",
+       "t": "Jonathan Lowenhar <a class=\"cite\" data-l=\"c1689\">Dec 2024</a> calls saying yes to anyone the costliest mistake in early selling. Annie Duke <a class=\"cite\" data-l=\"c2268\">May 2024</a> tells of a team that turned warning signs from lost deals into rules agreed in advance. Kazanjy <a class=\"cite\" data-l=\"c3586\">Dec 2022</a> turns away firms who would end up unhappy.",
+       "k": "Do this",
+       "d": "Write three rules from your last five lost leads, such as no budget owner on the call. Apply them to every open lead today."
+      },
+      {
+       "b": "Keep doing the selling yourself until it repeats.",
+       "t": "Kazanjy <a class=\"cite\" data-l=\"c3583\">Dec 2022</a> holds 50 to 100 first meetings alone and wants 15 to 25 percent won before handing over. Varun Mohan <a class=\"cite\" data-l=\"c1365\">Apr 2025</a> hired no seller in a first business because the steps could not be written down. Kazanjy <a class=\"cite\" data-l=\"c3584\">Dec 2022</a> also works in batches of ten and fixes the pitch between batches.",
+       "k": "Do this",
+       "d": "Log every first call, second call and proposal. If fewer than half reach a second call, change the opening or the audience."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Where guests disagree",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "Should you show the work early?",
+       "t": "Gaul <a class=\"cite\" data-l=\"c0167\">Dec 2026</a> and Lemkin <a class=\"cite\" data-l=\"c0719\">Jan 2026</a> put the working thing in front of buyers at once. Abel keeps the first call free of slides <a class=\"cite\" data-l=\"c0048\">Jen Abel, Aug 2026</a> and holds the demo back on expensive deals <a class=\"cite\" data-l=\"c1710\">Jen Abel, Nov 2024</a>. Geoffrey Moore <a class=\"cite\" data-l=\"c2514\">Jan 2024</a> says early fans want the demo and cautious buyers do not.",
+       "k": "For one person",
+       "d": "Use the sample to win the call, then keep it closed for the first 20 minutes, because you need their problem before their opinion."
+      },
+      {
+       "b": "Is the first piece of work free?",
+       "t": "Ken Norton <a class=\"cite\" data-l=\"c3955\">Jul 2022</a> does real work in the free first session. Ramanujam <a class=\"cite\" data-l=\"c1115\">Jul 2025</a> charges for any trial. Emilie Gerber <a class=\"cite\" data-l=\"c2403\">Mar 2024</a>, who runs an agency, tells buyers to avoid long unpaid pitches.",
+       "k": "For one person",
+       "d": "Give away one section or 20 minutes of live fixing, and charge from there, because your hours are the whole business."
+      },
+      {
+       "b": "Do you sell relief or an edge?",
+       "t": "Grosser <a class=\"cite\" data-l=\"c0788\">Nov 2025</a> cites a figure that 80 percent of customers buy to avoid pain or risk, though Grosser doubts it is exact. Abel <a class=\"cite\" data-l=\"c0840\">Nov 2025</a> says senior leaders act for a head start on rivals and rarely for a small problem.",
+       "k": "For one person",
+       "d": "Use risk with small firms and shop owners, and the head start with marketing heads at larger ones, because they answer to a board."
+      },
+      {
+       "b": "Can AI write your outreach?",
+       "t": "Lemkin <a class=\"cite\" data-l=\"c0713\">Jan 2026</a> says it works when fed your single best email and asked for variations. Abel <a class=\"cite\" data-l=\"c0848\">Nov 2025</a> writes by hand to people the outreach tools do not list. Hamel Husain and Shreya Shankar <a class=\"cite\" data-l=\"c0958\">Sep 2025</a> describe an accurate AI email that still read as mass mail.",
+       "k": "For one person",
+       "d": "Let AI research and draft replies to enquiries, and write to your 50 best prospects yourself, because a bad first note carries your name."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Lessons to use",
+   "groups": [
+    {
+     "h": "",
+     "items": []
+    },
+    {
+     "h": "When you are building the list",
+     "items": [
+      {
+       "b": "An open designer job is a buying sign.",
+       "t": "Julie Zhuo tells founders to pay for a strong site before hiring a designer, because candidates judge it <a class=\"cite\" data-l=\"c4111\">Julie Zhuo, Jun 2022</a>. Using that to find clients is our reading. Offer those firms a one-week page."
+      },
+      {
+       "b": "A job post also means they already chose to hire.",
+       "t": "You must show why waiting for the hire is not good enough. Rob Snyder puts that on slide one, then asks if it is roughly right <a class=\"cite\" data-l=\"c0032\">Rob Snyder, Oct 2026</a>."
+      },
+      {
+       "b": "Look for people who tried to fix it and failed.",
+       "t": "Todd Jackson calls them the best customers <a class=\"cite\" data-l=\"c2343\">Todd Jackson, Apr 2024</a>. Someone who fought with ChatGPT for a week and gave up goes to the top."
+      },
+      {
+       "b": "Ask for one exact trait.",
+       "t": "Asking who is good gets a blank. Ask five contacts who changed their website and saw no change in sales <a class=\"cite\" data-l=\"c0372\">Adam Ward, Aug 2026</a>."
+      },
+      {
+       "b": "Get introduced in a group chat.",
+       "t": "Mansuri says email introductions die quietly <a class=\"cite\" data-l=\"c3618\">Sahil Mansuri, Dec 2022</a>. Give a happy client two lines to forward, and stay in the three-way chat until a call is booked."
+      },
+      {
+       "b": "Sell to past buyers before strangers.",
+       "t": "Atlassian’s small sales team mostly grew existing accounts <a class=\"cite\" data-l=\"c3233\">Carilu Dietrich, Apr 2023</a>. This needs past clients first, so list yours this week."
+      },
+      {
+       "b": "Answer the enquiries you once ignored.",
+       "t": "Lemkin’s company did this and 70 percent replied <a class=\"cite\" data-l=\"c0714\">Jason Lemkin, Jan 2026</a>. Those are replies, not sales, and SaaStr is well known, so expect less."
+      }
+     ]
+    },
+    {
+     "h": "Before you send the first message",
+     "items": [
+      {
+       "b": "Use four parts.",
+       "t": "Say why it matters to them, make one surprising claim, name the problem, and stop at three or four sentences that fit a phone screen <a class=\"cite\" data-l=\"c1704\">Jen Abel, Nov 2024</a>."
+      },
+      {
+       "b": "Avoid generous-looking AI gifts.",
+       "t": "Abel says AI-made reports and images now feel salesy <a class=\"cite\" data-l=\"c0047\">Jen Abel, Aug 2026</a>. Add one finding to your sample page that a prompt could not give, and lead with it."
+      },
+      {
+       "b": "Leave price and method for the reply.",
+       "t": "Serrano opens with one thing they liked and an invitation <a class=\"cite\" data-l=\"c0019\">Hector Serrano, Nov 2026</a>. Explaining an unfamiliar deal straight away made people suspicious."
+      },
+      {
+       "b": "Do the scheduling work.",
+       "t": "Sam Lessin says a bare booking link hands your job to someone busier <a class=\"cite\" data-l=\"c4159\">Sam Lessin, Jan 2026</a>. Ask when suits them, in their time zone."
+      },
+      {
+       "b": "Teach one warning sign and ask for nothing.",
+       "t": "Evan LaPointe suggests telling them what to look out for, then calling back in 30 days <a class=\"cite\" data-l=\"c2032\">Evan LaPointe, Aug 2024</a>. It suits longer sales."
+      }
+     ]
+    },
+    {
+     "h": "On the first call",
+     "items": [
+      {
+       "b": "Draw their journey together.",
+       "t": "Stripe had prospects sketch their own payment setup, and they left with a diagram worth keeping <a class=\"cite\" data-l=\"c0789\">Jeanne DeWitt Grosser, Nov 2025</a>. Map the path from ad to signup, and send it within the hour."
+      },
+      {
+       "b": "Name the worry for them.",
+       "t": "Few buyers admit nerves. Say what most clients worry about at this stage, ask if it is true for them, then wait <a class=\"cite\" data-l=\"c2209\">Matt Dixon, May 2024</a>."
+      },
+      {
+       "b": "Ask how they will choose.",
+       "t": "Will Larson tells strong candidates they will have other offers and asks how they will pick <a class=\"cite\" data-l=\"c2575\">Will Larson, Jan 2024</a>. Use a prospect’s answer as your proposal headings."
+      },
+      {
+       "b": "Agree the perfect answer before showing yours.",
+       "t": "Dunford gets a nod on three must-haves first <a class=\"cite\" data-l=\"c2790\">April Dunford, Oct 2023</a>. If they disagree, you both learn early."
+      },
+      {
+       "b": "Ask for the gap while you are still talking.",
+       "t": "Jacob Warwick asks what others did better, because after the call you get a polite no <a class=\"cite\" data-l=\"c4121\">Jacob Warwick, Mar 2026</a>. This works in job interviews too."
+      },
+      {
+       "b": "Finish with one open question.",
+       "t": "Christopher Lochhead asks if there is anything else, then stays quiet <a class=\"cite\" data-l=\"c2911\">Christopher Lochhead, Sep 2023</a>. Lochhead claims the key point comes out about eight times in ten."
+      },
+      {
+       "b": "Get an AI brief the night before.",
+       "t": "Anthropic’s customer team has one written with each customer’s asks, worries and open promises <a class=\"cite\" data-l=\"c0522\">Cat Wu, Apr 2026</a>."
+      }
+     ]
+    },
+    {
+     "h": "Before you quote a price",
+     "items": [
+      {
+       "b": "Look behind the wall.",
+       "t": "Ryan Singer tells of a signup step that had three hidden versions in the code <a class=\"cite\" data-l=\"c1408\">Ryan Singer, Mar 2025</a>. Spend an hour inside the client’s site and accounts first, and price surprises as options."
+      },
+      {
+       "b": "Fill in the savings sum with them.",
+       "t": "People rarely fight an answer built from their own numbers <a class=\"cite\" data-l=\"c1116\">Madhavan Ramanujam, Jul 2025</a>. Ask hours per page, cost per hour and pages per month."
+      },
+      {
+       "b": "Offer two ways to pay.",
+       "t": "One founder offered $100K plus 10 percent of the extra value, or $500K fixed, and settled at $400K <a class=\"cite\" data-l=\"c1112\">Madhavan Ramanujam, Jul 2025</a>. Buyers mostly paid for certainty."
+      },
+      {
+       "b": "Never discount for nothing.",
+       "t": "Ask for a case study, two introductions or faster payment in return <a class=\"cite\" data-l=\"c1113\">Madhavan Ramanujam, Jul 2025</a>. Make each cut smaller, such as 15, 5, then 2 percent <a class=\"cite\" data-l=\"c1114\">Madhavan Ramanujam, Jul 2025</a>."
+      },
+      {
+       "b": "Doubt the words too expensive.",
+       "t": "Bret Taylor says it often means they did not see the value <a class=\"cite\" data-l=\"c1101\">Bret Taylor, Jul 2025</a>. Ask two lost prospects what they did instead."
+      },
+      {
+       "b": "Promise your ordinary result.",
+       "t": "Dixon would pitch 5x to a buyer excited by a 10x story, so a good result does not look like a failure <a class=\"cite\" data-l=\"c2212\">Matt Dixon, May 2024</a>. Leave out any result you do not control <a class=\"cite\" data-l=\"c0705\">Molly Graham, Jan 2026</a>."
+      }
+     ]
+    },
+    {
+     "h": "Between the proposal and the signature",
+     "items": [
+      {
+       "b": "Recommend one option.",
+       "t": "Choice helps early and hurts late. Offer three packages and say which you would start with, and why <a class=\"cite\" data-l=\"c2210\">Matt Dixon, May 2024</a>."
+      },
+      {
+       "b": "Attach the first 30 days.",
+       "t": "Show dates, owners and what you will measure <a class=\"cite\" data-l=\"c2213\">Matt Dixon, May 2024</a>."
+      },
+      {
+       "b": "Hold back the pressure.",
+       "t": "Across 2.5 million recorded calls, urgency on a buyer who had already said yes backfired 87 percent of the time <a class=\"cite\" data-l=\"c2207\">Matt Dixon, May 2024</a>. A real expiry date on a proposal helps people act <a class=\"cite\" data-l=\"c3791\">Kristen Berman, Oct 2022</a>. A fake one is a trick."
+      },
+      {
+       "b": "Find out who signs, and brief them.",
+       "t": "One finished deal lost a month because the finance chief had never heard of it <a class=\"cite\" data-l=\"c1711\">Jen Abel, Nov 2024</a>. Send that person five bullets early."
+      },
+      {
+       "b": "Say when they should replace you.",
+       "t": "Timothy Davis named the spend at which clients should hire in-house <a class=\"cite\" data-l=\"c2072\">Timothy Davis, Jul 2024</a>. They read it as honesty, and many kept part of the work."
+      },
+      {
+       "b": "Move the same day.",
+       "t": "Once someone is ready, delay invites second thoughts <a class=\"cite\" data-l=\"c0376\">Adam Ward, Aug 2026</a>. Keep the contract and invoice ready."
+      }
+     ]
+    },
+    {
+     "h": "When you sell AI work to a team",
+     "items": [
+      {
+       "b": "Start as a service.",
+       "t": "Abel says companies buy services easily and fear new software <a class=\"cite\" data-l=\"c0845\">Jen Abel, Nov 2025</a>. Do the work with your own AI agent, then offer the tool. Abel would not mention the software at first; tell them from the start."
+      },
+      {
+       "b": "Attach it to one number they already report.",
+       "t": "Chip Huyen says bots that lift a tracked rate get bought, while general productivity tools stall <a class=\"cite\" data-l=\"c0881\">Chip Huyen, Oct 2025</a>. Huyen calls this a theory."
+      },
+      {
+       "b": "Pitch differently by rank.",
+       "t": "Huyen finds managers would rather have another person and their bosses would rather have the tools <a class=\"cite\" data-l=\"c0882\">Chip Huyen, Oct 2025</a>. Offer managers extra hands they control."
+      },
+      {
+       "b": "Check whether the boss uses AI.",
+       "t": "Dan Shipper says that is the best predictor of adoption <a class=\"cite\" data-l=\"c1134\">Dan Shipper, Jul 2025</a>. If not, sell a small demo for the boss."
+      },
+      {
+       "b": "Price the long tail.",
+       "t": "Jason Droege says trials get 60 or 70 percent there and dependability takes 6 to 12 months at large firms <a class=\"cite\" data-l=\"c0922\">Jason Droege, Oct 2025</a>. Quote a trial, then a monthly fee."
+      },
+      {
+       "b": "Use your own agents and publish the numbers.",
+       "t": "Salesforce ran its agents on its own help site before pitching them <a class=\"cite\" data-l=\"c1644\">Marc Benioff, Dec 2024</a>. Those were company figures, given while selling."
+      },
+      {
+       "b": "For a local shop, fix the messy folder.",
+       "t": "Fiona Fung planned to demo invoices, but a restaurant owner wanted lost menus found <a class=\"cite\" data-l=\"c0447\">Fiona Fung, Jun 2026</a>. Solve one dreaded task live. Those were friends, not clients."
+      }
+     ]
+    },
+    {
+     "h": "When you sell things you make",
+     "items": [
+      {
+       "b": "Show the piece in their room.",
+       "t": "Many buyers know what they like only when they see it <a class=\"cite\" data-l=\"c0895\">Nicole Forsgren, Oct 2025</a>. Ask for a room photo, mark the picture as AI-made and send real measurements."
+      },
+      {
+       "b": "Ask past buyers for photos at home.",
+       "t": "Tim Holley says Etsy keeps returning to these, because an unknown seller has a trust gap <a class=\"cite\" data-l=\"c2946\">Tim Holley, Sep 2023</a>."
+      },
+      {
+       "b": "Try a small live sale.",
+       "t": "Tom Verrilli says 30 to 50 viewers is a busy shop <a class=\"cite\" data-l=\"c0392\">Tom Verrilli, Aug 2026</a>. Verrilli sells a live-shopping platform, and your market may differ, so test one 45-minute session."
+      },
+      {
+       "b": "Put repeated answers above the button.",
+       "t": "Laura Schaffer noticed every buyer asked the same questions <a class=\"cite\" data-l=\"c3378\">Laura Schaffer, Mar 2023</a>. Pull the top three from your WhatsApp chats, with prices."
+      },
+      {
+       "b": "Follow up as a fellow maker.",
+       "t": "Lyft drivers beat trained salespeople at calling people who had quit an application halfway <a class=\"cite\" data-l=\"c1902\">Benjamin Lauzier, Sep 2024</a>. Name the step where someone stopped and offer to help."
+      },
+      {
+       "b": "Set a count for one product.",
+       "t": "Jason Fried says earning is a skill you practise <a class=\"cite\" data-l=\"c2622\">Jason Fried, Dec 2023</a>. Aim for 50 sales of one item before you design the next."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Worth quoting",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "q": [
+        {
+         "id": "c2207",
+         "q": "They’re not afraid of missing out, they’re afraid of messing up.",
+         "g": "Matt Dixon",
+         "d": "May 2024",
+         "a": "0:12"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c0797",
+         "q": "yeses are great, nos are great, maybes will kill you",
+         "g": "Jeanne DeWitt Grosser",
+         "d": "Nov 2025",
+         "a": "1:24:07"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c3630",
+         "q": "The dirty secret of SEO and SEO consulting is that most of what is recommended never gets launched.",
+         "g": "Ethan Smith",
+         "d": "Dec 2022",
+         "a": "1:06:28"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c0315",
+         "q": "You’re still doing the thing and it feels that way and it’s weighing on you in the same way",
+         "g": "Roman Ugarte",
+         "d": "Sep 2026",
+         "a": "1:02:59"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c3618",
+         "q": "Email is where deals go to die. Text message is where deals get done.",
+         "g": "Sahil Mansuri",
+         "d": "Dec 2022",
+         "a": "55:30"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
