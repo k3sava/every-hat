@@ -15,13 +15,13 @@
      "h": "",
      "items": [
       {
-       "b": "Whatever AI makes by default soon stops being worth money.",
+       "b": "What AI makes by default can lose value quickly.",
        "t": "Shipper says yesterday’s skill spreads to everyone, and names landing pages as an example <a class=\"cite\" data-l=\"c0091\">Dan Shipper, May 2026</a>. Doshi says that when anyone can build, building something great is what stands out <a class=\"cite\" data-l=\"c0237\">Tulsee Doshi, Nov 2026</a>. Doshi runs product for Google’s Gemini and admits the bias.",
        "k": "Do this",
        "d": "Put your next sample page beside one made from a single plain prompt. Change whatever matches before you send it."
       },
       {
-       "b": "Charge for the decision, not the output.",
+       "b": "When output gets cheap, your judgment can still be worth paying for.",
        "t": "Andreessen describes an extreme scenario where a $100 thing falls to $10, then $1 <a class=\"cite\" data-l=\"c0662\">Marc Andreessen, Jan 2026</a>. That is a prediction from an AI investor, who expects slower change in practice. Rauch, who sells the replacement, predicts that work which only translates one form into another will go <a class=\"cite\" data-l=\"c1380\">Guillermo Rauch, Apr 2025</a>.",
        "k": "Do this",
        "d": "Split one quote into making (pages, copy) and deciding (angle, proof, results). Put the price on deciding."
@@ -33,7 +33,7 @@
        "d": "For each AI agent you set up for a client, write who checks it, how often and for how long. Add that time to the price."
       },
       {
-       "b": "AI takes tasks one at a time, so track tasks and not job titles.",
+       "b": "AI takes on individual tasks, so a job title tells you little about what will change.",
        "t": "Evans says a profession is not a list of parts, and that percentage scores are nonsense <a class=\"cite\" data-l=\"c0479\">Benedict Evans, May 2026</a>. Foody says progress comes from experts teaching one task at a time, so it arrives unevenly <a class=\"cite\" data-l=\"c0981\">Brendan Foody, Sep 2025</a>. Foody’s company earns from exactly that.",
        "k": "Do this",
        "d": "List your ten weekly tasks and mark AI good, poor or useless at each. Repeat every three months and move your hours to the last group."
@@ -45,25 +45,25 @@
        "d": "Offer one client a two-week redo of one weekly task. Measure the hours before and after."
       },
       {
-       "b": "Expect AI to keep improving, and stay free to switch.",
+       "b": "As models improve, the freedom to switch may be worth keeping.",
        "t": "Sottiaux of OpenAI predicts it will be roughly ten times better within a year <a class=\"cite\" data-l=\"c4165\">Tibo Sottiaux, Oct 2026</a>. Evans predicts that AI models end up like mobile networks, costly and low margin, with prices falling <a class=\"cite\" data-l=\"c0478\">Benedict Evans, May 2026</a>. Horowitz, who invests in these firms, says today’s leaders may not last <a class=\"cite\" data-l=\"c1002\">Ben Horowitz, Sep 2025</a>.",
        "k": "Do this",
        "d": "Run your three most used prompts on a second model this week. Keep prompts, examples and client files in your own folders."
       },
       {
-       "b": "Covering many jobs is an advantage, if you are excellent at one or two.",
+       "b": "Covering many jobs is an advantage if you are excellent at one or two.",
        "t": "Cherny, who runs Claude Code, says roles on that unusual team already overlap by about half <a class=\"cite\" data-l=\"c0617\">Boris Cherny, Feb 2026</a>. Zhuo estimates that AI lifts a beginner to about the 60th or 70th percentile, not the top <a class=\"cite\" data-l=\"c0964\">Julie Zhuo, Sep 2025</a>.",
        "k": "Do this",
        "d": "List every job you do and mark where decent is enough. Give those to AI, and block your best hours for the two where only excellent wins."
       },
       {
-       "b": "Physical and handmade work holds its value longer.",
+       "b": "Physical and handmade work may hold its value longer.",
        "t": "Kalinowski, who has built hardware, predicts that work done at a keyboard will reach a ceiling <a class=\"cite\" data-l=\"c0493\">Caitlin Kalinowski, May 2026</a>. Li expects robots to take far longer than language did, partly because recorded actions are scarce <a class=\"cite\" data-l=\"c0824\">Dr. Fei-Fei Li, Nov 2025</a>. Graham wonders whether AI images will raise the price of handmade art, and offers no sales evidence <a class=\"cite\" data-l=\"c0279\">Molly Graham, Sep 2026</a>. So test it.",
        "k": "Do this",
        "d": "Turn one popular digital thing you made into something people can hold, and sell twenty before planning a range."
       },
       {
-       "b": "Trust between two people is late to be automated.",
+       "b": "Sales that depend on personal trust may take longer to automate.",
        "t": "Halligan, who co-founded a sales software firm, predicts that large sales built on trust will change very late <a class=\"cite\" data-l=\"c0628\">Brian Halligan, Feb 2026</a>. Vo predicted in 2024 that AI takes summaries and handoffs long before it can win people over <a class=\"cite\" data-l=\"c2352\">Claire Vo, Apr 2024</a>.",
        "k": "Do this",
        "d": "Book two live calls this week with people you have only emailed. Let AI do the research."
@@ -79,25 +79,25 @@
      "h": "",
      "items": [
       {
-       "b": "When making gets cheap, is there more paid work or less?",
+       "b": "Cheaper software could mean more custom work or fewer paying customers for simple tools.",
        "t": "Scott Wu, who sells an AI coder, predicts total spending on software will rise as it gets easier to make <a class=\"cite\" data-l=\"c1335\">Scott Wu, May 2025</a>. Oji Udezue predicts the simple one-person subscription tool will die, because everyone will build their own <a class=\"cite\" data-l=\"c1006\">Oji and Ezinne Udezue, Sep 2025</a>. Sherwin Wu of OpenAI predicts thousands of ten-million-dollar firms selling tailored tools to other small firms <a class=\"cite\" data-l=\"c0636\">Sherwin Wu, Feb 2026</a>.",
        "k": "For one person",
        "d": "Sell sets of tailored work to one narrow group, because both sides leave that standing."
       },
       {
-       "b": "How fast is this coming?",
+       "b": "Guests disagree on how soon human-level AI could arrive.",
        "t": "Mann, an Anthropic co-founder, gives even odds of superintelligence around 2028, but expects uneven effects <a class=\"cite\" data-l=\"c1129\">Ben Mann, Jul 2025</a>. Chen, who supplies the AI labs, puts human-level AI a decade or more away <a class=\"cite\" data-l=\"c0775\">Edwin Chen, Dec 2025</a>. Truell, who sells AI coding, says it will take decades <a class=\"cite\" data-l=\"c1350\">Michael Truell, May 2025</a>.",
        "k": "For one person",
        "d": "Follow Ries and choose what holds up in many futures <a class=\"cite\" data-l=\"c2776\">Eric Ries, Oct 2023</a>, since nobody’s date is safe to plan on."
       },
       {
-       "b": "Will the jobs go?",
+       "b": "The outlook for entry-level jobs is still open.",
        "t": "Lemkin, who invests in this market, says they go quietly by not being refilled. Lemkin predicted email-only sales juniors would be 90% replaced in 2026 <a class=\"cite\" data-l=\"c0722\">Jason Lemkin, Jan 2026</a>. Andreessen predicts shrinking populations will make workers scarcer <a class=\"cite\" data-l=\"c0663\">Marc Andreessen, Jan 2026</a>. Evans calls entry-level professional jobs a real open question <a class=\"cite\" data-l=\"c0479\">Benedict Evans, May 2026</a>.",
        "k": "For one person",
        "d": "Keep your steadiest income until the next one is signed, because the harm lands on single desks, not on averages."
       },
       {
-       "b": "Will AI agents do the buying?",
+       "b": "Agents may handle repeat purchases while people keep browsing.",
        "t": "Vo predicts agents will be the top visitors to websites within a couple of years <a class=\"cite\" data-l=\"c0571\">Claire Vo, Mar 2026</a>. Verrilli, whose company sells through live video, predicts they take repeat purchases while people keep browsing <a class=\"cite\" data-l=\"c0393\">Tom Verrilli, Aug 2026</a>.",
        "k": "For one person",
        "d": "If you sell one-off goods, arrange the shop for browsing, because they are rarely repeat purchases. Then make the facts readable to agents too."
@@ -124,11 +124,11 @@
        "t": "Simons, who sells AI coding, predicted it because code either runs or fails <a class=\"cite\" data-l=\"c1456\">Eric Simons, Mar 2025</a>. By 2026 Schoening’s view was that AI’s gains elsewhere are mostly coding in disguise <a class=\"cite\" data-l=\"c4143\">Max Schoening, May 2026</a>."
       },
       {
-       "b": "Came true early: job lines blurred.",
+       "b": "Job boundaries blurred earlier than predicted at some companies.",
        "t": "Yehoshua, who sells AI software, gave it five to ten years <a class=\"cite\" data-l=\"c1917\">Tamar Yehoshua, Sep 2024</a>. Within two, HR staff at Notion were automating their own work <a class=\"cite\" data-l=\"c4143\">May 2026</a>. Other firms may lag. Cherny also predicted the title builder would start replacing software engineer by the end of 2026 <a class=\"cite\" data-l=\"c0617\">Feb 2026</a>, and nothing here settles that."
       },
       {
-       "b": "Came true in direction: answer pages lost out.",
+       "b": "Sites built around simple answers lost ground, as predicted.",
        "t": "Levesque predicted in 2023 that informational searches would be hit hardest <a class=\"cite\" data-l=\"c3120\">Luc Levesque, Jun 2023</a>. About a year later Schwartz, who sells search advice, said sites giving away facts for ad views were losing <a class=\"cite\" data-l=\"c1941\">Eli Schwartz, Sep 2024</a>."
       },
       {
@@ -136,15 +136,15 @@
        "t": "Ionita, an investor in the field, expected marketing and sales to pay off before support <a class=\"cite\" data-l=\"c3541\">Naomi Ionita, Jan 2023</a>. Halligan saw AI working in coding, support and legal in 2026, but barely in sales <a class=\"cite\" data-l=\"c0628\">Feb 2026</a>. Lemkin’s firm is an exception, where agents took two sales desks <a class=\"cite\" data-l=\"c0722\">Jan 2026</a>."
       },
       {
-       "b": "Not clearly true: smaller teams.",
+       "b": "The evidence for smaller teams is mixed.",
        "t": "Balfour predicted fewer people and less coordination <a class=\"cite\" data-l=\"c2856\">Brian Balfour, Oct 2023</a>. Shipper’s heavily automated firm doubled instead <a class=\"cite\" data-l=\"c0103\">May 2026</a>."
       },
       {
-       "b": "Still waiting: voice.",
+       "b": "The predicted jump in voice tools is still an open question.",
        "t": "Sherwin Wu, whose company sells audio models, predicted a jump within 6 to 12 months of February 2026 <a class=\"cite\" data-l=\"c0640\">Sherwin Wu, Feb 2026</a>. That window closes soon. In November, Willison still placed fast, top-level voice in the year ahead <a class=\"cite\" data-l=\"c0202\">Simon Willison, Nov 2026</a>."
       },
       {
-       "b": "Not seen yet: the solo giant.",
+       "b": "No guest here has reported a billion-dollar company with no staff.",
        "t": "Masad, who sells the tool, pictured a billion-dollar company with no staff in about five years <a class=\"cite\" data-l=\"c1722\">Amjad Masad, Nov 2024</a>. No later guest on this topic reports one."
       }
      ]
@@ -153,7 +153,7 @@
      "h": "When a jobs headline scares you",
      "items": [
       {
-       "b": "Check whether it names your work.",
+       "b": "A headline matters more if it names a task you actually do.",
        "t": "Write down which of your own tasks the headline covers. If there are none, send one more pitch or application <a class=\"cite\" data-l=\"c0663\">Marc Andreessen, Jan 2026</a>."
       },
       {
@@ -161,7 +161,7 @@
        "t": "Droege, whose business needs humans involved, predicted no mass office job loss within a year of October 2025 <a class=\"cite\" data-l=\"c0928\">Jason Droege, Oct 2025</a>. None of the 2026 guests on this topic reports one."
       },
       {
-       "b": "Reopen what AI failed at.",
+       "b": "A task AI failed at before may be worth another try.",
        "t": "Yehoshua says the person at risk tried once, shrugged and went back to old habits <a class=\"cite\" data-l=\"c1917\">Sep 2024</a>. Rerun one failed job from over three months ago."
       },
       {
@@ -169,7 +169,7 @@
        "t": "Graham reports leaders at the big labs saying beginner to expert is now a short trip <a class=\"cite\" data-l=\"c0282\">Molly Graham, Sep 2026</a>. The labs gain from saying so. Give one job you thought needed a developer a single evening."
       },
       {
-       "b": "Start with a want.",
+       "b": "Deciding what you want to change is part of the work.",
        "t": "Willison thinks agents lack the drive to decide what should change, and calls this very optimistic <a class=\"cite\" data-l=\"c0203\">Simon Willison, Nov 2026</a>. Each Sunday, write one thing you want to exist by the next."
       }
      ]
@@ -178,27 +178,27 @@
      "h": "Before you apply for a founder or builder role",
      "items": [
       {
-       "b": "Look for the change job.",
+       "b": "Changing how a department works could become a job in itself.",
        "t": "Singhal predicts marketing and sales teams will soon want someone who already works the new way <a class=\"cite\" data-l=\"c0107\">Nikhyl Singhal, Apr 2026</a>. No company is named. Bring one automated task from your own work, with before and after numbers."
       },
       {
-       "b": "Remote is harder than it was.",
+       "b": "Remote jobs are harder to land than they were.",
        "t": "Ethan Evans bet on remote improving in January 2024 <a class=\"cite\" data-l=\"c2552\">Ethan Evans, Jan 2024</a>. By 2026 Singhal saw location, age and background all counting against people <a class=\"cite\" data-l=\"c0109\">Nikhyl Singhal, Apr 2026</a>. It is an impression without figures, but it is newer. Let your work be seen before you apply."
       },
       {
-       "b": "Describe yourself as a senior person running agents.",
+       "b": "Running agents can put a senior person’s judgment to work.",
        "t": "McCabe, who sells agents, predicts experienced people will set them up, watch them and handle odd cases <a class=\"cite\" data-l=\"c1051\">Eoghan McCabe, Aug 2025</a>. Give one example: what your agent does, and what you catch."
       },
       {
-       "b": "Show what you rejected.",
+       "b": "The versions you rejected can show your taste.",
        "t": "Nguyen says taste is what labs find hardest to teach <a class=\"cite\" data-l=\"c1531\">Karina Nguyen, Feb 2025</a>. That was early 2025, and the team was working on it. Show three versions of one page and say why two died."
       },
       {
-       "b": "Ask why the seat is open.",
+       "b": "Why a job opened up matters.",
        "t": "Ask whether the last person to leave was replaced, and by what <a class=\"cite\" data-l=\"c0722\">Jan 2026</a>."
       },
       {
-       "b": "Bring your house rules.",
+       "b": "Your rules for building and checking a site can show what you bring.",
        "t": "Huyen heard of firms where senior engineers write guidelines while juniors and AI produce code <a class=\"cite\" data-l=\"c0883\">Chip Huyen, Oct 2025</a>. Bring one page on how your sites get built and checked."
       }
      ]
@@ -207,27 +207,27 @@
      "h": "Before you pitch client work",
      "items": [
       {
-       "b": "Take AI out of the headline.",
+       "b": "The result can say more than an AI headline.",
        "t": "Spiegel predicts strong public pushback against it <a class=\"cite\" data-l=\"c0513\">Evan Spiegel, Apr 2026</a>. Kilpatrick said each new model soon feels ordinary <a class=\"cite\" data-l=\"c2493\">Logan Kilpatrick, Feb 2024</a>. Lead with the result and who checks it."
       },
       {
-       "b": "Own something the tool does not.",
+       "b": "Client knowledge can give you something the tool doesn’t have.",
        "t": "MacInnis predicts most thin AI tools in the middle will die <a class=\"cite\" data-l=\"c0732\">Matt MacInnis, Dec 2025</a>. That suits Rippling, which sells a big bundle. Start keeping client brand files, approved wording and past results from the first job."
       },
       {
-       "b": "Pick dull work you know from inside.",
+       "b": "A dull job you know well can be a place to start.",
        "t": "Taylor, who runs an agent company, sees the open ground in narrow jobs that insiders understand <a class=\"cite\" data-l=\"c1111\">Bret Taylor, Jul 2025</a>. List five from the jobs you have held."
       },
       {
-       "b": "Try people who do not follow tech.",
-       "t": "In early 2025 Misra’s parents were the only ones in their Indian neighbourhood who knew of ChatGPT <a class=\"cite\" data-l=\"c1421\">Gaurav Misra, Mar 2025</a>. Awareness has likely grown. Show one shop owner a finished WhatsApp catalogue without saying AI."
+       "b": "What’s familiar in tech may be new to a shop owner.",
+       "t": "In early 2025 Misra’s parents were the only ones in their Indian neighborhood who knew of ChatGPT <a class=\"cite\" data-l=\"c1421\">Gaurav Misra, Mar 2025</a>. Awareness has likely grown. Show one shop owner a finished WhatsApp catalog without saying AI."
       },
       {
-       "b": "Sell setup, then upkeep.",
+       "b": "Setup and upkeep can both be paid work.",
        "t": "Wilkinson says setting up AI helpers is paid work until it gets easy, which could happen within five years <a class=\"cite\" data-l=\"c1179\">Andrew Wilkinson, Jul 2025</a>. Offer two helpers at a fixed price, plus a monthly fee."
       },
       {
-       "b": "Pass the machine reader.",
+       "b": "Software may read your sales pitch before a buyer does.",
        "t": "Ries predicted in 2023 that software would read and filter mail for buyers <a class=\"cite\" data-l=\"c2771\">Eric Ries, Oct 2023</a>. Put problem, saving, proof and price in four plain lines."
       }
      ]
@@ -236,23 +236,23 @@
      "h": "When you choose what to make next",
      "items": [
       {
-       "b": "Bin the familiar.",
+       "b": "Familiar ideas get easier to copy as generic work gets cheaper.",
        "t": "Söderström predicts that being truly unique gets harder as generic work gets easy <a class=\"cite\" data-l=\"c3182\">Gustav Söderström, May 2023</a>. Spotify gains from more music. Make ten AI versions, drop what looks known, and push the oddest by hand."
       },
       {
-       "b": "Let people do it, not only buy it.",
+       "b": "Some customers want the pleasure of making it themselves.",
        "t": "More people play chess than ever, decades after a machine beat the champion <a class=\"cite\" data-l=\"c0940\">Albert Cheng, Oct 2025</a>. Run one session where customers make their own."
       },
       {
-       "b": "Own a character.",
+       "b": "A character you own can work across products.",
        "t": "Hearst predicts that individuals who own characters can spread them into toys, comics and merchandise <a class=\"cite\" data-l=\"c2984\">Camille Hearst, Aug 2023</a>. Put one on a card, a sticker and a small game."
       },
       {
-       "b": "Keep the slow job.",
+       "b": "Slow handwork can be the part you enjoy.",
        "t": "Hische finds nonstop thinking exhausting and calls slow finishing work therapy <a class=\"cite\" data-l=\"c1823\">Jessica Hische, Oct 2024</a>. Do not automate handwork you enjoy just to save hours."
       },
       {
-       "b": "Write to ten likely payers.",
+       "b": "Ten likely buyers give you people to approach first.",
        "t": "Pincus says new consumer products that work reach a keen few first <a class=\"cite\" data-l=\"c0089\">Mark Pincus, Jun 2026</a>. List ten people likely to pay for your next piece."
       }
      ]
@@ -261,15 +261,15 @@
      "h": "When you list or publish something",
      "items": [
       {
-       "b": "Give agents plain facts.",
+       "b": "Shopping agents need facts like size and price.",
        "t": "Sarantakos, who builds a shopping agent, predicts it will narrow options while people look around <a class=\"cite\" data-l=\"c0015\">Mona Sarantakos, Nov 2026</a>. Keep the mood photo, then add size, price, material, delivery time and stock."
       },
       {
-       "b": "Answer the five buying questions.",
+       "b": "Five buying questions can tell you what your product page needs to answer.",
        "t": "Sellis predicts that ads inside AI chat will be priced on trust <a class=\"cite\" data-l=\"c0301\">Peter Sellis, Sep 2026</a>. Write what a buyer would ask a chatbot before choosing you, and answer it on your site."
       },
       {
-       "b": "Write your three points first.",
+       "b": "Your own three points give an AI draft somewhere to start.",
        "t": "Frederick says the tool cannot choose what your own history makes you notice <a class=\"cite\" data-l=\"c3753\">Adriel Frederick, Oct 2022</a>. Write those by hand, then let AI draft around them."
       }
      ]
@@ -278,23 +278,23 @@
      "h": "When you start a new build",
      "items": [
       {
-       "b": "Give the idea to a non-coder for an hour.",
+       "b": "An hour with a non-coder can test what your idea is worth selling.",
        "t": "If they can make it with AI, sell the result or the service instead <a class=\"cite\" data-l=\"c1006\">Sep 2025</a>."
       },
       {
-       "b": "Write behaviour before code.",
+       "b": "Describing how a tool should behave is part of building it.",
        "t": "Truell predicts building becomes describing how something works <a class=\"cite\" data-l=\"c1346\">Michael Truell, May 2025</a>. It is also what Truell sells. Write twelve plain sentences, odd cases included."
       },
       {
-       "b": "Stay small, and pay for review where it matters.",
+       "b": "Even a small tool deserves expert review if it handles logins or payments.",
        "t": "In 2025 Shipper saw room for non-coders in small tools, not full software <a class=\"cite\" data-l=\"c1142\">Dan Shipper, Jul 2025</a>. Get a developer to check anything holding logins or payments."
       },
       {
-       "b": "Keep an ice list.",
+       "b": "A shelved idea can be worth testing when the model changes.",
        "t": "Patel shelves mistimed ideas instead of dropping them <a class=\"cite\" data-l=\"c0603\">Jeetu Patel, Feb 2026</a>. Note what was impossible, then retest with the newest model each quarter."
       },
       {
-       "b": "Test AI on your own photos.",
+       "b": "Your own shop photos give you an AI test you can check.",
        "t": "Li said in late 2025 that models still miscounted chairs in a room <a class=\"cite\" data-l=\"c0825\">Dr. Fei-Fei Li, Nov 2025</a>. Try 20 shop photos where you know the answer."
       }
      ]
