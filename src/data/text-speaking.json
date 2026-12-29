@@ -1,0 +1,384 @@
+{
+ "lede": [
+  {
+   "t": "Carry one point, open with the listener’s problem in their words, and show a working thing before you explain it. Say the piece aloud before you write it, and keep AI for facts, checking and routine reports. Then answer questions in the first few words, stop cleanly, and repeat the same few lines long after you are bored of them."
+  }
+ ],
+ "parts": [
+  {
+   "h": "What holds across episodes",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "People carry one thing out of the room, so choose it first.",
+       "t": "Grant Lee compares it to throwing eggs: toss one and it gets caught, toss five and they all drop. Lee’s company led with quick slide creation alone, though it had many features <a class=\"cite\" data-l=\"c0830\">Nov 2025</a>. Tristan de Montebello says a slide with no single point should be cut or split <a class=\"cite\" data-l=\"c1843\">Oct 2024</a>. Daniel Lereya covered everything in a leadership review, and a colleague had understood nothing. Leaders wanted the three things that mattered most <a class=\"cite\" data-l=\"c1358\">Apr 2025</a>.",
+       "k": "Do this",
+       "d": "Write one sentence for your sales deck, then remove every other claim from the site’s first screen. Open client updates with three lines."
+      },
+      {
+       "b": "Start with their world, never your method.",
+       "t": "Uri Levine found that an AI navigation system earns a polite nod, while avoiding traffic jams makes people care <a class=\"cite\" data-l=\"c1519\">Feb 2025</a>. Early Canva pitches opened on the product and lost investors who knew nothing about design <a class=\"cite\" data-l=\"c0853\">Melanie Perkins, Nov 2025</a>. Lane Shackleton learned selling adverts by phone that a garage owner wants more calls, not an explanation <a class=\"cite\" data-l=\"c2865\">Oct 2023</a>.",
+       "k": "Do this",
+       "d": "Find every AI-powered phrase on your site and replace it with the annoyance it removes, in words a client has used."
+      },
+      {
+       "b": "Show the working thing, and say what stage it is at.",
+       "t": "Sachin Kansal insists on live demos, because your product gets perhaps ten minutes a week of someone’s life <a class=\"cite\" data-l=\"c1260\">Jun 2025</a>. At Lovable, a prototype made in four hours replaced a week or two of explaining <a class=\"cite\" data-l=\"c0131\">Lazar Jovanovic, Feb 2026</a>. Polish now misleads, though. Andrew Ambrosino warns that people take a finished-looking experiment for a finished plan <a class=\"cite\" data-l=\"c0061\">Jun 2026</a>.",
+       "k": "Do this",
+       "d": "Send a sample page with one short line on top saying it is a first look, made from public pages, and needs their input."
+      },
+      {
+       "b": "Say it aloud, then write down what you said.",
+       "t": "Maggie Crowley asks people what a confusing document means, and they explain it clearly in one breath <a class=\"cite\" data-l=\"c2745\">Nov 2023</a>. Emilie Gerber sees founders do the same: clear in conversation, muddled on the page <a class=\"cite\" data-l=\"c2395\">Mar 2024</a>. Janna Bastow now writes the story points first and opens the slides last <a class=\"cite\" data-l=\"c3761\">Oct 2022</a>.",
+       "k": "Do this",
+       "d": "Record 20 seconds explaining your next proposal to a friend. Use that as the opening and cut the first two paragraphs."
+      },
+      {
+       "b": "Let AI bring the facts, and do the thinking yourself.",
+       "t": "Tulsee Doshi wants the data from the model and the insight from the person <a class=\"cite\" data-l=\"c0223\">Nov 2026</a>. Tara Seshan gives status notes to AI and writes the thinking pieces by hand <a class=\"cite\" data-l=\"c0342\">Aug 2026</a>. Dan Shipper calls writing junk when it was quicker to make than to read and nobody stands behind it <a class=\"cite\" data-l=\"c0093\">May 2026</a>. Keith Rabois spent a week or more on the first three sentences of a legal brief, then wrote 30 pages in two days <a class=\"cite\" data-l=\"c0534\">Apr 2026</a>.",
+       "k": "Do this",
+       "d": "Write ten versions of your next opening by hand before AI drafts the rest. Then pick three random lines and defend each aloud."
+      },
+      {
+       "b": "A pitch moves back and forth between today and what could be.",
+       "t": "Nancy Duarte mapped speeches by Martin Luther King and Steve Jobs and found this one shape <a class=\"cite\" data-l=\"c3151\">Jun 2023</a>. Mihika Kapoor pairs each pain with its fix and its proof, rather than listing all the problems first <a class=\"cite\" data-l=\"c2299\">Apr 2024</a>. Matthew Dicks builds a story on one change of mind and opens with its opposite <a class=\"cite\" data-l=\"c2629\">Dec 2023</a>.",
+       "k": "Do this",
+       "d": "Rewrite your pitch as three pairs of today and soon, each with one real customer line on a sample page."
+      },
+      {
+       "b": "Give the answer or the ask first, and the background after.",
+       "t": "Ian McAllister’s habit: a when question gets a date, a how much question gets a number, then the reasons <a class=\"cite\" data-l=\"c3653\">Nov 2022</a>. Wes Kao puts the decision on top and labels everything below it as context <a class=\"cite\" data-l=\"c3878\">Aug 2022</a>. Megan Cook opens by saying exactly what the room is needed for <a class=\"cite\" data-l=\"c2496\">Feb 2024</a>. One student who used Kao’s layout on a prospect came across as aggressive, so soften it for new clients.",
+       "k": "Do this",
+       "d": "Rewrite your next client message in two blocks, the decision needed by a date, then the context."
+      },
+      {
+       "b": "Learn the shape of a talk, never the words.",
+       "t": "Paul Adams froze on a huge advertising stage, in the first talk Adams had ever memorised word for word <a class=\"cite\" data-l=\"c2786\">Oct 2023</a>. Dicks says people forget the joins between sections, not the sections <a class=\"cite\" data-l=\"c2637\">Dec 2023</a>. De Montebello speaks for three minutes, then two, one and 30 seconds, then climbs back up <a class=\"cite\" data-l=\"c1842\">Oct 2024</a>. De Montebello sells a course on this.",
+       "k": "Do this",
+       "d": "Run one round on your pitch, about 15 minutes, and note the main sentence and three points that survive."
+      },
+      {
+       "b": "If they missed it, say it again in another form.",
+       "t": "Andrew Bosworth says having written it up a year ago means nothing if nobody acted <a class=\"cite\" data-l=\"c2433\">Mar 2024</a>. David DeSanto’s coach has a rule of thumb: what feels fully clear to you lands at 60 or 70% <a class=\"cite\" data-l=\"c2328\">Apr 2024</a>. Zoelle Egner repeated the same three reasons to volunteers an estimated 5,000 times <a class=\"cite\" data-l=\"c3500\">Jan 2023</a>.",
+       "k": "Do this",
+       "d": "Write three sentences that explain your business. Use the same words on the site, on calls, in email and on LinkedIn for a month, with no improvements."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Where guests disagree",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "b": "Should a pitch open with the problem or with your best result?",
+       "t": "Melanie Perkins says a solution means nothing until the problem is understood <a class=\"cite\" data-l=\"c0853\">Nov 2025</a>. Merci Grace, a former investor, says open mid-action with your rare insight <a class=\"cite\" data-l=\"c3996\">Jul 2022</a>. Levine puts the strongest point on the title slide, because it stays up longest <a class=\"cite\" data-l=\"c2191\">Jun 2024</a>.",
+       "k": "For one person",
+       "d": "Lead with the buyer’s problem in a cold pitch, and with a result for someone who already feels it. A stranger cannot judge a result yet."
+      },
+      {
+       "b": "Should you answer every objection in the deck?",
+       "t": "Perkins added a slide for each investor’s no, until later listeners had little left to raise <a class=\"cite\" data-l=\"c0852\">Nov 2025</a>. Mike Maples, Jr. says that hides the point from people ready to believe, and wants three slides: what, what others miss, proof <a class=\"cite\" data-l=\"c2131\">Jul 2024</a>.",
+       "k": "For one person",
+       "d": "Speak over three slides and answer the top three objections on the page you send afterwards, because Maples was talking about very early fundraising."
+      },
+      {
+       "b": "Is it a demo or a document?",
+       "t": "Eric Simons sends a live link because long specs get skimmed <a class=\"cite\" data-l=\"c1454\">Mar 2025</a>. Ambrosino picks a document when the problem itself is vague, and a prototype when the feel matters <a class=\"cite\" data-l=\"c0062\">Jun 2026</a>. Jeff Patton says neither beats having the conversation <a class=\"cite\" data-l=\"c0160\">Dec 2026</a>.",
+       "k": "For one person",
+       "d": "Call first, then send a sample page with five lines beside it. Your clients buy something they can see."
+      },
+      {
+       "b": "Do you polish or publish?",
+       "t": "Lenny Rachitsky goes through each newsletter post about 50 times <a class=\"cite\" data-l=\"c4126\">Mar 2026</a>. Julie Zhuo’s only goal was to press publish once a week for a year <a class=\"cite\" data-l=\"c4105\">Jun 2022</a>. Brandon Chu’s bar rose so high that nothing had come out since 2018 <a class=\"cite\" data-l=\"c4031\">Jun 2022</a>.",
+       "k": "For one person",
+       "d": "Post weekly without checking views, and save the repeated passes for one case study a quarter, because habit comes before finish."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Lessons to use",
+   "groups": [
+    {
+     "h": "",
+     "items": []
+    },
+    {
+     "h": "Before you send a cold pitch or proposal",
+     "items": [
+      {
+       "b": "Be a familiar name first.",
+       "t": "Jason Feifer deletes most email on the subject line and first words. A name recognised from useful social replies gets opened, and three paragraphs is the limit <a class=\"cite\" data-l=\"c2825\">Oct 2023</a>. Do not fake being a fan."
+      },
+      {
+       "b": "Win the yes before the logistics.",
+       "t": "When nobody replies, most people add detail on how it works. Move dates and links out, and open with why it helps them and why now <a class=\"cite\" data-l=\"c1394\">Wes Kao, Apr 2025</a>."
+      },
+      {
+       "b": "Watch the order of names.",
+       "t": "The first person in the To line pays attention, and the fifth assumes it is for someone else. Put only the decision maker there, keep it to five lines, and add names last <a class=\"cite\" data-l=\"c4160\">Sam Lessin, Jan 2026</a>."
+      },
+      {
+       "b": "Delete the words that shrink you.",
+       "t": "Search your sent mail for just, sorry to and quick question. They say the idea is small before you have stated it <a class=\"cite\" data-l=\"c3928\">Deb Liu, Aug 2022</a>."
+      },
+      {
+       "b": "Swap praise for numbers.",
+       "t": "Amazon’s writing class replaces words like great with facts, such as 20 minutes saved a day <a class=\"cite\" data-l=\"c3820\">Jason Shah, Sep 2022</a>. Search your homepage and CV for best, powerful and seamless."
+      },
+      {
+       "b": "Make two files.",
+       "t": "A deck to talk over needs few words, and a deck to email must explain itself. One file doing both does neither well <a class=\"cite\" data-l=\"c3157\">Nancy Duarte, Jun 2023</a>."
+      }
+     ]
+    },
+    {
+     "h": "On a sales call or an interview",
+     "items": [
+      {
+       "b": "Warm up your mouth.",
+       "t": "Ten minutes before, ask an AI for a topic and four odd words. Talk for one minute using all of them, three times <a class=\"cite\" data-l=\"c1849\">Tristan de Montebello, Oct 2024</a>."
+      },
+      {
+       "b": "Recap in under 60 seconds.",
+       "t": "Say why you are here, where you left off and the goal, then ask what else they want covered. They have not thought of you since <a class=\"cite\" data-l=\"c0575\">Jessica Fain, Mar 2026</a>."
+      },
+      {
+       "b": "Never fire six questions in a row.",
+       "t": "Ask, then give something back, such as a quick example from another page you built. End while they still want more <a class=\"cite\" data-l=\"c4156\">Sam Lessin, Jan 2026</a>."
+      },
+      {
+       "b": "Offer a theory about them.",
+       "t": "Link two things they said and ask if one explains the other. It proves you listened and gets past rehearsed answers <a class=\"cite\" data-l=\"c2830\">Jason Feifer, Oct 2023</a>."
+      },
+      {
+       "b": "Quote your price live.",
+       "t": "A written number lands in whatever mood the reader is in. Email only to ask for a quick call, say the number, then confirm in writing <a class=\"cite\" data-l=\"c4114\">Jacob Warwick, Mar 2026</a>."
+      },
+      {
+       "b": "End firmly.",
+       "t": "Adding a doubt after a good answer makes people rethink all of it. Close with the one thing to remember, then stay silent, above all after a price <a class=\"cite\" data-l=\"c1844\">Tristan de Montebello, Oct 2024</a>."
+      },
+      {
+       "b": "Find the worry behind a hard question.",
+       "t": "Jules Walter used to hear disagreement in every question <a class=\"cite\" data-l=\"c3561\">Jan 2023</a>. Try asking whether the worry is more about cost or about whether it will work."
+      }
+     ]
+    },
+    {
+     "h": "When you write a case study, post or page",
+     "items": [
+      {
+       "b": "Start right before the bear attacks.",
+       "t": "Nobody needs the shopping trip before the camping story. Find the line where something goes wrong and move it to the top <a class=\"cite\" data-l=\"c3874\">Wes Kao, Aug 2022</a>."
+      },
+      {
+       "b": "Use small true details.",
+       "t": "The box, the cupboard and the microwave that would not fit make a story feel real <a class=\"cite\" data-l=\"c2194\">Uri Levine, Jun 2024</a>. Levine’s own microwave story was invented, so collect real ones: the time, the room, what was said."
+      },
+      {
+       "b": "Find the parts that surprise.",
+       "t": "Julian Shapiro has about 20 friends highlight every line that surprised them, then cuts what lies between <a class=\"cite\" data-l=\"c3812\">Sep 2022</a>. Three readers will do for you."
+      },
+      {
+       "b": "Log surprises on the day.",
+       "t": "An idea stops feeling new to you while it is still new to others. Score each one from zero to five and write your next post from a five <a class=\"cite\" data-l=\"c3813\">Julian Shapiro, Sep 2022</a>."
+      },
+      {
+       "b": "Skip the lecture on why it matters.",
+       "t": "Most readers already agree, so spend the words on steps, edge cases and one worked example. The exception is an idea that is truly new or disputed <a class=\"cite\" data-l=\"c3873\">Wes Kao, Aug 2022</a>."
+      },
+      {
+       "b": "Use AI to attack the draft.",
+       "t": "Seth Godin writes every word, then asks Claude which claims lack support and what is missing <a class=\"cite\" data-l=\"c1677\">Dec 2024</a>."
+      },
+      {
+       "b": "Show one real setback.",
+       "t": "Chip Huyen’s first novel draft lost a reader who hated the lead. Adding setbacks and vulnerability fixed it <a class=\"cite\" data-l=\"c0884\">Oct 2025</a>. Try this when you show how something was made."
+      }
+     ]
+    },
+    {
+     "h": "When you speak in person, on video or on a stage",
+     "items": [
+      {
+       "b": "Open with a place and an action.",
+       "t": "Being somewhere, doing something, tells people a story has begun. Drop the greeting <a class=\"cite\" data-l=\"c2630\">Matthew Dicks, Dec 2023</a>."
+      },
+      {
+       "b": "Earn each minute.",
+       "t": "Dicks says only stakes, surprise, suspense or humour hold attention <a class=\"cite\" data-l=\"c2632\">Dec 2023</a>. Label every slide with one of them, and cut or rewrite the ones with none."
+      },
+      {
+       "b": "Try the easy joke.",
+       "t": "List two expected things, then one odd true one. If it fails, you are still just telling your story <a class=\"cite\" data-l=\"c2636\">Matthew Dicks, Dec 2023</a>."
+      },
+      {
+       "b": "Hide your nerves, not your mistakes.",
+       "t": "People cannot see what you feel, so do not apologise for how it is going <a class=\"cite\" data-l=\"c1845\">Tristan de Montebello, Oct 2024</a>. Do correct a wrong fact or price."
+      },
+      {
+       "b": "Start too small to fail.",
+       "t": "Susan Cain’s class began with standing up, saying your name and sitting down <a class=\"cite\" data-l=\"c1440\">Mar 2025</a>. Record one minute a day for a week, first for nobody."
+      },
+      {
+       "b": "Talk to the people nodding.",
+       "t": "Pick two or three warm faces in the first minute and speak to them. If you go blank, restart the sentence <a class=\"cite\" data-l=\"c3762\">Janna Bastow, Oct 2022</a>."
+      }
+     ]
+    },
+    {
+     "h": "When something has gone wrong",
+     "items": [
+      {
+       "b": "Sound like a calm pilot.",
+       "t": "Prepare three lines for when a client’s site breaks: what they see is real, what you are doing now, when you will write next <a class=\"cite\" data-l=\"c0650\">Dr. Becky Kennedy, Feb 2026</a>."
+      },
+      {
+       "b": "Put bad news in line one.",
+       "t": "Give the reason in line two and the next open door in line three. Most people skip the last part because they want it over <a class=\"cite\" data-l=\"c1614\">Alisa Cohn, Jan 2025</a>."
+      },
+      {
+       "b": "Apologise for the act.",
+       "t": "Say what you got wrong, what it cost them, and what you will do by when. Save this as a template for late shop orders <a class=\"cite\" data-l=\"c2377\">Matt Abrahams, Mar 2024</a>."
+      },
+      {
+       "b": "Correct people by voice.",
+       "t": "You cannot see how a typed message lands. Kim Scott prefers the phone even to video, though that rests on one article <a class=\"cite\" data-l=\"c2656\">Dec 2023</a>."
+      },
+      {
+       "b": "Do not go quiet.",
+       "t": "With no information, people invent a story about you. Send two lines to anyone waiting before they ask <a class=\"cite\" data-l=\"c2295\">Carole Robin, Apr 2024</a>."
+      },
+      {
+       "b": "Answer critics for the crowd.",
+       "t": "Adam Mosseri lays out the trade-offs for everyone watching, not to win over the angry person <a class=\"cite\" data-l=\"c0442\">Jul 2026</a>. For a complaint about your use of AI, reply once, fairly, then stop."
+      }
+     ]
+    },
+    {
+     "h": "After a call, so the work does not drift",
+     "items": [
+      {
+       "b": "Type the decision while they watch.",
+       "t": "Put scope, price and next steps in a numbered list on a shared screen. Anyone who heard it differently says so at once <a class=\"cite\" data-l=\"c1801\">Naomi Gleit, Oct 2024</a>."
+      },
+      {
+       "b": "Agree what a number means.",
+       "t": "Two Meta teams read 0.15mm differently, and the cameras failed late <a class=\"cite\" data-l=\"c0489\">Caitlin Kalinowski, May 2026</a>. Put an example beside each figure, such as what counts as one round of changes."
+      },
+      {
+       "b": "Send a short video recap the same day.",
+       "t": "Show what you showed, what they said and what will change, in under five minutes <a class=\"cite\" data-l=\"c3982\">Nickey Skarstad, Jul 2022</a>."
+      },
+      {
+       "b": "Tag how strongly you mean it.",
+       "t": "Dharmesh Shah uses four tags: FYI, suggestion, recommendation, plea <a class=\"cite\" data-l=\"c2365\">Apr 2024</a>. Use them with anyone you work with, and try them in your AI agents’ instructions."
+      },
+      {
+       "b": "Say how sure you are.",
+       "t": "Miro gives big customers a plan marked about 80% likely for three months, then 50% for the next three <a class=\"cite\" data-l=\"c3253\">Varun Parmar, Apr 2023</a>. This one needs live clients first."
+      }
+     ]
+    },
+    {
+     "h": "When you go for a founder or builder role",
+     "items": [
+      {
+       "b": "Keep your story in three lengths.",
+       "t": "Petra Wille prepares a 75 second version, a six minute one and a full talk <a class=\"cite\" data-l=\"c3644\">Nov 2022</a>. Wille budgets an hour or two a day for two weeks to shape a story that lasts <a class=\"cite\" data-l=\"c3643\">Nov 2022</a>."
+      },
+      {
+       "b": "Join the dots for them.",
+       "t": "Answer, give one detailed example, then say what it means for the person hiring <a class=\"cite\" data-l=\"c2371\">Matt Abrahams, Mar 2024</a>. If your path looks unusual, that last step matters most."
+      },
+      {
+       "b": "Prepare a one-minute lesson.",
+       "t": "Ryan Salva marks candidates on finishing in time, a rich subject, and whether the listener learned something <a class=\"cite\" data-l=\"c3862\">Sep 2022</a>. Have one from your craft and one from building with AI."
+      },
+      {
+       "b": "Explain your hardest thing to a child.",
+       "t": "Judd Antin put this to candidates up to senior executive level <a class=\"cite\" data-l=\"c2586\">Jan 2024</a>. Record how you build pages with AI in 90 seconds, until an outsider can say it back."
+      },
+      {
+       "b": "Argue both sides of a conflict.",
+       "t": "Tell a work disagreement so fairly that the listener cannot tell which side was yours <a class=\"cite\" data-l=\"c2693\">17 past guests (compilation), Nov 2023</a>."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Worth quoting",
+   "groups": [
+    {
+     "h": "",
+     "items": [
+      {
+       "q": [
+        {
+         "id": "c1843",
+         "q": "stop focusing as much on what you want to say and focus more on what you want your audience to remember.",
+         "g": "Tristan de Montebello",
+         "d": "Oct 2024",
+         "a": "1:38:05"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c2745",
+         "q": "The thing that you said to me in conversation is the thing you should write.",
+         "g": "Maggie Crowley",
+         "d": "Nov 2023",
+         "a": "12:10"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c0093",
+         "q": "it took them less time to make it than it takes me to read it and they don’t stand behind every line.",
+         "g": "Dan Shipper",
+         "d": "May 2026",
+         "a": "1:04:10"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c2434",
+         "q": "People will not listen to you if they think you don’t know what’s going on.",
+         "g": "Andrew 'Boz' Bosworth",
+         "d": "Mar 2024",
+         "a": "57:23"
+        }
+       ]
+      },
+      {
+       "q": [
+        {
+         "id": "c2655",
+         "q": "radical candor gets measured not at the speaker’s mouth, but at the listener’s ear",
+         "g": "Kim Scott",
+         "d": "Dec 2023",
+         "a": "1:04:00"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
