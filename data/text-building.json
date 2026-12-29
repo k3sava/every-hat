@@ -61,7 +61,7 @@
       },
       {
        "b": "Finish two automations before you start a third.",
-       "t": "Cat Wu says one that works 95 percent of the time saves nothing, because you still check everything <a class=\"cite\" data-l=\"c0515\">Apr 2026</a>. Noam Segal found that people who went deep on a few jobs felt energised, while those doing everything burned out most <a class=\"cite\" data-l=\"c0427\">Jul 2026</a>. Aishwarya Naresh Reganti and Kiriti Badam let a helper suggest first, then answer, then act <a class=\"cite\" data-l=\"c0690\">Jan 2026</a>.",
+       "t": "Cat Wu says one that works 95 percent of the time saves nothing, because you still check everything <a class=\"cite\" data-l=\"c0515\">Apr 2026</a>. Noam Segal found that people who went deep on a few jobs felt energized, while those doing everything burned out most <a class=\"cite\" data-l=\"c0427\">Jul 2026</a>. Aishwarya Naresh Reganti and Kiriti Badam let a helper suggest first, then answer, then act <a class=\"cite\" data-l=\"c0690\">Jan 2026</a>.",
        "k": "Do this",
        "d": "List every agent you run and the minutes a week you spend checking it. Keep the best two and pause the rest for a month."
       },
@@ -183,14 +183,14 @@
      "items": [
       {
        "b": "Ask the rebrand question.",
-       "t": "Have AI change the main colour on one page. If it edits many pieces one by one, the build is shallow <a class=\"cite\" data-l=\"c0066\">Andrew Ambrosino, Jun 2026</a>."
+       "t": "Have AI change the main color on one page. If it edits many pieces one by one, the build is shallow <a class=\"cite\" data-l=\"c0066\">Andrew Ambrosino, Jun 2026</a>."
       },
       {
        "b": "Publish one change at a time.",
        "t": "Nicole Forsgren’s research found speed and stability rise together, because small changes are easy to undo <a class=\"cite\" data-l=\"c3024\">Jul 2023</a>. Never bundle a redesign with a bug fix."
       },
       {
-       "b": "Practise going back.",
+       "b": "Practice going back.",
        "t": "The best teams recover from a break in under an hour <a class=\"cite\" data-l=\"c3025\">Nicole Forsgren, Jul 2023</a>. Break a test copy on purpose and time yourself."
       },
       {

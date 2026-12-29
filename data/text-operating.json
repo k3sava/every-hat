@@ -43,13 +43,13 @@
       },
       {
        "b": "Do it by hand until it breaks, then automate.",
-       "t": "Uber signed up drivers one at a time, then in classes. It built software only at about a thousand licence checks a week <a class=\"cite\" data-l=\"c2052\">Brian Tolkin, Aug 2024</a>. Revolut opened two countries the hard way before writing the recipe <a class=\"cite\" data-l=\"c1300\">Dmitry Zlokazov, May 2025</a>. Dhanji Prasanna adds a question before both: does the task need doing at all <a class=\"cite\" data-l=\"c0863\">Oct 2025</a>?",
+       "t": "Uber signed up drivers one at a time, then in classes. It built software only at about a thousand license checks a week <a class=\"cite\" data-l=\"c2052\">Brian Tolkin, Aug 2024</a>. Revolut opened two countries the hard way before writing the recipe <a class=\"cite\" data-l=\"c1300\">Dmitry Zlokazov, May 2025</a>. Dhanji Prasanna adds a question before both: does the task need doing at all <a class=\"cite\" data-l=\"c0863\">Oct 2025</a>?",
        "k": "Do this",
        "d": "Stop one chore you want to automate for two weeks, and automate it only if someone misses it."
       },
       {
        "b": "Skip split tests at your size.",
-       "t": "A split test shows two versions to different visitors at the same time. Ronny Kohavi says the maths needs tens of thousands of users, and about 200,000 to spot a 5% lift in shop sales <a class=\"cite\" data-l=\"c3034\">Jul 2023</a>. Elena Verna skips any test that cannot finish in a month <a class=\"cite\" data-l=\"c1569\">Jan 2025</a>. Jason Cohen says small tests mostly crown false winners <a class=\"cite\" data-l=\"c0677\">Jan 2026</a>.",
+       "t": "A split test shows two versions to different visitors at the same time. Ronny Kohavi says the math needs tens of thousands of users, and about 200,000 to spot a 5% lift in shop sales <a class=\"cite\" data-l=\"c3034\">Jul 2023</a>. Elena Verna skips any test that cannot finish in a month <a class=\"cite\" data-l=\"c1569\">Jan 2025</a>. Jason Cohen says small tests mostly crown false winners <a class=\"cite\" data-l=\"c0677\">Jan 2026</a>.",
        "k": "Do this",
        "d": "Make one large change, note today’s numbers, and check again on days 1, 7 and 28."
       },
@@ -88,7 +88,7 @@
        "d": "Ship web pages and small tools rough, and get physical goods and orders right first time, because a bad object cannot be updated."
       },
       {
-       "b": "Numbers or judgement?",
+       "b": "Numbers or judgment?",
        "t": "Karri Saarinen runs no split tests and sets no targets for single features <a class=\"cite\" data-l=\"c2844\">Oct 2023</a>. Matt LeMay wants every goal one sum away from the money <a class=\"cite\" data-l=\"c1068\">Aug 2025</a>. Archie Abrams says either can work, and having neither is the worst case <a class=\"cite\" data-l=\"c1759\">Nov 2024</a>.",
        "k": "For one person",
        "d": "Run whatever must pay this month on numbers and creative work on written standards, because only the first has bills waiting on it."

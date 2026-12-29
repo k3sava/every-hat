@@ -36,7 +36,7 @@ Ask about the last time they did the thing, then keep asking what happened next.
 
 Do this
 1. Open with “tell me about the last time you…”, then ask only “what happened next?” for as long as they’ll talk.
-2. Ask them to share their screen while they do it. Say nothing, and note each time they apologise.
+2. Ask them to share their screen while they do it. Say nothing, and note each time they apologize.
 3. Finish with “what should I have asked you?” and stay quiet for ten seconds.
 
 Who says so
@@ -104,7 +104,7 @@ https://k3sava.github.io/every-hat/q/cold-email/
 Write two or three lines about one thing you noticed about them, then make a small ask. If the opening would fit 100 other people, delete it.
 
 Do this
-1. Replace your first line with something only this person would recognise.
+1. Replace your first line with something only this person would recognize.
 2. Test three subject lines on 60 people. Name a different painful job in each, and keep the email the same.
 3. Plan three follow-ups before you send the first email. Stop sooner if the recipient asks.
 
@@ -225,9 +225,9 @@ Do this
 3. List who stays longest and what they share. Aim your selling at people like them.
 
 Who says so
-- Failed cards, plan length and clumsy cancelling cause about 25 to 40% of lost subscribers once a product works, by Campbell’s count.
+- Failed cards, plan length and clumsy canceling cause about 25 to 40% of lost subscribers once a product works, by Campbell’s count.
   Patrick Campbell, Feb 2023, at 24:38 (https://k3sava.github.io/every-hat/l/c3432/)
-- Beer subscribers cancelled because they still had too much beer. A pause button helped keep them.
+- Beer subscribers canceled because they still had too much beer. A pause button helped keep them.
   Crystal Widjaja, Jul 2022, at 38:58 (https://k3sava.github.io/every-hat/l/c3939/)
 - Add 100 customers a month and lose 5% each month, and you can never pass 2,000.
   Jason Cohen, Jan 2026, at 16:10 (https://k3sava.github.io/every-hat/l/c0668/)
@@ -425,7 +425,7 @@ Do this
 3. Name a documented design system, such as a transit map, and have the AI list its rules before it draws. Don’t sell a copy of a company’s own look.
 
 Who says so
-- Models are trained towards a plain default. A second mode opens when you clearly ask for something never seen before.
+- Models are trained toward a plain default. A second mode opens when you clearly ask for something never seen before.
   Melvin Johnson, Dec 2026, at 35:50 (https://k3sava.github.io/every-hat/l/c0143/)
 - Code can be checked by running it and design can’t, so models learned design more slowly. Following known patterns makes it look like everyone else’s.
   Andrew Ambrosino, Jun 2026, at 14:15 (https://k3sava.github.io/every-hat/l/c0065/)
@@ -652,7 +652,7 @@ If you can’t finish the sentence “up means better because…”, don’t tra
 How do I give hard feedback?
 https://k3sava.github.io/every-hat/q/hard-feedback/
 
-Say you’re on the same side, name the behaviour and not the person, then ask what is going on. It goes better if you agreed to be honest before anything went wrong.
+Say you’re on the same side, name the behavior and not the person, then ask what is going on. It goes better if you agreed to be honest before anything went wrong.
 
 Do this
 1. Write four lines first: the bare fact, how you feel, the need behind it, and one small request.
@@ -664,7 +664,7 @@ Who says so
   Dr. Becky Kennedy, Feb 2026, at 19:42 (https://k3sava.github.io/every-hat/l/c0647/)
 - Agreed on day one, feedback is a shared deal. Asked for after a mistake, it’s an attack.
   Julie Zhuo, Sep 2025, at 1:01:18 (https://k3sava.github.io/every-hat/l/c0967/)
-- People book courses for dashboards and never practise difficult talks, which matter more over time.
+- People book courses for dashboards and never practice difficult talks, which matter more over time.
   Ken Norton, Jul 2022, at 47:25 (https://k3sava.github.io/every-hat/l/c3962/)
 
 Watch out
@@ -679,7 +679,7 @@ Say what it would cost and let them choose. “I can do that, and the landing pa
 Do this
 1. Give three options. Say what each would delay and which you recommend.
 2. On Monday, show your biggest client how this month’s time is spent and what won’t fit. Ask them to rank it.
-3. If it has to be a plain no, do them one visible favour first. Then give the reason and an alternative that works.
+3. If it has to be a plain no, do them one visible favor first. Then give the reason and an alternative that works.
 
 Who says so
 - A designer Kao worked with agreed to requests and named the work that would slip. People usually chose the original work.
@@ -718,15 +718,15 @@ Don’t hand off selling too early. You lose what you’d have learned about whe
 How do I get better at public speaking?
 https://k3sava.github.io/every-hat/q/public-speaking/
 
-Practise out loud, a little every day, and learn the points instead of the script. Nerves don’t have to go away. You learn to use them.
+Practice out loud, a little every day, and learn the points instead of the script. Nerves don’t have to go away. You learn to use them.
 
 Do this
 1. Say your talk in three minutes, then two, one and 30 seconds. Then build it back up.
-2. Practise the transitions. It’s easy to remember a section and forget which one comes next.
+2. Practice the transitions. It’s easy to remember a section and forget which one comes next.
 3. Speak for one minute a day for a week, first alone, then to one friendly person.
 
 Who says so
-- Adams froze minutes into a talk memorised word for word, on the biggest stage in advertising. The fix is points on a card, one story each.
+- Adams froze minutes into a talk memorized word for word, on the biggest stage in advertising. The fix is points on a card, one story each.
   Paul Adams, Oct 2023, at 5:14 (https://k3sava.github.io/every-hat/l/c2786/)
 - Cain lost five pounds before every speech. A class that began with standing up, saying your name and sitting down shrank the fear.
   Susan Cain, Mar 2025, at 15:49 (https://k3sava.github.io/every-hat/l/c1440/)
@@ -734,7 +734,7 @@ Who says so
   Maya Prohovnik, Sep 2023, at 56:18 (https://k3sava.github.io/every-hat/l/c2877/)
 
 Where guests disagree
-Maya Prohovnik freezes the notes and rehearses them ten times. Tristan de Montebello warns against memorising a script. Both rely on saying it aloud many times, so choose the one you’ll keep doing.
+Maya Prohovnik freezes the notes and rehearses them ten times. Tristan de Montebello warns against memorizing a script. Both rely on saying it aloud many times, so choose the one you’ll keep doing.
 
 Watch out
 Prepare one line for the moment you go blank.
@@ -793,7 +793,7 @@ https://k3sava.github.io/every-hat/q/avoid-burnout/
 Watch for work that feels dull, chaotic or pointless, even when your hours are manageable. Act on early signs of strain. Drop work that drains you and goes nowhere.
 
 Do this
-1. For two weeks, colour each block of work right after it ends: green gave energy, yellow neutral, red drained.
+1. For two weeks, color each block of work right after it ends: green gave energy, yellow neutral, red drained.
 2. Find the project taking the most effort for the least progress. Stop it, finish it or hand it over.
 3. Each Sunday, score your sleep, your temper and how well you switch off. After two weeks of falling scores, cancel one commitment.
 
