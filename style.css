@@ -1,4 +1,4 @@
-/* every hat. One type family that can stretch and squeeze, one serif for other people's words, and colour in flat fields. */
+/* wear any hat. One type family that can stretch and squeeze, one serif for other people's words, and colour in flat fields. */
 @font-face { font-family: Anek; src: url(fonts/anek.woff2) format("woff2"); font-weight: 100 800; font-stretch: 75% 125%; font-display: swap; }
 @font-face { font-family: Said; src: url(fonts/literata-i.woff2) format("woff2"); font-style: italic; font-display: swap; }
 :root { color-scheme: light; --paper: #fff; --ink: #141414; --soft: #595651; --rule: #d8d4cc; --wash: #f4f1eb; --r: 8px; --measure: 64ch; --side: max(20px, calc((100vw - 1280px) / 2)); --bar: 60px;

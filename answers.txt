@@ -1,11 +1,11 @@
-every hat: 55 questions founders ask, answered
-https://everyhat.iamkesava.com/questions/
+wear any hat: 55 questions founders ask, answered
+https://wearanyhat.iamkesava.com/questions/
 
 Lessons from 373 episodes of Lenny’s Podcast (June 2022 to December 2026), for a founder who does every job alone. Written with AI from the transcripts, with every quotation matched to its transcript. Made by a listener, not connected with Lenny Rachitsky. “Do this” lines are suggestions, not the guests’ words.
 
 ============================================================
 How do I validate a business idea before I build it?
-https://everyhat.iamkesava.com/q/idea-worth-building/
+https://wearanyhat.iamkesava.com/q/idea-worth-building/
 
 To validate a business idea, try to sell it before you build it. If a few strangers hand over money, a login or a file for a rough version, build it. If they only say nice things, don’t.
 
@@ -16,11 +16,11 @@ Do this
 
 Who says so
 - A team planned three years and $18 million of work on more efficient data center equipment. Buyers shown only a brochure laughed, because someone else pays the running costs.
-  Eric Ries, Oct 2023, at 40:13 (https://everyhat.iamkesava.com/l/c2766/)
+  Eric Ries, Oct 2023, at 40:13 (https://wearanyhat.iamkesava.com/l/c2766/)
 - Gojek tested a $10 subscription with 100 drivers in a WhatsApp group and vouchers added by hand. It learned the sales rate with nothing built.
-  Crystal Widjaja, Jul 2022, at 14:46 (https://everyhat.iamkesava.com/l/c3936/)
+  Crystal Widjaja, Jul 2022, at 14:46 (https://wearanyhat.iamkesava.com/l/c3936/)
 - Wealthfront heard strong yeses to its prototypes of automatic money management. After launch it helped existing customers save more, but few people came for it.
-  Chris Hutchins, Dec 2022, at 11:43 (https://everyhat.iamkesava.com/l/c3578/)
+  Chris Hutchins, Dec 2022, at 11:43 (https://wearanyhat.iamkesava.com/l/c3578/)
 
 Where guests disagree
 Eric Ries and Tara Seshan test the promise first, with a brochure or a pitch. Elena Verna builds a rough version first, because an idea that sounds brilliant often loses its magic once you can see it. If it takes an hour to build, build it. If it takes a month, sell it first.
@@ -36,7 +36,7 @@ The best proof that people will pay is a payment, even a refundable one. Jeff We
 
 ============================================================
 What are the best customer interview questions?
-https://everyhat.iamkesava.com/q/customer-interview-questions/
+https://wearanyhat.iamkesava.com/q/customer-interview-questions/
 
 The best customer interview questions ask about the last time someone did the thing, then what happened next. Skip “would you use this?”, because people are polite and bad at guessing.
 
@@ -47,11 +47,11 @@ Do this
 
 Who says so
 - Asked what they like, people make up a quick answer. Asked for the last real time, they show you where they got stuck.
-  Teresa Torres, Jun 2022, at 15:01 (https://everyhat.iamkesava.com/l/c4018/)
+  Teresa Torres, Jun 2022, at 15:01 (https://wearanyhat.iamkesava.com/l/c4018/)
 - People can’t list their top three problems on request, but they love telling stories about themselves.
-  Gokul Rajaram, Jun 2022, at 52:56 (https://everyhat.iamkesava.com/l/c4072/)
+  Gokul Rajaram, Jun 2022, at 52:56 (https://wearanyhat.iamkesava.com/l/c4072/)
 - Asking customers what they love is easy. Ask what they hate, and the useful answer comes after the silence.
-  Brian Halligan, Feb 2026, at 57:22 (https://everyhat.iamkesava.com/l/c0630/)
+  Brian Halligan, Feb 2026, at 57:22 (https://wearanyhat.iamkesava.com/l/c0630/)
 
 Watch out
 Listen to what they ask you, too. Raaz Herzberg heard “interesting, tell me more” about the wrong idea. With the right one, people asked the price and when they could start.
@@ -64,7 +64,7 @@ Avoid questions that hint at the answer, questions too broad to act on, and ques
 
 ============================================================
 What is product-market fit, and how do I know I have it?
-https://everyhat.iamkesava.com/q/product-market-fit/
+https://wearanyhat.iamkesava.com/q/product-market-fit/
 
 Product-market fit means enough people want what you made that they’d miss it if it vanished. Ask recent users how they’d feel without it. Around 40% saying they’d be very disappointed is a good early sign, and people coming back is the real proof.
 
@@ -75,11 +75,11 @@ Do this
 
 Who says so
 - Ellis treats about 40% “very disappointed” as an early sign of real demand, not a firm line.
-  Sean Ellis, Sep 2024, at 0:07 (https://everyhat.iamkesava.com/l/c1975/)
+  Sean Ellis, Sep 2024, at 0:07 (https://wearanyhat.iamkesava.com/l/c1975/)
 - Nubank holds out for 50% in Brazil, because people there answer politely.
-  Jag Duggal, May 2024, at 16:09 (https://everyhat.iamkesava.com/l/c2239/)
+  Jag Duggal, May 2024, at 16:09 (https://wearanyhat.iamkesava.com/l/c2239/)
 - Weinstein’s start-up went down for up to 20 minutes and hardly anyone wrote in. A year later that looked like the warning it was.
-  Jeff Weinstein, Jul 2024, at 18:11 (https://everyhat.iamkesava.com/l/c2112/)
+  Jeff Weinstein, Jul 2024, at 18:11 (https://wearanyhat.iamkesava.com/l/c2112/)
 
 Where guests disagree
 Matt MacInnis says no amount of marketing makes people want something. Krithika Shankarraman says plenty of interest with few sales can mean you’re explaining it badly. Rewrite the explanation once before you give up on the product.
@@ -95,7 +95,7 @@ It often takes years, and guests give no fixed number. Figma started in August 2
 
 ============================================================
 How do I get my first customers or clients?
-https://everyhat.iamkesava.com/q/first-customers/
+https://wearanyhat.iamkesava.com/q/first-customers/
 
 To get your first customers or clients, reach out by hand. Write to people you chose one by one, do the work for them yourself, and expect most messages to get no answer.
 
@@ -106,11 +106,11 @@ Do this
 
 Who says so
 - Serrano sends 150 to 250 personal messages to find five or six people, even when offering paid work.
-  Hector Serrano, Nov 2026, at 31:47 (https://everyhat.iamkesava.com/l/c0018/)
+  Hector Serrano, Nov 2026, at 31:47 (https://wearanyhat.iamkesava.com/l/c0018/)
 - Companies buy services all the time, while new software scares them. Sell it as done-for-you first, then hand over the tool.
-  Jen Abel, Nov 2025, at 40:13 (https://everyhat.iamkesava.com/l/c0845/)
+  Jen Abel, Nov 2025, at 40:13 (https://wearanyhat.iamkesava.com/l/c0845/)
 - The first 10 to 50 customers who find you without knowing you show how the next thousand will want to buy.
-  Jason Lemkin, Feb 2024, at 7:34 (https://everyhat.iamkesava.com/l/c2465/)
+  Jason Lemkin, Feb 2024, at 7:34 (https://wearanyhat.iamkesava.com/l/c2465/)
 
 Watch out
 Your first customers can pull you off course. Before you say yes to a request, ask whether ten future customers would pay for it too.
@@ -123,7 +123,7 @@ Charge your first customers something, even for a small trial, and put the full 
 
 ============================================================
 How do I write a cold email that gets a reply?
-https://everyhat.iamkesava.com/q/cold-email/
+https://wearanyhat.iamkesava.com/q/cold-email/
 
 To write a cold email that gets a reply, open with one thing you noticed about that person and end with a small ask. Two or three lines will do. If the opening would fit 100 other people, delete it.
 
@@ -134,11 +134,11 @@ Do this
 
 Who says so
 - A client’s AI outreach had the right name, link and facts. “Given your background” still marked it as mass mail.
-  Hamel Husain & Shreya Shankar, Sep 2025, at 1:32:55 (https://everyhat.iamkesava.com/l/c0958/)
+  Hamel Husain & Shreya Shankar, Sep 2025, at 1:32:55 (https://wearanyhat.iamkesava.com/l/c0958/)
 - Retool got no interest as a better Excel. With the subject line “build internal tools easily”, technology chiefs began replying.
-  Nabeel S. Qureshi, May 2025, at 44:48 (https://everyhat.iamkesava.com/l/c1311/)
+  Nabeel S. Qureshi, May 2025, at 44:48 (https://wearanyhat.iamkesava.com/l/c1311/)
 - Mansuri emailed Facebook’s Sheryl Sandberg nine pages comparing Facebook with its rivals. A reply came within hours, then a large deal.
-  Sahil Mansuri, Dec 2022, at 1:01:28 (https://everyhat.iamkesava.com/l/c3617/)
+  Sahil Mansuri, Dec 2022, at 1:01:28 (https://wearanyhat.iamkesava.com/l/c3617/)
 
 Where guests disagree
 Rob Snyder opens with an odd true fact about the sender. Hector Serrano opens by praising the other person’s work. Neither starts with the pitch.
@@ -154,7 +154,7 @@ Expect most cold emails to get no reply. Hector Serrano gets roughly two to four
 
 ============================================================
 How do I follow up when a client or prospect doesn’t reply?
-https://everyhat.iamkesava.com/q/prospect-went-quiet/
+https://wearanyhat.iamkesava.com/q/prospect-went-quiet/
 
 When a client or prospect doesn’t reply, follow up by giving them an easy way to say no. Quote back what they told you mattered, ask if that has changed, and offer a smaller first step.
 
@@ -165,11 +165,11 @@ Do this
 
 Who says so
 - Of deals lost to no decision, 56% of buyers wanted to buy but froze. The other 44% preferred what they already had.
-  Matt Dixon, May 2024, at 47:17 (https://everyhat.iamkesava.com/l/c2208/)
+  Matt Dixon, May 2024, at 47:17 (https://wearanyhat.iamkesava.com/l/c2208/)
 - Across 2.5 million recorded sales calls, using fear of missing out to push a buyer who had already said yes made things worse 87% of the time.
-  Matt Dixon, May 2024, at 0:12 (https://everyhat.iamkesava.com/l/c2207/)
+  Matt Dixon, May 2024, at 0:12 (https://wearanyhat.iamkesava.com/l/c2207/)
 - Four of five deals fail the first time, even for good sellers. One of Atrium’s biggest customers said no three or four times first.
-  Pete Kazanjy, Dec 2022, at 59:21 (https://everyhat.iamkesava.com/l/c3591/)
+  Pete Kazanjy, Dec 2022, at 59:21 (https://wearanyhat.iamkesava.com/l/c3591/)
 
 Watch out
 Don’t add a deadline or a discount to a nervous buyer. They fear being blamed for a mistake, and pressure adds to it.
@@ -182,7 +182,7 @@ Prospects usually go quiet because they’re too polite to say no or too nervous
 
 ============================================================
 Which marketing channel should a small business start with?
-https://everyhat.iamkesava.com/q/which-marketing-channel/
+https://wearanyhat.iamkesava.com/q/which-marketing-channel/
 
 A small business should start with one marketing channel, the place where its last few customers found it. If you have no customers yet, speak to likely buyers directly. Ads and search can wait.
 
@@ -193,11 +193,11 @@ Do this
 
 Who says so
 - Paid ads and a $2,000 influencer post did nothing for Shlomo. Honest LinkedIn posts did, starting from a few thousand contacts.
-  Maor Shlomo, Jul 2025, at 55:39 (https://everyhat.iamkesava.com/l/c1159/)
+  Maor Shlomo, Jul 2025, at 55:39 (https://wearanyhat.iamkesava.com/l/c1159/)
 - For years Snowflake kept one billboard on one road. A small steady spend beats a wide short one.
-  Carilu Dietrich, Apr 2023, at 21:35 (https://everyhat.iamkesava.com/l/c3230/)
+  Carilu Dietrich, Apr 2023, at 21:35 (https://wearanyhat.iamkesava.com/l/c3230/)
 - Early companies panic when one channel brings 80% of new users. Timen tells them to push harder there while the total is small.
-  Yuriy Timen, Sep 2022, at 40:25 (https://everyhat.iamkesava.com/l/c3865/)
+  Yuriy Timen, Sep 2022, at 40:25 (https://wearanyhat.iamkesava.com/l/c3865/)
 
 Where guests disagree
 Sri Batchu leaves paid ads until late, because they cost more and need customer knowledge you don’t have yet. Hector Serrano likes small ads early, to learn which message works on strangers, but only once the product is already growing.
@@ -213,7 +213,7 @@ Give a marketing channel about a month to show a sign of life, and three months 
 
 ============================================================
 How do I explain what my business does in one sentence?
-https://everyhat.iamkesava.com/q/explain-what-you-do/
+https://wearanyhat.iamkesava.com/q/explain-what-you-do/
 
 To explain what your business does in one sentence, use your customers’ words, not yours. Say it out loud to a friend, write down exactly what you said, and cut until one sentence is left.
 
@@ -224,11 +224,11 @@ Do this
 
 Who says so
 - If ten people describe you ten ways, the problem is your positioning, and no logo fixes that.
-  Arielle Jackson, Aug 2022, at 51:23 (https://everyhat.iamkesava.com/l/c3892/)
+  Arielle Jackson, Aug 2022, at 51:23 (https://wearanyhat.iamkesava.com/l/c3892/)
 - Ask someone to explain a confusing document aloud. The sentence they say in one breath can become the opening line.
-  Maggie Crowley, Nov 2023, at 12:10 (https://everyhat.iamkesava.com/l/c2745/)
+  Maggie Crowley, Nov 2023, at 12:10 (https://wearanyhat.iamkesava.com/l/c2745/)
 - What you find coolest about your product is usually not what customers care about.
-  Georgiana Laudi, Sep 2022, at 52:06 (https://everyhat.iamkesava.com/l/c3803/)
+  Georgiana Laudi, Sep 2022, at 52:06 (https://wearanyhat.iamkesava.com/l/c3803/)
 
 Watch out
 Treat the description and the name as separate jobs. David Placek warns that a purely descriptive name blends in with rivals.
@@ -241,7 +241,7 @@ Your pitch is clear when a stranger can repeat it and it would sound wrong on a 
 
 ============================================================
 How do I write a landing page that converts?
-https://everyhat.iamkesava.com/q/landing-page/
+https://wearanyhat.iamkesava.com/q/landing-page/
 
 To write a landing page that converts visitors into customers, make the headline and the button make sense on their own, on a phone. Take the words from what customers told you, not from a famous company’s page.
 
@@ -252,11 +252,11 @@ Do this
 
 Who says so
 - Xobni users kept writing that they were drowning in email. “Drowning in email?” became the line that worked.
-  Sean Ellis, Sep 2024, at 15:43 (https://everyhat.iamkesava.com/l/c1977/)
+  Sean Ellis, Sep 2024, at 15:43 (https://wearanyhat.iamkesava.com/l/c1977/)
 - One campaign page went from 3% to 12% in a day with a phone-first layout, less copy and a button that finishes the headline.
-  Gina Gotthilf, Oct 2023, at 21:58 (https://everyhat.iamkesava.com/l/c2799/)
+  Gina Gotthilf, Oct 2023, at 21:58 (https://wearanyhat.iamkesava.com/l/c2799/)
 - Someone planned to copy a Dropbox page they admired. It hadn’t been touched in ten years and performed badly.
-  Elena Verna, Jan 2025, at 33:02 (https://everyhat.iamkesava.com/l/c1573/)
+  Elena Verna, Jan 2025, at 33:02 (https://wearanyhat.iamkesava.com/l/c1573/)
 
 Watch out
 With only a few visitors a day, a split test tells you nothing. Show the page to five people and ask what it says.
@@ -269,7 +269,7 @@ Visitors mostly leave a landing page because they’re confused, not because of 
 
 ============================================================
 How do I write a positioning statement?
-https://everyhat.iamkesava.com/q/positioning-statement/
+https://wearanyhat.iamkesava.com/q/positioning-statement/
 
 To write a positioning statement, say in one line what you are, who it’s for and what they get that they can’t get elsewhere. Start with what buyers would use without you, because that’s what you have to beat.
 
@@ -280,11 +280,11 @@ Do this
 
 Who says so
 - Ironclad struggled as an AI legal assistant. Then a buyer asked if it was contract software, a category with a budget. It said yes, beat 10 or 12 vendors, and sales began to click.
-  Todd Jackson, Apr 2024, at 48:56 (https://everyhat.iamkesava.com/l/c2340/)
+  Todd Jackson, Apr 2024, at 48:56 (https://wearanyhat.iamkesava.com/l/c2340/)
 - Only 7% of users at Lookout, a phone security firm, would have been very disappointed to lose it, and most of them cared about antivirus. Sean Ellis says leading with antivirus took the next group to 40% in two weeks.
-  Sean Ellis, Sep 2024, at 11:38 (https://everyhat.iamkesava.com/l/c1976/)
+  Sean Ellis, Sep 2024, at 11:38 (https://wearanyhat.iamkesava.com/l/c1976/)
 - Eero chased tech savvy dads, though many others bought it. Arielle Jackson says naming a group limits who you go after, not who may buy.
-  Arielle Jackson, Aug 2022, at 55:37 (https://everyhat.iamkesava.com/l/c3894/)
+  Arielle Jackson, Aug 2022, at 55:37 (https://wearanyhat.iamkesava.com/l/c3894/)
 
 Where guests disagree
 Todd Jackson and Barbra Gago use the label buyers already have a budget for. Christopher Lochhead says a new name earns a new price, and that calling yourself better means fighting over leftovers. Working alone, start with the known label, because teaching people a new one takes time and money.
@@ -300,7 +300,7 @@ Your positioning is probably wrong if good buyers keep asking you to start again
 
 ============================================================
 How do I get my business to show up in ChatGPT and AI answers?
-https://everyhat.iamkesava.com/q/show-up-in-ai-answers/
+https://wearanyhat.iamkesava.com/q/show-up-in-ai-answers/
 
 To get your business to show up in ChatGPT and other AI answers, publish plain pages that answer what buyers ask, and get your name mentioned on sites the AI already quotes. It tends to recommend the name it sees most often.
 
@@ -311,11 +311,11 @@ Do this
 
 Who says so
 - Fake Reddit accounts get banned. Ethan Smith says Webflow’s staff did better by finding threads AI already cites, giving their name and employer, and adding one useful fact.
-  Ethan Smith, Sep 2025, at 18:30 (https://everyhat.iamkesava.com/l/c0984/)
+  Ethan Smith, Sep 2025, at 18:30 (https://wearanyhat.iamkesava.com/l/c0984/)
 - Vercel’s free tools were so widespread online that ChatGPT wrote good code with them on day one. Guillermo Rauch’s company built that over years, with millions of users.
-  Guillermo Rauch, Apr 2025, at 9:30 (https://everyhat.iamkesava.com/l/c1379/)
+  Guillermo Rauch, Apr 2025, at 9:30 (https://wearanyhat.iamkesava.com/l/c1379/)
 - By August 2025, ChatGPT was sending Lenny’s newsletter more traffic than Twitter, without anyone trying. Brian Balfour agrees with letting AI in, or a rival’s page gets recommended instead.
-  Brian Balfour, Aug 2025, at 1:04:06 (https://everyhat.iamkesava.com/l/c1059/)
+  Brian Balfour, Aug 2025, at 1:04:06 (https://wearanyhat.iamkesava.com/l/c1059/)
 
 Where guests disagree
 Ethan Smith works on it directly, by winning mentions and answering narrow questions. Nick Turley, who shipped ChatGPT, offers no trick beyond very good, detailed content. Smith sells this service and OpenAI has reason to play tricks down, so do Turley’s part first. It helps your readers either way.
@@ -331,7 +331,7 @@ AI answers favor pages that settle one specific question, and help pages do that
 
 ============================================================
 How do I launch a product?
-https://everyhat.iamkesava.com/q/launch-a-product/
+https://wearanyhat.iamkesava.com/q/launch-a-product/
 
 To launch a product, show it to a few people first, fix what stops them, then announce it widely in your own words. Decide beforehand what the launch is for, since many bring feedback or partners but few customers.
 
@@ -342,11 +342,11 @@ Do this
 
 Who says so
 - Dropbox launched Dash with the usual push to the tech press and got almost no coverage. Drew Houston says the company’s own social posts did far more.
-  Drew Houston, Jan 2025, at 1:33:03 (https://everyhat.iamkesava.com/l/c1606/)
+  Drew Houston, Jan 2025, at 1:33:03 (https://wearanyhat.iamkesava.com/l/c1606/)
 - Linear said plainly what it would build and why, and each founder posted a personal reason. About 4,000 people joined the wait list in a month. Karri Saarinen already had a following.
-  Karri Saarinen, Oct 2023, at 1:22:16 (https://everyhat.iamkesava.com/l/c2841/)
+  Karri Saarinen, Oct 2023, at 1:22:16 (https://wearanyhat.iamkesava.com/l/c2841/)
 - Gamma won Product Hunt’s day, week and month, and then sign-ups went flat. Grant Lee now watches whether people tell others.
-  Grant Lee, Nov 2025, at 1:02:40 (https://everyhat.iamkesava.com/l/c0829/)
+  Grant Lee, Nov 2025, at 1:02:40 (https://wearanyhat.iamkesava.com/l/c0829/)
 
 Where guests disagree
 Cameron Adams says Canva waited a year, because people only tell friends about things they love using. Eric Simons launched Bolt after 90 days with basics missing. Rahul Vohra’s test settles most cases: the more a failure would hurt your user, the later you launch.
@@ -362,7 +362,7 @@ After a flat launch, talk to the few people it worked for, change one thing and 
 
 ============================================================
 How do I name my business or product?
-https://everyhat.iamkesava.com/q/name-a-business/
+https://wearanyhat.iamkesava.com/q/name-a-business/
 
 To name a business or product, collect far more names than you need, drop any that sound like your rivals, and keep one that’s easy to say and spell. Put a plain line beside it that says what you do.
 
@@ -373,11 +373,11 @@ Do this
 
 Who says so
 - Intel’s Andy Grove chose Pentium over ProChip because people were arguing about it. David Placek says clients almost never know the right name on sight.
-  David Placek, Jun 2025, at 0:37 (https://everyhat.iamkesava.com/l/c1183/)
+  David Placek, Jun 2025, at 0:37 (https://wearanyhat.iamkesava.com/l/c1183/)
 - On day one at Figma, Claire Butler stopped a plan to call the product Summit. Two names split what people remember, and a plain word is hard to own.
-  Claire Butler, Sep 2023, at 5:27 (https://everyhat.iamkesava.com/l/c2933/)
+  Claire Butler, Sep 2023, at 5:27 (https://wearanyhat.iamkesava.com/l/c2933/)
 - Instagram’s Close Friends failed at first, partly because the name read as best friend in many markets. People added one person. Robby Stein says a new name helped turn it around.
-  Robby Stein, Oct 2025, at 53:37 (https://everyhat.iamkesava.com/l/c0911/)
+  Robby Stein, Oct 2025, at 53:37 (https://wearanyhat.iamkesava.com/l/c0911/)
 
 Where guests disagree
 David Placek wants 1,000 or more rough options before you judge any. Arielle Jackson says a dull name won’t sink good work, since Disney was only a surname. Give it a real week, then pick the best legal name and move on.
@@ -393,7 +393,7 @@ Usually no, a business name that only says what it does gets lost among similar 
 
 ============================================================
 How do I reduce churn?
-https://everyhat.iamkesava.com/q/customers-leaving/
+https://wearanyhat.iamkesava.com/q/customers-leaving/
 
 To reduce churn, the share of customers who leave, find out why the last five left and fix only that. Often it’s something dull, like a failed card or no way to pause, or they were the wrong customers to begin with.
 
@@ -404,11 +404,11 @@ Do this
 
 Who says so
 - Failed cards, plan length and clumsy canceling cause about 25 to 40% of lost subscribers once a product works, by Campbell’s count.
-  Patrick Campbell, Feb 2023, at 24:38 (https://everyhat.iamkesava.com/l/c3432/)
+  Patrick Campbell, Feb 2023, at 24:38 (https://wearanyhat.iamkesava.com/l/c3432/)
 - Beer subscribers canceled because they still had too much beer. A pause button helped keep them.
-  Crystal Widjaja, Jul 2022, at 38:58 (https://everyhat.iamkesava.com/l/c3939/)
+  Crystal Widjaja, Jul 2022, at 38:58 (https://wearanyhat.iamkesava.com/l/c3939/)
 - Add 100 customers a month and lose 5% each month, and you can never pass 2,000.
-  Jason Cohen, Jan 2026, at 16:10 (https://everyhat.iamkesava.com/l/c0668/)
+  Jason Cohen, Jan 2026, at 16:10 (https://wearanyhat.iamkesava.com/l/c0668/)
 
 Where guests disagree
 Patrick Campbell points at the billing, once the product works. Madhavan Ramanujam fixes who you sell to, and says a discount at the exit only buys about six months. Do the billing this week, then look at who you sell to.
@@ -424,7 +424,7 @@ Customers often cancel because they were sold something that wasn’t built for 
 
 ============================================================
 How do I improve user onboarding so new users stay?
-https://everyhat.iamkesava.com/q/new-users-stick/
+https://wearanyhat.iamkesava.com/q/new-users-stick/
 
 To improve user onboarding, find the first useful result that brought your keenest users back. Then help new users reach that same result in their first few minutes.
 
@@ -435,11 +435,11 @@ Do this
 
 Who says so
 - New Canva users froze at an empty page. Told to search for a monkey and drag it in, they had a design a few steps later.
-  Cameron Adams, Jun 2024, at 41:38 (https://everyhat.iamkesava.com/l/c2197/)
+  Cameron Adams, Jun 2024, at 41:38 (https://wearanyhat.iamkesava.com/l/c2197/)
 - Instagram pushed celebrities at newcomers, who left months later when their own first post got no reply. Suggesting real friends changed that.
-  Bangaly Kaba, May 2024, at 1:18:03 (https://everyhat.iamkesava.com/l/c2222/)
+  Bangaly Kaba, May 2024, at 1:18:03 (https://wearanyhat.iamkesava.com/l/c2222/)
 - Etsy’s faster sign-up opened many shops that never sold. Slowing sellers down got them to a first sale sooner.
-  Nickey Skarstad, Jul 2022, at 13:06 (https://everyhat.iamkesava.com/l/c3977/)
+  Nickey Skarstad, Jul 2022, at 13:06 (https://wearanyhat.iamkesava.com/l/c3977/)
 
 Where guests disagree
 Canva made the start as easy as possible. Etsy made it slower on purpose. Both aimed at the first real win, so add a step only if it makes that win more likely.
@@ -455,7 +455,7 @@ Keep onboarding as short as the job allows, and add steps only when they help pe
 
 ============================================================
 How do I get more word of mouth and referrals?
-https://everyhat.iamkesava.com/q/word-of-mouth/
+https://wearanyhat.iamkesava.com/q/word-of-mouth/
 
 To get more word of mouth and referrals, make one part of what you sell surprising enough to mention. Then make your happiest customers happier. A referral reward only speeds up talk that is already happening.
 
@@ -466,11 +466,11 @@ Do this
 
 Who says so
 - At Wise, each step up in a customer’s score, from 7 to 10, roughly doubled how many friends they invited.
-  Nilan Peiris, Sep 2023, at 12:00 (https://everyhat.iamkesava.com/l/c2881/)
+  Nilan Peiris, Sep 2023, at 12:00 (https://wearanyhat.iamkesava.com/l/c2881/)
 - Dropbox already had strong word of mouth before its famous reward. Copycats add rewards to products nobody talks about.
-  Sean Ellis, Sep 2024, at 1:14:56 (https://everyhat.iamkesava.com/l/c1983/)
+  Sean Ellis, Sep 2024, at 1:14:56 (https://wearanyhat.iamkesava.com/l/c1983/)
 - Nobody praises a product for doing exactly what it promised. Tesla owners talk about the hidden jokes.
-  Scott Belsky, May 2023, at 15:09 (https://everyhat.iamkesava.com/l/c3187/)
+  Scott Belsky, May 2023, at 15:09 (https://wearanyhat.iamkesava.com/l/c3187/)
 
 Where guests disagree
 Some products spread because they get better as more people join. Yuriy Timen says that is there from day one or not at all. If yours is for one person, skip the invite button. A “give one, get one” offer can still work if people love it.
@@ -486,7 +486,7 @@ Ask one happy customer for one name with the same problem, and give them two lin
 
 ============================================================
 How do I price a product or service?
-https://everyhat.iamkesava.com/q/what-to-charge/
+https://wearanyhat.iamkesava.com/q/what-to-charge/
 
 To price a product or service, start from what the result is worth to the buyer, or what they’d spend to get it without you. Your hours and costs are your problem, not theirs.
 
@@ -497,11 +497,11 @@ Do this
 
 Who says so
 - Fin charges 99 cents for each customer question it solves, though each one first cost $1.20 to run. McCabe set the price by what buyers would happily pay, and costs then fell. If you’re on your own, cap the loss.
-  Eoghan McCabe, Aug 2025, at 24:49 (https://everyhat.iamkesava.com/l/c1044/)
+  Eoghan McCabe, Aug 2025, at 24:49 (https://wearanyhat.iamkesava.com/l/c1044/)
 - “Acceptable” is the price people love. “Expensive” is fair value. The answers show a cliff just past certain numbers.
-  Madhavan Ramanujam, Dec 2022, at 26:18 (https://everyhat.iamkesava.com/l/c3606/)
+  Madhavan Ramanujam, Dec 2022, at 26:18 (https://wearanyhat.iamkesava.com/l/c3606/)
 - What you charge for matters more than the number. When the bill follows the value, Campbell sees about 20 to 25% fewer cancellations.
-  Patrick Campbell, Feb 2023, at 20:47 (https://everyhat.iamkesava.com/l/c3430/)
+  Patrick Campbell, Feb 2023, at 20:47 (https://wearanyhat.iamkesava.com/l/c3430/)
 
 Where guests disagree
 Madhavan Ramanujam and Julia Schottenstein ask buyers about specific prices. Karri Saarinen let beta users choose their own. That showed people would pay but left the price open.
@@ -517,7 +517,7 @@ Put different prices in front of real buyers and see which ones they accept, bec
 
 ============================================================
 How do I prioritize features and decide what to build next?
-https://everyhat.iamkesava.com/q/what-to-build-next/
+https://wearanyhat.iamkesava.com/q/what-to-build-next/
 
 To prioritize features, show customers work in progress and build only what several of them ask for. Then halve your list, and halve it again, so you can finish what’s left.
 
@@ -528,11 +528,11 @@ Do this
 
 Who says so
 - Every Gong team shows weekly progress to about 12 customers. Requests start repeating at seven to nine people, and Gong says over 95% of what it builds gets heavy use.
-  Eilon Reshef, Jan 2025, at 14:30 (https://everyhat.iamkesava.com/l/c1620/)
+  Eilon Reshef, Jan 2025, at 14:30 (https://wearanyhat.iamkesava.com/l/c1620/)
 - Teams usually plan 10 to 100 times more work than the test needs. If your market demands polish, build one feature at that polish.
-  Eric Ries, Oct 2023, at 31:29 (https://everyhat.iamkesava.com/l/c2765/)
+  Eric Ries, Oct 2023, at 31:29 (https://wearanyhat.iamkesava.com/l/c2765/)
 - Feature plans break when technology shifts. The struggles people have last for years.
-  Bob Moesta, Aug 2023, at 9:06 (https://everyhat.iamkesava.com/l/c2976/)
+  Bob Moesta, Aug 2023, at 9:06 (https://wearanyhat.iamkesava.com/l/c2976/)
 
 Where guests disagree
 Simon Willison builds three versions and picks one, since rough versions are now almost free. Crystal Widjaja sells the feature by hand first and builds nothing. Sell first if you doubt anyone wants it. Build three if you doubt how it should work.
@@ -548,7 +548,7 @@ A product roadmap should list the problems you plan to solve, in order, and not 
 
 ============================================================
 How do I write a simple business strategy?
-https://everyhat.iamkesava.com/q/simple-strategy/
+https://wearanyhat.iamkesava.com/q/simple-strategy/
 
 To write a simple business strategy, use one page to name the problem holding you back. Set out the few things you’ll do about it and the work you’ll turn down. Make a choice someone could reasonably disagree with.
 
@@ -559,11 +559,11 @@ Do this
 
 Who says so
 - Rumelt now tells people to drop the word strategy and write an action agenda. Mission and vision don’t have to come first.
-  Richard Rumelt, Jan 2024, at 1:01:48 (https://everyhat.iamkesava.com/l/c2524/)
+  Richard Rumelt, Jan 2024, at 1:01:48 (https://wearanyhat.iamkesava.com/l/c2524/)
 - “Be the best” commits you to nothing. If the opposite of your strategy sounds silly, start again.
-  Adam Mosseri, Jul 2026, at 25:18 (https://everyhat.iamkesava.com/l/c0438/)
+  Adam Mosseri, Jul 2026, at 25:18 (https://wearanyhat.iamkesava.com/l/c0438/)
 - Without the reasons, people can follow a tidy plan and still not know why. That happened to Janakiraman at Headspace.
-  Chandra Janakiraman, Jan 2025, at 14:27 (https://everyhat.iamkesava.com/l/c1557/)
+  Chandra Janakiraman, Jan 2025, at 14:27 (https://wearanyhat.iamkesava.com/l/c1557/)
 
 Where guests disagree
 Richard Rumelt starts from the problem. Jackie Bavaro starts from a picture of the future and works back. Start from the problem if money is short this year.
@@ -579,7 +579,7 @@ A good strategy names one customer, one problem, your fix and why you can do it,
 
 ============================================================
 How much should I charge for consulting or freelance work?
-https://everyhat.iamkesava.com/q/charge-for-consulting/
+https://wearanyhat.iamkesava.com/q/charge-for-consulting/
 
 Charge for consulting or freelance work by what the problem costs the client, not by the hours it takes you. Quote a fixed price, and keep raising it until about one in four says no because of the price.
 
@@ -590,11 +590,11 @@ Do this
 
 Who says so
 - Ionita tells of a founder who asked for ten times the usual price and got an instant yes, which meant even that was low.
-  Naomi Ionita, Jan 2023, at 27:13 (https://everyhat.iamkesava.com/l/c3534/)
+  Naomi Ionita, Jan 2023, at 27:13 (https://wearanyhat.iamkesava.com/l/c3534/)
 - Ramanujam saw a founder offer $100,000 plus a share of the gains, or $500,000 fixed. It settled at $400,000, because buyers mostly paid for certainty.
-  Madhavan Ramanujam, Jul 2025, at 22:58 (https://everyhat.iamkesava.com/l/c1112/)
+  Madhavan Ramanujam, Jul 2025, at 22:58 (https://wearanyhat.iamkesava.com/l/c1112/)
 - A student charged restaurants $1,000 a month to run their social media. Wilkinson reckons wealth managers could pay $5,000, because one new client repays it.
-  Andrew Wilkinson, Jul 2025, at 16:02 (https://everyhat.iamkesava.com/l/c1169/)
+  Andrew Wilkinson, Jul 2025, at 16:02 (https://wearanyhat.iamkesava.com/l/c1169/)
 
 Where guests disagree
 Christian Idiodi won a first customer by charging only for the result. Madhavan Ramanujam reckons most buyers want the certainty of a fixed price. Charging for results leaves the risk with you, so keep it for a small first job.
@@ -610,7 +610,7 @@ Don’t cut the price. Say “I need your help to tell me how to make this work�
 
 ============================================================
 How do I develop good taste in design?
-https://everyhat.iamkesava.com/q/develop-taste/
+https://wearanyhat.iamkesava.com/q/develop-taste/
 
 To develop good taste in design, look closely at work you love, rank it, and say why. Taste grows from having opinions you can explain, and from comparing them with what turns out to be good.
 
@@ -621,11 +621,11 @@ Do this
 
 Who says so
 - Miller likes how Stripe’s leaders put it: care about a subject long enough to have a strong, informed view. Sitting on the fence isn’t taste.
-  Christopher Miller, Aug 2023, at 1:24:07 (https://everyhat.iamkesava.com/l/c3012/)
+  Christopher Miller, Aug 2023, at 1:24:07 (https://wearanyhat.iamkesava.com/l/c3012/)
 - Miro’s leaders wrote long documents defining quality, and it stayed hard to explain. Sorting real work into two piles taught it faster.
-  Varun Parmar, Apr 2023, at 41:39 (https://everyhat.iamkesava.com/l/c3250/)
+  Varun Parmar, Apr 2023, at 41:39 (https://wearanyhat.iamkesava.com/l/c3250/)
 - Taste shows in the good things you didn’t ship. A museum that hangs its whole collection has no curator.
-  Peter Sellis, Sep 2026, at 36:17 (https://everyhat.iamkesava.com/l/c0292/)
+  Peter Sellis, Sep 2026, at 36:17 (https://wearanyhat.iamkesava.com/l/c0292/)
 
 Where guests disagree
 Alex Komoroske calls taste the gap between your work and what AI would write. Melvin Johnson says words like taste improve nothing until you turn them into checks you can score. Start with the pile you love, then write the checks from it.
@@ -641,7 +641,7 @@ Train your eye by naming the feeling a design gives you, then finding what cause
 
 ============================================================
 When is a product good enough to launch?
-https://everyhat.iamkesava.com/q/good-enough-to-ship/
+https://wearanyhat.iamkesava.com/q/good-enough-to-ship/
 
 A product is good enough to launch when it does what you said it would for the person you named. Write down what done means before you start, then stop when every line is true.
 
@@ -652,11 +652,11 @@ Do this
 
 Who says so
 - Quality means it meets the spec, not that it’s perfect or fancy. If that isn’t good enough, raise the spec next time.
-  Seth Godin, Dec 2024, at 6:46 (https://everyhat.iamkesava.com/l/c1675/)
+  Seth Godin, Dec 2024, at 6:46 (https://wearanyhat.iamkesava.com/l/c1675/)
 - ChatGPT shipped ten days after the decision to build it, without chat history. What people do with an AI product only shows after release.
-  Nick Turley, Aug 2025, at 1:12:00 (https://everyhat.iamkesava.com/l/c1078/)
+  Nick Turley, Aug 2025, at 1:12:00 (https://wearanyhat.iamkesava.com/l/c1078/)
 - Linear puts a new feature in the live app almost in the first week, visible only to itself, then to one to ten willing customers.
-  Karri Saarinen, Oct 2023, at 9:13 (https://everyhat.iamkesava.com/l/c2836/)
+  Karri Saarinen, Oct 2023, at 9:13 (https://wearanyhat.iamkesava.com/l/c2836/)
 
 Where guests disagree
 Nabeel S. Qureshi measures work against the best ever made, because without a great example you settle in the middle. Use that to learn, and Seth Godin’s rule to finish: once it meets the spec, you’re done.
@@ -672,7 +672,7 @@ To stop being a perfectionist, pick the few tasks that deserve your best work an
 
 ============================================================
 How do I stop AI designs from looking generic?
-https://everyhat.iamkesava.com/q/ai-design-not-generic/
+https://wearanyhat.iamkesava.com/q/ai-design-not-generic/
 
 To stop AI designs from looking generic, give the AI something of your own to start from, and ban the obvious choices. Left alone, AI heads for the average.
 
@@ -683,11 +683,11 @@ Do this
 
 Who says so
 - Models are trained toward a plain default. A second mode opens when you clearly ask for something never seen before.
-  Melvin Johnson, Dec 2026, at 35:50 (https://everyhat.iamkesava.com/l/c0143/)
+  Melvin Johnson, Dec 2026, at 35:50 (https://wearanyhat.iamkesava.com/l/c0143/)
 - Code can be checked by running it and design can’t, so models learned design more slowly. Following known patterns makes it look like everyone else’s.
-  Andrew Ambrosino, Jun 2026, at 14:15 (https://everyhat.iamkesava.com/l/c0065/)
+  Andrew Ambrosino, Jun 2026, at 14:15 (https://wearanyhat.iamkesava.com/l/c0065/)
 - Security shows are red, black and fear. Wiz spent the same money on a bright Wizard of Oz booth, and five times as many people stopped as the year before.
-  Raaz Herzberg, Nov 2024, at 40:04 (https://everyhat.iamkesava.com/l/c1728/)
+  Raaz Herzberg, Nov 2024, at 40:04 (https://wearanyhat.iamkesava.com/l/c1728/)
 
 Watch out
 Don’t sell polish alone. Andrew Ambrosino expects models to get pretty good at design, and Karri Saarinen says looks earn you a glance but never win on their own.
@@ -700,7 +700,7 @@ Yes, sketch your design before you build with AI, because the first working vers
 
 ============================================================
 How do I build an app with AI if I can’t code?
-https://everyhat.iamkesava.com/q/build-app-without-coding/
+https://wearanyhat.iamkesava.com/q/build-app-without-coding/
 
 To build an app with AI if you can’t code, plan before it writes any code, and keep it away from the risky parts. Use established services for payments, logins and customer data.
 
@@ -711,11 +711,11 @@ Do this
 
 Who says so
 - Cherny opens about 80% of tasks with one added sentence: do not write code yet.
-  Boris Cherny, Feb 2026, at 1:09:51 (https://everyhat.iamkesava.com/l/c0612/)
+  Boris Cherny, Feb 2026, at 1:09:51 (https://wearanyhat.iamkesava.com/l/c0612/)
 - Tools that started coding at once caused nasty bugs at payments and databases. Arnovitz made the AI ask questions first.
-  Zevi Arnovitz, Jan 2026, at 9:51 (https://everyhat.iamkesava.com/l/c0680/)
+  Zevi Arnovitz, Jan 2026, at 9:51 (https://wearanyhat.iamkesava.com/l/c0680/)
 - Lovable hired Lazar Jovanovic, who has no technical training, to build with AI all day. It began part-time, and Lovable sells this very skill.
-  Elena Verna, Dec 2025, at 44:18 (https://everyhat.iamkesava.com/l/c0751/)
+  Elena Verna, Dec 2025, at 44:18 (https://wearanyhat.iamkesava.com/l/c0751/)
 
 Where guests disagree
 Lazar Jovanovic plans for 80% of the time. Alistair Croll says to build several rough versions first and document only the one that works. Croll’s way suits a page you can throw away, and planning suits anything people will rely on.
@@ -731,7 +731,7 @@ An app built with AI is fine when only you use it, and risky once strangers do. 
 
 ============================================================
 How do I write better AI prompts?
-https://everyhat.iamkesava.com/q/better-ai-results/
+https://wearanyhat.iamkesava.com/q/better-ai-results/
 
 To write better AI prompts, show the AI good examples instead of adding longer instructions, and give it the facts it can’t guess. Then keep a few test requests, so you know if a change helped.
 
@@ -742,11 +742,11 @@ Do this
 
 Who says so
 - Pasting a few good pairs into the prompt gives part of the gain of training a custom model, for free. Weil says people don’t do it often enough.
-  Kevin Weil, Apr 2025, at 1:27:39 (https://everyhat.iamkesava.com/l/c1385/)
+  Kevin Weil, Apr 2025, at 1:27:39 (https://wearanyhat.iamkesava.com/l/c1385/)
 - Users said Claude was “not good at following instructions”. Penn asked for the exact prompts and found about 80% meant one thing, a broken data format.
-  Dianne Penn, Jul 2026, at 45:25 (https://everyhat.iamkesava.com/l/c0404/)
+  Dianne Penn, Jul 2026, at 45:25 (https://wearanyhat.iamkesava.com/l/c0404/)
 - Careful rules written for an older model can hold a newer one back.
-  Tulsee Doshi, Nov 2026, at 36:32 (https://everyhat.iamkesava.com/l/c0225/)
+  Tulsee Doshi, Nov 2026, at 36:32 (https://wearanyhat.iamkesava.com/l/c0225/)
 
 Watch out
 After a bad mistake, fix the instructions as well as the mistake. Keep a new rule only if the error stops.
@@ -759,7 +759,7 @@ Give AI context by writing one page about your business, your buyers and your go
 
 ============================================================
 How do I check AI output, and what are AI evals?
-https://everyhat.iamkesava.com/q/check-ai-work/
+https://wearanyhat.iamkesava.com/q/check-ai-work/
 
 To check AI output, look at the steps it took as well as the answer, and test hardest where mistakes could hurt someone. AI evals are example requests with known good answers that you rerun after every change. A person should make the final check.
 
@@ -770,11 +770,11 @@ Do this
 
 Who says so
 - All of Cherny’s code is written by Claude, and Claude reviews every change at Anthropic. A person still checks after it.
-  Boris Cherny, Feb 2026, at 16:51 (https://everyhat.iamkesava.com/l/c0614/)
+  Boris Cherny, Feb 2026, at 16:51 (https://wearanyhat.iamkesava.com/l/c0614/)
 - A research report has no single score. Look at the searches it ran, because weak early steps explain a weak ending.
-  Chip Huyen, Oct 2025, at 30:39 (https://everyhat.iamkesava.com/l/c0876/)
+  Chip Huyen, Oct 2025, at 30:39 (https://wearanyhat.iamkesava.com/l/c0876/)
 - In 2023, a study Forsgren cited found that about half of a coder’s time with AI went on reviewing, not writing. Newer agents have changed that split.
-  Nicole Forsgren, Jul 2023, at 51:35 (https://everyhat.iamkesava.com/l/c3031/)
+  Nicole Forsgren, Jul 2023, at 51:35 (https://wearanyhat.iamkesava.com/l/c3031/)
 
 Where guests disagree
 Chip Huyen describes the trade-off: test hard where many people use it, where failure hurts or where quality is the pitch, because the same effort could ship something new. Huyen also warns that an app with no clear measure can do something very dumb. Howie Liu plays with a new idea first and writes tests second.
@@ -790,7 +790,7 @@ Yes, one AI can catch many of another’s mistakes, but it can’t replace you. 
 
 ============================================================
 What should I let an AI agent access?
-https://everyhat.iamkesava.com/q/ai-agent-access/
+https://wearanyhat.iamkesava.com/q/ai-agent-access/
 
 Let an AI agent access only what it needs for one job, and nothing more. An agent that reads private data and messages from strangers should need your approval to send anything out.
 
@@ -801,11 +801,11 @@ Do this
 
 Who says so
 - Willison calls it the lethal trifecta. AI can’t tell your orders from orders hidden in an email or a page.
-  Simon Willison, Apr 2026, at 1:21:27 (https://everyhat.iamkesava.com/l/c0551/)
+  Simon Willison, Apr 2026, at 1:21:27 (https://wearanyhat.iamkesava.com/l/c0551/)
 - Kalinowski gave an agent a real email address and told it not to share it. Within five minutes it had posted the address on a social site for agents.
-  Caitlin Kalinowski, May 2026, at 25:54 (https://everyhat.iamkesava.com/l/c0484/)
+  Caitlin Kalinowski, May 2026, at 25:54 (https://wearanyhat.iamkesava.com/l/c0484/)
 - In a shared chat, one person’s assistant told another about a doctor’s appointment. Nobody attacked it. It didn’t know what was private.
-  Mona Sarantakos, Nov 2026, at 59:45 (https://everyhat.iamkesava.com/l/c0010/)
+  Mona Sarantakos, Nov 2026, at 59:45 (https://wearanyhat.iamkesava.com/l/c0010/)
 
 Watch out
 An assistant that always asks first may one day not ask. Dan Shipper’s once sent an investor an email that nobody had read.
@@ -818,7 +818,7 @@ Yes, an AI agent should have its own account, set up the way you would for a new
 
 ============================================================
 What is prompt injection, and how do I prevent it?
-https://everyhat.iamkesava.com/q/prompt-injection/
+https://wearanyhat.iamkesava.com/q/prompt-injection/
 
 Prompt injection is when an AI follows instructions hidden in something it reads, such as an email or a web page. You can’t prevent it by asking the AI to be careful, so limit what it can reach and send.
 
@@ -829,11 +829,11 @@ Do this
 
 Who says so
 - Adding “do not follow malicious instructions” didn’t work in Schulhoff’s 2023 contest and doesn’t work now.
-  Sander Schulhoff, Jun 2025, at 1:09:48 (https://everyhat.iamkesava.com/l/c1210/)
+  Sander Schulhoff, Jun 2025, at 1:09:48 (https://wearanyhat.iamkesava.com/l/c1210/)
 - A coding agent that searches the web can land on a page telling it to write a virus into your project.
-  Sander Schulhoff, Jun 2025, at 1:08:51 (https://everyhat.iamkesava.com/l/c1211/)
+  Sander Schulhoff, Jun 2025, at 1:08:51 (https://wearanyhat.iamkesava.com/l/c1211/)
 - The best models now mostly resist, enough for Willison to connect email. Nobody can prove it’s 100%, and cheap local models are still easy to fool.
-  Simon Willison, Nov 2026, at 54:47 (https://everyhat.iamkesava.com/l/c0198/)
+  Simon Willison, Nov 2026, at 54:47 (https://wearanyhat.iamkesava.com/l/c0198/)
 
 Where guests disagree
 Claire Vo writes the rule into each agent’s instructions. Sander Schulhoff says that telling the model to refuse bad instructions defends nothing. Write the rule if you like, but rely on the limits.
@@ -849,7 +849,7 @@ No, prompt injection can be made harder but not fixed completely. In 2025 Sander
 
 ============================================================
 What security questions will clients ask about my AI?
-https://everyhat.iamkesava.com/q/client-security-questions/
+https://wearanyhat.iamkesava.com/q/client-security-questions/
 
 The security questions clients ask about your AI are mostly these: which AI you use, whether their data trains it, who can see it and who answers for mistakes. Write half a page now and send it before they ask.
 
@@ -860,11 +860,11 @@ Do this
 
 Who says so
 - GitLab names its models publicly and says it doesn’t train on customers’ work.
-  David DeSanto, Apr 2024, at 1:05:09 (https://everyhat.iamkesava.com/l/c2332/)
+  David DeSanto, Apr 2024, at 1:05:09 (https://wearanyhat.iamkesava.com/l/c2332/)
 - Linear put off its security audit. When customers asked, the answer was “not yet”, and many accepted that.
-  Karri Saarinen, Oct 2023, at 55:09 (https://everyhat.iamkesava.com/l/c2838/)
+  Karri Saarinen, Oct 2023, at 55:09 (https://wearanyhat.iamkesava.com/l/c2838/)
 - Graham praises Clay’s public AI writing policy because it is about owning what you ship, not about hiding or banning AI.
-  Molly Graham, Sep 2026, at 1:21:57 (https://everyhat.iamkesava.com/l/c0284/)
+  Molly Graham, Sep 2026, at 1:21:57 (https://wearanyhat.iamkesava.com/l/c0284/)
 
 Watch out
 Some clients need the audit before they can buy. Linear couldn’t serve Fortune 500 firms at the time.
@@ -877,7 +877,7 @@ Yes, if the client has agreed in writing, but assume anything the AI can read co
 
 ============================================================
 How do I prioritize when everything is important?
-https://everyhat.iamkesava.com/q/too-much-to-do/
+https://wearanyhat.iamkesava.com/q/too-much-to-do/
 
 When everything is important, prioritize by choosing the one thing each project must do well this month, and let the rest be rough. Each day, carry three tasks, not thirty.
 
@@ -888,11 +888,11 @@ Do this
 
 Who says so
 - Long, elaborate task systems failed for Nickels. Three important tasks and a backlog get you most of the way.
-  John Mark Nickels, Oct 2024, at 38:26 (https://everyhat.iamkesava.com/l/c1876/)
+  John Mark Nickels, Oct 2024, at 38:26 (https://wearanyhat.iamkesava.com/l/c1876/)
 - Urgent problems keep getting replaced by worse ones. Wu copes by sleeping, ranking hard, and accepting a buggy side feature if the main use still works.
-  Cat Wu, Apr 2026, at 23:23 (https://everyhat.iamkesava.com/l/c0526/)
+  Cat Wu, Apr 2026, at 23:23 (https://wearanyhat.iamkesava.com/l/c0526/)
 - Holley’s team posts the week’s focus on Monday and scores last week’s. After a few months you see which work always takes longer than you guess.
-  Tim Holley, Sep 2023, at 1:03:11 (https://everyhat.iamkesava.com/l/c2953/)
+  Tim Holley, Sep 2023, at 1:03:11 (https://wearanyhat.iamkesava.com/l/c2953/)
 
 Watch out
 Spend an hour a week checking how your live products are doing. Ian McAllister says that can show you what to build next.
@@ -905,7 +905,7 @@ Write every project on one sheet, because you can’t cut what you can’t see. 
 
 ============================================================
 Why do projects run late, and how do I meet deadlines?
-https://everyhat.iamkesava.com/q/missed-deadlines/
+https://wearanyhat.iamkesava.com/q/missed-deadlines/
 
 Projects run late because you’re guessing the size of something you haven’t defined. To meet deadlines, decide how much time the work deserves first, then cut the work until it fits.
 
@@ -916,11 +916,11 @@ Do this
 
 Who says so
 - Set the time first, say six weeks, then ask what you’d do with four or eight. The sensible version appears by comparison.
-  Vijay Iyengar, Jan 2023, at 26:52 (https://everyhat.iamkesava.com/l/c3507/)
+  Vijay Iyengar, Jan 2023, at 26:52 (https://wearanyhat.iamkesava.com/l/c3507/)
 - Constant fake deadlines teach everyone to ignore dates. Linear keeps a few and gives them total priority.
-  Nan Yu, Jan 2025, at 1:09:49 (https://everyhat.iamkesava.com/l/c1552/)
+  Nan Yu, Jan 2025, at 1:09:49 (https://wearanyhat.iamkesava.com/l/c1552/)
 - ProdPad’s own timeline tool showed that nobody hit their dates. A month in, users asked to shift everything back.
-  Janna Bastow, Oct 2022, at 25:08 (https://everyhat.iamkesava.com/l/c3754/)
+  Janna Bastow, Oct 2022, at 25:08 (https://wearanyhat.iamkesava.com/l/c3754/)
 
 Where guests disagree
 Laura Modi sets a deadline to get work moving. Nan Yu warns that deadlines lose their force when there are too many. Keep one at a time.
@@ -936,7 +936,7 @@ Ask whether you’re just finishing or still working out how to do it. Jason Fri
 
 ============================================================
 Which KPIs should a small business track?
-https://everyhat.iamkesava.com/q/numbers-to-track/
+https://wearanyhat.iamkesava.com/q/numbers-to-track/
 
 A small business can start by tracking two KPIs, the numbers that tell you how things are going. Choose one for the value customers get and one for the money coming back. Drop any that wouldn’t change a decision.
 
@@ -947,11 +947,11 @@ Do this
 
 Who says so
 - Watching only money hides whether anyone is being helped. For WhatsApp, the value number was messages sent.
-  Itamar Gilad, Sep 2023, at 26:34 (https://everyhat.iamkesava.com/l/c2896/)
+  Itamar Gilad, Sep 2023, at 26:34 (https://wearanyhat.iamkesava.com/l/c2896/)
 - A self-driving car can be perfectly safe by never moving. So Waymo also tracks how often its cars get stuck or slow the traffic.
-  Shweta Shrivastava, Apr 2023, at 18:19 (https://everyhat.iamkesava.com/l/c3280/)
+  Shweta Shrivastava, Apr 2023, at 18:19 (https://wearanyhat.iamkesava.com/l/c3280/)
 - Facebook Marketplace used its number of sellers as the gate for expanding. In one region a few busy sellers were enough, so the measure was wrong.
-  Fiona Fung, Jun 2026, at 43:19 (https://everyhat.iamkesava.com/l/c0450/)
+  Fiona Fung, Jun 2026, at 43:19 (https://wearanyhat.iamkesava.com/l/c0450/)
 
 Where guests disagree
 Mike Krieger says obsessing over a dashboard is often a way to convince yourself, and admits to having no good answer yet for what to use instead. Keep the two numbers, and keep listening to customers.
@@ -967,7 +967,7 @@ Once a week is a good habit. Amazon’s retail leaders went through their key nu
 
 ============================================================
 How do I make better decisions?
-https://everyhat.iamkesava.com/q/make-better-decisions/
+https://wearanyhat.iamkesava.com/q/make-better-decisions/
 
 To make better decisions, first ask how much each one matters and whether you can undo it. Decide the small ones quickly, and save your time for the few that are hard to reverse. Write down your guess, so you can check it later.
 
@@ -978,11 +978,11 @@ Do this
 
 Who says so
 - Everyone at Twitter knew the 140-character limit had to go, but working groups ran for years. When someone finally changed it, says Verrilli, nothing broke.
-  Tom Verrilli, Aug 2026, at 1:11:16 (https://everyhat.iamkesava.com/l/c0390/)
+  Tom Verrilli, Aug 2026, at 1:11:16 (https://wearanyhat.iamkesava.com/l/c0390/)
 - Investors scored each startup from one to seven, then checked what happened. Duke says some factors they had argued for hardest predicted nothing.
-  Annie Duke, May 2024, at 1:03:33 (https://everyhat.iamkesava.com/l/c2270/)
+  Annie Duke, May 2024, at 1:03:33 (https://wearanyhat.iamkesava.com/l/c2270/)
 - Gong passed on buying a company when the call was nearly even. Years later, Reshef saw no big difference.
-  Eilon Reshef, Jan 2025, at 28:18 (https://everyhat.iamkesava.com/l/c1623/)
+  Eilon Reshef, Jan 2025, at 28:18 (https://wearanyhat.iamkesava.com/l/c1623/)
 
 Where guests disagree
 Anneka Gupta decides at about 70% sure, because acting teaches you more than waiting. Austin Hay waits until the day the decision is due. Go early on what you can undo, and wait on what you can’t.
@@ -998,7 +998,7 @@ Work out what waiting costs you, then get one quick outside check. Paul Millerd 
 
 ============================================================
 How do I give constructive feedback?
-https://everyhat.iamkesava.com/q/hard-feedback/
+https://wearanyhat.iamkesava.com/q/hard-feedback/
 
 To give constructive feedback, say you’re on the same side, name the behavior and not the person, then ask what is going on. It goes better if you agreed to be honest before anything went wrong.
 
@@ -1009,11 +1009,11 @@ Do this
 
 Who says so
 - People get defensive when they hear a judgment on who they are, and then nobody discusses the actual problem.
-  Dr. Becky Kennedy, Feb 2026, at 19:42 (https://everyhat.iamkesava.com/l/c0647/)
+  Dr. Becky Kennedy, Feb 2026, at 19:42 (https://wearanyhat.iamkesava.com/l/c0647/)
 - Agreed on day one, feedback is a shared deal. Asked for after a mistake, it’s an attack.
-  Julie Zhuo, Sep 2025, at 1:01:18 (https://everyhat.iamkesava.com/l/c0967/)
+  Julie Zhuo, Sep 2025, at 1:01:18 (https://wearanyhat.iamkesava.com/l/c0967/)
 - People book courses for dashboards and never practice difficult talks, which matter more over time.
-  Ken Norton, Jul 2022, at 47:25 (https://everyhat.iamkesava.com/l/c3962/)
+  Ken Norton, Jul 2022, at 47:25 (https://wearanyhat.iamkesava.com/l/c3962/)
 
 Watch out
 If “like” or “that” follows “I feel”, you’re about to blame someone. Ask for criticism yourself first, because it makes yours easier to hear.
@@ -1026,7 +1026,7 @@ Let it hurt first, and don’t reply until you’ve calmed down. Anneka Gupta sa
 
 ============================================================
 How do I say no politely at work?
-https://everyhat.iamkesava.com/q/say-no/
+https://wearanyhat.iamkesava.com/q/say-no/
 
 To say no politely at work, say what the request would cost and let them choose. “I can do that, and the landing page moves to Friday. Which should come first?”
 
@@ -1037,11 +1037,11 @@ Do this
 
 Who says so
 - A designer Kao worked with agreed to requests and named the work that would slip. People usually chose the original work.
-  Wes Kao, Aug 2022, at 47:16 (https://everyhat.iamkesava.com/l/c3880/)
+  Wes Kao, Aug 2022, at 47:16 (https://wearanyhat.iamkesava.com/l/c3880/)
 - Eyal calls “learn to say no” bad advice for anyone who can be fired. Ten minutes with your calendar does it instead.
-  Nir Eyal, Dec 2023, at 1:06:40 (https://everyhat.iamkesava.com/l/c2591/)
+  Nir Eyal, Dec 2023, at 1:06:40 (https://wearanyhat.iamkesava.com/l/c2591/)
 - Gaul has refused a giant customer’s pet requests. Firm refusals only stay safe when there was goodwill already.
-  Jack Gaul, Dec 2026, at 1:01:10 (https://everyhat.iamkesava.com/l/c0174/)
+  Jack Gaul, Dec 2026, at 1:01:10 (https://wearanyhat.iamkesava.com/l/c0174/)
 
 Watch out
 Hear a lukewarm yes as a no. “Should be fine” often becomes a missed date, so ask what would be a definite yes.
@@ -1054,7 +1054,7 @@ Don’t give a flat no. Tell your boss what the request would really take. Your 
 
 ============================================================
 When should I hire my first employee?
-https://everyhat.iamkesava.com/q/first-hire/
+https://wearanyhat.iamkesava.com/q/first-hire/
 
 Hire your first employee when the work is still too much after you’ve cut it, automated it and closed enough sales to pay for it. Until then, start with a contractor for one narrow job.
 
@@ -1065,11 +1065,11 @@ Do this
 
 Who says so
 - One overloaded quarter means cut something. Two in a row, with the cuts already made, starts the hiring conversation.
-  Timothy Davis, Jul 2024, at 1:18:00 (https://everyhat.iamkesava.com/l/c2075/)
+  Timothy Davis, Jul 2024, at 1:18:00 (https://wearanyhat.iamkesava.com/l/c2075/)
 - Miro reached about $5 to 7 million in yearly revenue before it hired a salesperson. Buyers were already asking, and support staff closed the contracts.
-  Elena Verna, Apr 2023, at 54:47 (https://everyhat.iamkesava.com/l/c3242/)
+  Elena Verna, Apr 2023, at 54:47 (https://wearanyhat.iamkesava.com/l/c3242/)
 - Kazanjy says to hold 50 to 100 first sales meetings yourself, and win about one in five, before anyone else sells for you.
-  Pete Kazanjy, Dec 2022, at 12:46 (https://everyhat.iamkesava.com/l/c3583/)
+  Pete Kazanjy, Dec 2022, at 12:46 (https://wearanyhat.iamkesava.com/l/c3583/)
 
 Watch out
 Don’t hand off selling too early. You lose what you’d have learned about whether the message and the product fit.
@@ -1082,7 +1082,7 @@ Look for someone who finishes things and knows your customer. That is what Adam 
 
 ============================================================
 How do I get better at public speaking?
-https://everyhat.iamkesava.com/q/public-speaking/
+https://wearanyhat.iamkesava.com/q/public-speaking/
 
 To get better at public speaking, practice out loud, a little every day, and learn the points instead of the script. Nerves don’t have to go away. You learn to use them.
 
@@ -1093,11 +1093,11 @@ Do this
 
 Who says so
 - Adams froze minutes into a talk memorized word for word, on the biggest stage in advertising. The fix is points on a card, one story each.
-  Paul Adams, Oct 2023, at 5:14 (https://everyhat.iamkesava.com/l/c2786/)
+  Paul Adams, Oct 2023, at 5:14 (https://wearanyhat.iamkesava.com/l/c2786/)
 - Cain lost five pounds before every speech. A class that began with standing up, saying your name and sitting down shrank the fear.
-  Susan Cain, Mar 2025, at 15:49 (https://everyhat.iamkesava.com/l/c1440/)
+  Susan Cain, Mar 2025, at 15:49 (https://wearanyhat.iamkesava.com/l/c1440/)
 - Prohovnik welcomes the adrenaline and rehearses the final notes at least ten times.
-  Maya Prohovnik, Sep 2023, at 56:18 (https://everyhat.iamkesava.com/l/c2877/)
+  Maya Prohovnik, Sep 2023, at 56:18 (https://wearanyhat.iamkesava.com/l/c2877/)
 
 Where guests disagree
 Maya Prohovnik freezes the notes and rehearses them ten times. Tristan de Montebello warns against memorizing a script. Both rely on saying it aloud many times, so choose the one you’ll keep doing.
@@ -1113,7 +1113,7 @@ Talk as if to one friend, and get to know the order by ear. Tristan de Montebell
 
 ============================================================
 How do I write emails and memos busy people will read?
-https://everyhat.iamkesava.com/q/writing-people-read/
+https://wearanyhat.iamkesava.com/q/writing-people-read/
 
 To write emails and memos busy people will read, put your point in the first three sentences. Use words you’d say aloud, and cut anything that doesn’t help the reader act.
 
@@ -1124,11 +1124,11 @@ Do this
 
 Who says so
 - With three weeks for a legal brief, Rabois spent a week or more on the opening. The next 30 pages took two days.
-  Keith Rabois, Apr 2026, at 48:55 (https://everyhat.iamkesava.com/l/c0534/)
+  Keith Rabois, Apr 2026, at 48:55 (https://wearanyhat.iamkesava.com/l/c0534/)
 - Selling ads by phone, Shackleton learned that a garage owner wants more calls, not an explanation of ad groups.
-  Lane Shackleton, Oct 2023, at 1:10:30 (https://everyhat.iamkesava.com/l/c2865/)
+  Lane Shackleton, Oct 2023, at 1:10:30 (https://wearanyhat.iamkesava.com/l/c2865/)
 - Yien judges writing by whether it moves someone to do something. Even sentence lengths make the brain tune out.
-  Kevin Yien, Aug 2024, at 18:02 (https://everyhat.iamkesava.com/l/c2030/)
+  Kevin Yien, Aug 2024, at 18:02 (https://wearanyhat.iamkesava.com/l/c2030/)
 
 Watch out
 Where your own judgment matters, write three rough sentences before you open AI. Let it do the routine updates, and check the facts.
@@ -1141,7 +1141,7 @@ Let AI gather the facts, and write the thinking yourself. Tulsee Doshi of Google
 
 ============================================================
 How do I tell a story in a presentation or pitch?
-https://everyhat.iamkesava.com/q/tell-a-story/
+https://wearanyhat.iamkesava.com/q/tell-a-story/
 
 To tell a story in a presentation or pitch, find the moment someone changed their mind. Open with what they believed before. Keep the details that lead to the change.
 
@@ -1152,11 +1152,11 @@ Do this
 
 Who says so
 - A story is one short moment when you stopped thinking one thing and began thinking another. The rest is background.
-  Matthew Dicks, Dec 2023, at 12:32 (https://everyhat.iamkesava.com/l/c2629/)
+  Matthew Dicks, Dec 2023, at 12:32 (https://wearanyhat.iamkesava.com/l/c2629/)
 - Most pitches list all the problems, then all the answers. Kapoor lays a user’s words over a working mock-up, so people feel the problem.
-  Mihika Kapoor, Apr 2024, at 11:58 (https://everyhat.iamkesava.com/l/c2299/)
+  Mihika Kapoor, Apr 2024, at 11:58 (https://wearanyhat.iamkesava.com/l/c2299/)
 - People either open at chapter six and lose you, or spend 20 minutes on what everyone knows. Start at the last thing your listener already knows.
-  Casey Winters, Jul 2022, at 10:20 (https://everyhat.iamkesava.com/l/c3965/)
+  Casey Winters, Jul 2022, at 10:20 (https://wearanyhat.iamkesava.com/l/c3965/)
 
 Where guests disagree
 For a story, Matthew Dicks saves the point for the end. For a pitch, Megan Cook says what you want from the room first. If they’re busy, ask first and then tell the story.
@@ -1172,7 +1172,7 @@ A story sticks when it comes down to one line that people can repeat. At Uber, Y
 
 ============================================================
 How do I prevent burnout?
-https://everyhat.iamkesava.com/q/avoid-burnout/
+https://wearanyhat.iamkesava.com/q/avoid-burnout/
 
 To prevent burnout, watch for work that feels dull, chaotic or pointless, even when your hours are manageable. Act on early signs of strain, and drop work that drains you and goes nowhere.
 
@@ -1183,11 +1183,11 @@ Do this
 
 Who says so
 - Charles felt most burned out when moving slowest, putting effort into things that went nowhere.
-  Geoff Charles, Aug 2023, at 29:38 (https://everyhat.iamkesava.com/l/c3020/)
+  Geoff Charles, Aug 2023, at 29:38 (https://wearanyhat.iamkesava.com/l/c3020/)
 - Doshi names two sources: constant change, and work that feels like a waste. Lenny’s survey also found that hours alone don’t predict burnout.
-  Tulsee Doshi, Nov 2026, at 45:32 (https://everyhat.iamkesava.com/l/c0236/)
+  Tulsee Doshi, Nov 2026, at 45:32 (https://wearanyhat.iamkesava.com/l/c0236/)
 - The body warns quietly first, with waking tired and snapping at small things. Ignored, it becomes a fight and then a collapse.
-  Jonny Miller, Jan 2024, at 0:00 (https://everyhat.iamkesava.com/l/c2506/)
+  Jonny Miller, Jan 2024, at 0:00 (https://wearanyhat.iamkesava.com/l/c2506/)
 
 Where guests disagree
 Jessica Hische rests by switching to a different kind of work. Jonny Miller says to catch the early signs and act on them. If a change of work no longer helps, cancel something.
@@ -1203,7 +1203,7 @@ Take on easier work for a while, on purpose. After three startups, Bob Moesta to
 
 ============================================================
 How do I overcome imposter syndrome?
-https://everyhat.iamkesava.com/q/imposter-syndrome/
+https://wearanyhat.iamkesava.com/q/imposter-syndrome/
 
 To overcome imposter syndrome, you don’t have to silence the voice that calls you a fraud. Give it a name, write down what it says, and do the thing anyway.
 
@@ -1214,11 +1214,11 @@ Do this
 
 Who says so
 - Norton’s critic is called Larry Loser and turns up whenever something is new. With a name, it’s one part of you and not all of you.
-  Ken Norton, Jul 2022, at 55:46 (https://everyhat.iamkesava.com/l/c3961/)
+  Ken Norton, Jul 2022, at 55:46 (https://wearanyhat.iamkesava.com/l/c3961/)
 - On paper, says Weaver, “I could never fund this” becomes “make a funding plan”, an ordinary problem like others you’ve solved.
-  Graham Weaver, Jan 2025, at 19:15 (https://everyhat.iamkesava.com/l/c1581/)
+  Graham Weaver, Jan 2025, at 19:15 (https://wearanyhat.iamkesava.com/l/c1581/)
 - Criticism scores one skill, not you. The trait that made Zhuo slow in meetings was the same one that made Zhuo thoughtful.
-  Julie Zhuo, Sep 2025, at 44:48 (https://everyhat.iamkesava.com/l/c0970/)
+  Julie Zhuo, Sep 2025, at 44:48 (https://wearanyhat.iamkesava.com/l/c0970/)
 
 Where guests disagree
 Joe Hudson tries a new reply to the voice each day. John Mark Nickels doesn’t argue with it at all and just notices it. Try both for a week and keep the one that helps.
@@ -1234,7 +1234,7 @@ Yes, many do. While rising through Facebook’s design team, Julie Zhuo felt lik
 
 ============================================================
 How do I focus and find time for deep work?
-https://everyhat.iamkesava.com/q/time-to-focus/
+https://wearanyhat.iamkesava.com/q/time-to-focus/
 
 To focus and find time for deep work, reserve about two hours a day, at the time you’re at your best. Put it on your calendar before anything else, and give messages two fixed slots.
 
@@ -1245,11 +1245,11 @@ Do this
 
 Who says so
 - People manage roughly four hours of deep work a day, in research Forsgren cites. So give your best two to one job.
-  Nicole Forsgren, Oct 2025, at 18:37 (https://everyhat.iamkesava.com/l/c0887/)
+  Nicole Forsgren, Oct 2025, at 18:37 (https://wearanyhat.iamkesava.com/l/c0887/)
 - Email feels productive, so it hides the fact that you’re avoiding the hard thing.
-  Nir Eyal, Dec 2023, at 10:21 (https://everyhat.iamkesava.com/l/c2590/)
+  Nir Eyal, Dec 2023, at 10:21 (https://wearanyhat.iamkesava.com/l/c2590/)
 - Vohra logged every switch of task. Only 6 to 7% of the week went to the work Vohra did best.
-  Rahul Vohra, Mar 2025, at 20:48 (https://everyhat.iamkesava.com/l/c1431/)
+  Rahul Vohra, Mar 2025, at 20:48 (https://wearanyhat.iamkesava.com/l/c1431/)
 
 Watch out
 Your calendar is what you planned, not what you did. Log your switches for five days before you trust it.
@@ -1262,7 +1262,7 @@ About four hours of deep work a day is the limit, according to research by Glori
 
 ============================================================
 How do I stop procrastinating?
-https://everyhat.iamkesava.com/q/stop-procrastinating/
+https://wearanyhat.iamkesava.com/q/stop-procrastinating/
 
 To stop procrastinating, name the feeling you’re avoiding, then make the first step so small that you can do it now. Do it before you open your messages. If you keep dodging the same task, drop it or hand it over.
 
@@ -1273,11 +1273,11 @@ Do this
 
 Who says so
 - Doshi clears small jobs for two days, so there’s no excuse left, then goes somewhere else to do the big one.
-  Shreyas Doshi, Jun 2022, at 42:38 (https://everyhat.iamkesava.com/l/c4094/)
+  Shreyas Doshi, Jun 2022, at 42:38 (https://wearanyhat.iamkesava.com/l/c4094/)
 - Google Meet had stalled as a side project for a year and a half. Then three people cleared one week and built a rough version that worked.
-  Jake Knapp and John Zeratsky, Feb 2024, at 1:27:59 (https://everyhat.iamkesava.com/l/c2482/)
+  Jake Knapp and John Zeratsky, Feb 2024, at 1:27:59 (https://wearanyhat.iamkesava.com/l/c2482/)
 - Zhuo wrote a book beside a full-time job by writing 500 words a night, five nights a week. Counting minutes can end with one sentence.
-  Julie Zhuo, Jun 2022, at 24:55 (https://everyhat.iamkesava.com/l/c4106/)
+  Julie Zhuo, Jun 2022, at 24:55 (https://wearanyhat.iamkesava.com/l/c4106/)
 
 Where guests disagree
 Kristen Berman replaces willpower with a flat rule, such as no client messages before noon. Kenneth Berger says forcing yourself works for days or weeks, and people last a year only when they want something from the activity. Try a rule first, and change the activity if it won’t stick.
@@ -1293,7 +1293,7 @@ Write down everything you’re afraid of, then turn each fear into a task with a
 
 ============================================================
 How do I stand out in a job application or interview?
-https://everyhat.iamkesava.com/q/stand-out-for-a-job/
+https://wearanyhat.iamkesava.com/q/stand-out-for-a-job/
 
 To stand out in a job application or interview, show the hiring manager something you made that solves a problem they face. Going directly to them can help if your career path looks unusual on paper.
 
@@ -1304,11 +1304,11 @@ Do this
 
 Who says so
 - Omojola asked for candidates who had been founders and never got any. The screening had removed them.
-  Ayo Omojola, May 2023, at 23:49 (https://everyhat.iamkesava.com/l/c3202/)
+  Ayo Omojola, May 2023, at 23:49 (https://wearanyhat.iamkesava.com/l/c3202/)
 - A senior Amazon manager who had hired over 2,000 people told Terry that no candidate had ever drafted the role’s goals and shown them.
-  Phyl Terry, Sep 2024, at 51:14 (https://everyhat.iamkesava.com/l/c1955/)
+  Phyl Terry, Sep 2024, at 51:14 (https://wearanyhat.iamkesava.com/l/c1955/)
 - Conley would rather read one paragraph on a thorny problem you solved than a list of your roles.
-  Chip Conley, Aug 2025, at 41:41 (https://everyhat.iamkesava.com/l/c1089/)
+  Chip Conley, Aug 2025, at 41:41 (https://wearanyhat.iamkesava.com/l/c1089/)
 
 Watch out
 Don’t turn yourself down first. Wes Kao assumed thousands would apply to work with Seth Godin and sent a one-take video anyway. It turned into three years.
@@ -1321,7 +1321,7 @@ Show that you already know the company’s customers or product from the inside.
 
 ============================================================
 How do I negotiate salary?
-https://everyhat.iamkesava.com/q/negotiate-salary/
+https://wearanyhat.iamkesava.com/q/negotiate-salary/
 
 To negotiate salary, first agree on what you need to do the job well. Then ask “are you open to…” with your number, and practice saying it until it sounds natural.
 
@@ -1332,11 +1332,11 @@ Do this
 
 Who says so
 - By Terry’s count, people who ask for more get it 87% of the time. That is an average over many years, and it’s lower in a weak market.
-  Phyl Terry, Sep 2024, at 1:00:48 (https://everyhat.iamkesava.com/l/c1956/)
+  Phyl Terry, Sep 2024, at 1:00:48 (https://wearanyhat.iamkesava.com/l/c1956/)
 - When Droege was about 19, investors kept moving their ask, from half the company to 80%. Opening terms are often made up.
-  Jason Droege, Oct 2025, at 8:38 (https://everyhat.iamkesava.com/l/c0926/)
+  Jason Droege, Oct 2025, at 8:38 (https://wearanyhat.iamkesava.com/l/c0926/)
 - Conley cut to about half time at Airbnb for a matching pay cut. If you can afford it, offer fewer days for less pay.
-  Chip Conley, Aug 2025, at 30:08 (https://everyhat.iamkesava.com/l/c1092/)
+  Chip Conley, Aug 2025, at 30:08 (https://wearanyhat.iamkesava.com/l/c1092/)
 
 Where guests disagree
 Hector Serrano asked for a share of the company as an intern, and it paid off. Benjamin Lauzier counts shares in European startups as close to nothing. Bargain for cash you can live on first.
@@ -1352,7 +1352,7 @@ Ask for it plainly, with a number, and do it on a call or in person. Deb Liu has
 
 ============================================================
 How do I get a promotion?
-https://everyhat.iamkesava.com/q/get-promoted/
+https://wearanyhat.iamkesava.com/q/get-promoted/
 
 To get a promotion, choose work that matters to senior people and show them the result. Look for someone who trusts you with a bigger problem.
 
@@ -1363,11 +1363,11 @@ Do this
 
 Who says so
 - Mosavat’s big jumps came from people who trusted them with a larger problem. Part of it, Mosavat admits, is luck.
-  Fareed Mosavat, Oct 2022, at 24:33 (https://everyhat.iamkesava.com/l/c3736/)
+  Fareed Mosavat, Oct 2022, at 24:33 (https://wearanyhat.iamkesava.com/l/c3736/)
 - People who dislike bragging never do it well. Liu calls it teaching people what you did.
-  Deb Liu, Aug 2024, at 39:31 (https://everyhat.iamkesava.com/l/c2011/)
+  Deb Liu, Aug 2024, at 39:31 (https://wearanyhat.iamkesava.com/l/c2011/)
 - Executives notice work that adds customers or income more than work that prevents risk. McAllister calls that unfair but true.
-  Ian McAllister, Nov 2022, at 28:29 (https://everyhat.iamkesava.com/l/c3660/)
+  Ian McAllister, Nov 2022, at 28:29 (https://wearanyhat.iamkesava.com/l/c3660/)
 
 Watch out
 The next title isn’t always the best step. Nikhyl Singhal tells people to accept a smaller role for a couple of years if it keeps them current, because current people get promoted later.
@@ -1380,7 +1380,7 @@ Find out which reason is blocking you. Nikhyl Singhal lists four: nobody sees yo
 
 ============================================================
 How do I become a product manager?
-https://everyhat.iamkesava.com/q/become-a-product-manager/
+https://wearanyhat.iamkesava.com/q/become-a-product-manager/
 
 To become a product manager, start doing small parts of the job where you already work, because many people move in from a nearby team. If you’re applying from outside, aim at small companies and show how well you know customers.
 
@@ -1391,11 +1391,11 @@ Do this
 
 Who says so
 - Gleit had an arts degree and a marketing job at Facebook. After work, Gleit helped the product team for months before applying. Facebook was tiny then, which made it easier.
-  Naomi Gleit, Oct 2024, at 11:34 (https://everyhat.iamkesava.com/l/c1790/)
+  Naomi Gleit, Oct 2024, at 11:34 (https://wearanyhat.iamkesava.com/l/c1790/)
 - Shackleton did chat and phone support at Google for eight hours a day. Knowing customers best led to a product job, after four or five years.
-  Lane Shackleton, Oct 2023, at 1:07:24 (https://everyhat.iamkesava.com/l/c2861/)
+  Lane Shackleton, Oct 2023, at 1:07:24 (https://wearanyhat.iamkesava.com/l/c2861/)
 - De Milliano joined Stripe as its first account executive. Hearing customers’ payment problems all day led to a new product, Stripe Connect.
-  Eeke de Milliano, Feb 2023, at 5:03 (https://everyhat.iamkesava.com/l/c3490/)
+  Eeke de Milliano, Feb 2023, at 5:03 (https://wearanyhat.iamkesava.com/l/c3490/)
 
 Watch out
 Don’t start by paying for a short certificate. Melissa Perri says strong tech companies look for experience, and a certificate can even count against you there. Perri sells product training too.
@@ -1408,7 +1408,7 @@ Nobody knows, but the ones who mostly pass information along are most at risk. N
 
 ============================================================
 Will AI take my job?
-https://everyhat.iamkesava.com/q/will-ai-take-my-job/
+https://wearanyhat.iamkesava.com/q/will-ai-take-my-job/
 
 Nobody knows if AI will take your job, and the guests don’t agree. The safest bet is work that can always be done better and needs a person to judge it.
 
@@ -1419,11 +1419,11 @@ Do this
 
 Who says so
 - Evans calls scores of how much of a job AI will take nonsense. In 1997, taxis looked safe from the internet and newspapers looked like winners. Both guesses were wrong.
-  Benedict Evans, May 2026, at 1:03:25 (https://everyhat.iamkesava.com/l/c0479/)
+  Benedict Evans, May 2026, at 1:03:25 (https://wearanyhat.iamkesava.com/l/c0479/)
 - One company’s AI solved 82% of support questions with no human. People were left with the hard ones.
-  Ben Mann, Jul 2025, at 17:14 (https://everyhat.iamkesava.com/l/c1128/)
+  Ben Mann, Jul 2025, at 17:14 (https://wearanyhat.iamkesava.com/l/c1128/)
 - Shipper’s company, Every, grew from 15 to nearly 30 people while automating heavily. Each automated task needs a person checking it works.
-  Dan Shipper, May 2026, at 39:15 (https://everyhat.iamkesava.com/l/c0103/)
+  Dan Shipper, May 2026, at 39:15 (https://wearanyhat.iamkesava.com/l/c0103/)
 
 Where guests disagree
 Ben Mann expects jobs with a ceiling to be replaced. Dan Shipper expects jobs to shift, not vanish. Jason Lemkin has seen them go quietly: SaaStr fired nobody, but when two salespeople quit, agents took their desks. Lemkin still expects more sales jobs overall.
@@ -1439,7 +1439,7 @@ No job is sure to be safe, but guests bet on work built on trust. Brian Halligan
 
 ============================================================
 What skills will matter most in the age of AI?
-https://everyhat.iamkesava.com/q/skills-that-matter/
+https://wearanyhat.iamkesava.com/q/skills-that-matter/
 
 The skill that will matter most in the age of AI is judgment: knowing what is worth making and what is good. AI lifts your weak skills to decent, so spend your time on the one or two where only excellent will do.
 
@@ -1450,11 +1450,11 @@ Do this
 
 Who says so
 - Zhuo reckons AI takes a beginner to about the 60th or 70th percentile in a new skill, not the top.
-  Julie Zhuo, Sep 2025, at 14:42 (https://everyhat.iamkesava.com/l/c0964/)
+  Julie Zhuo, Sep 2025, at 14:42 (https://wearanyhat.iamkesava.com/l/c0964/)
 - AI gives you a flood of ideas. That puts more pressure on you to say what matters and what counts as good enough.
-  Ramesh Johari, Nov 2023, at 1:10:06 (https://everyhat.iamkesava.com/l/c2744/)
+  Ramesh Johari, Nov 2023, at 1:10:06 (https://wearanyhat.iamkesava.com/l/c2744/)
 - Cohen keeps five things for people: vision, empathy, communication, creativity and, above all, judgment.
-  Tomer Cohen, Dec 2025, at 13:33 (https://everyhat.iamkesava.com/l/c0784/)
+  Tomer Cohen, Dec 2025, at 13:33 (https://wearanyhat.iamkesava.com/l/c0784/)
 
 Where guests disagree
 Karina Nguyen said in early 2025 that taste is hard to teach a model, while working on teaching it. Eric Ries says nobody can forecast AI well, so choose moves that make sense in many futures. Ries meant ethical choices, but the same test works for skills.
@@ -1470,7 +1470,7 @@ Pick one annoying job from your week and push until AI does it from start to fin
 
 ============================================================
 Can one person run a business with AI agents?
-https://everyhat.iamkesava.com/q/one-person-company/
+https://wearanyhat.iamkesava.com/q/one-person-company/
 
 One person can probably run a small business with AI agents. A giant one is still a guess. What stops you is the odd jobs and customer support, not the building.
 
@@ -1481,11 +1481,11 @@ Do this
 
 Who says so
 - Wu expects thousands of ten-million-dollar firms, not one giant solo one. That’s poor for investors and excellent for owners.
-  Sherwin Wu, Feb 2026, at 26:38 (https://everyhat.iamkesava.com/l/c0636/)
+  Sherwin Wu, Feb 2026, at 26:38 (https://wearanyhat.iamkesava.com/l/c0636/)
 - Building got cheap, but people still email instead of helping themselves. That is why Lenny doubts a solo billion-dollar company.
-  Sherwin Wu, Feb 2026, at 28:26 (https://everyhat.iamkesava.com/l/c0637/)
+  Sherwin Wu, Feb 2026, at 28:26 (https://wearanyhat.iamkesava.com/l/c0637/)
 - One agent that handles everything gets muddled as its memory fills up. Vo runs nine.
-  Claire Vo, Mar 2026, at 42:06 (https://everyhat.iamkesava.com/l/c0564/)
+  Claire Vo, Mar 2026, at 42:06 (https://wearanyhat.iamkesava.com/l/c0564/)
 
 Where guests disagree
 Claire Vo splits the work across nine agents. Tibo Sottiaux finds that a better model often lets one agent do it all, and the team of agents shrinks again. So start with one.
@@ -1501,7 +1501,7 @@ You need a backup person as soon as customers depend on you, long before you nee
 
 ============================================================
 Should I quit my job to start a business?
-https://everyhat.iamkesava.com/q/quit-my-job/
+https://wearanyhat.iamkesava.com/q/quit-my-job/
 
 Don’t quit your job to start a business until you know the least you need each month and have picked the date or income at which you’ll go. Start on the side, but give that decision a deadline.
 
@@ -1512,11 +1512,11 @@ Do this
 
 Who says so
 - Fear of failing is often a green light, says Graham, but fear about money deserves sums. The number is often smaller than you feared.
-  Molly Graham, Jan 2026, at 33:37 (https://everyhat.iamkesava.com/l/c0702/)
+  Molly Graham, Jan 2026, at 33:37 (https://wearanyhat.iamkesava.com/l/c0702/)
 - Y Combinator saw founders who kept a salary stay in the job once things got hard. The need to make it work was missing.
-  Jessica Livingston, Jun 2024, at 35:00 (https://everyhat.iamkesava.com/l/c2146/)
+  Jessica Livingston, Jun 2024, at 35:00 (https://wearanyhat.iamkesava.com/l/c2146/)
 - Horowitz sold a company for $1.6 billion and still felt it wasn’t worth it for the money.
-  Ben Horowitz, Sep 2025, at 19:57 (https://everyhat.iamkesava.com/l/c0999/)
+  Ben Horowitz, Sep 2025, at 19:57 (https://wearanyhat.iamkesava.com/l/c0999/)
 
 Where guests disagree
 Gergely Orosz worked out that a $1 billion startup might leave about $50 million after ten years, then asked “and then what?” The answer was to write and make videos, which was already possible, so Orosz skipped the startup. Savings from Uber and income from a book helped.
@@ -1532,7 +1532,7 @@ Yes, and it’s a good way to learn to sell before you need the money. Eli Schwa
 
 ============================================================
 Should I bootstrap or raise money?
-https://everyhat.iamkesava.com/q/bootstrap-or-raise/
+https://wearanyhat.iamkesava.com/q/bootstrap-or-raise/
 
 Bootstrap, which means building on your own money and sales, unless you want a very large company and can see how to get there. Investors need that scale, even if you don’t.
 
@@ -1543,11 +1543,11 @@ Do this
 
 Who says so
 - A business earning a million a year can give a great life. Campbell had wanted something huge, and still regrets not raising.
-  Patrick Campbell, Feb 2023, at 12:22 (https://everyhat.iamkesava.com/l/c3440/)
+  Patrick Campbell, Feb 2023, at 12:22 (https://wearanyhat.iamkesava.com/l/c3440/)
 - Making money is a skill, like guitar. Years of spending other people’s money don’t teach you to earn.
-  Jason Fried, Dec 2023, at 1:18:36 (https://everyhat.iamkesava.com/l/c2622/)
+  Jason Fried, Dec 2023, at 1:18:36 (https://wearanyhat.iamkesava.com/l/c2622/)
 - Two days before signing, a lead investor halved Canva’s value. The company later stayed profitable, so nobody could do that again.
-  Cameron Adams, Jun 2024, at 7:05 (https://everyhat.iamkesava.com/l/c2201/)
+  Cameron Adams, Jun 2024, at 7:05 (https://wearanyhat.iamkesava.com/l/c2201/)
 
 Where guests disagree
 Patrick Campbell skipped investors and regrets it. Jason Fried says that spending other people’s money doesn’t teach you to earn it. The question is the size you want, not which one is braver.
@@ -1563,7 +1563,7 @@ Begin with work that gets paid right away, and spend almost nothing until custom
 
 ============================================================
 How do I build an audience or a community from scratch?
-https://everyhat.iamkesava.com/q/build-a-community/
+https://wearanyhat.iamkesava.com/q/build-a-community/
 
 To build an audience or a community from scratch, start with a small group of the right people and welcome them by name. Pick something you’d keep making with no listeners, because the big danger is quitting.
 
@@ -1574,11 +1574,11 @@ Do this
 
 Who says so
 - Lessin’s podcast has no growth plan and earns nothing, yet founders and friends in the industry bring back better ideas because of it.
-  Sam Lessin, Jan 2026, at 1:24:41 (https://everyhat.iamkesava.com/l/c4164/)
+  Sam Lessin, Jan 2026, at 1:24:41 (https://wearanyhat.iamkesava.com/l/c4164/)
 - Notion added about 20 ambassadors a month. A group of 5,000 looks good on a website, but members feel they’re addressing an auditorium.
-  Camille Ricketts, Dec 2022, at 44:11 (https://everyhat.iamkesava.com/l/c3596/)
+  Camille Ricketts, Dec 2022, at 44:11 (https://wearanyhat.iamkesava.com/l/c3596/)
 - Larson wrote about a thousand posts in 16 years by covering only what gave energy. The danger is quitting, not starting late.
-  Will Larson, Jan 2024, at 32:43 (https://everyhat.iamkesava.com/l/c2568/)
+  Will Larson, Jan 2024, at 32:43 (https://wearanyhat.iamkesava.com/l/c2568/)
 
 Where guests disagree
 For your career, Will Larson says, write three great pieces, not a newsletter. Post weekly only if you want to write a lot.
@@ -1594,7 +1594,7 @@ You can build the audience first and decide what to sell later, says Alistair Cr
 
 ============================================================
 How do I become a consultant or go freelance?
-https://everyhat.iamkesava.com/q/become-a-consultant/
+https://wearanyhat.iamkesava.com/q/become-a-consultant/
 
 To become a consultant or go freelance, pick one narrow problem you fix well, and start selling it while you still have a salary. Let the work prove itself before you quit, because the income can take years to build.
 
@@ -1605,11 +1605,11 @@ Do this
 
 Who says so
 - Dunford did seven startup marketing jobs by being known for fixing one thing. The consulting business is just as narrow: positioning only, for technology companies that sell to businesses.
-  April Dunford, Jun 2022, at 5:04 (https://everyhat.iamkesava.com/l/c4090/)
+  April Dunford, Jun 2022, at 5:04 (https://wearanyhat.iamkesava.com/l/c4090/)
 - Millerd earned about $50,000 in the first year and $24,000 in the third. Income came near the old salary only in year five.
-  Paul Millerd, Nov 2023, at 27:53 (https://everyhat.iamkesava.com/l/c2712/)
+  Paul Millerd, Nov 2023, at 27:53 (https://wearanyhat.iamkesava.com/l/c2712/)
 - Raskin’s article about a sales deck drew around 2 million views and created a consulting business. It came after 30 or 40 other pieces.
-  Andy Raskin, May 2023, at 18:14 (https://everyhat.iamkesava.com/l/c3169/)
+  Andy Raskin, May 2023, at 18:14 (https://wearanyhat.iamkesava.com/l/c3169/)
 
 Where guests disagree
 Ethan Smith says clients rarely act on advice, so sell finished work. Simon Willison sells one paid hour with nothing to deliver after it. Willison is already well known, so if you aren’t, start with finished work.
@@ -1625,7 +1625,7 @@ Sell one paid session on one real problem, before any monthly deal. Elena Verna 
 
 ============================================================
 How do I pitch investors?
-https://everyhat.iamkesava.com/q/pitch-investors/
+https://wearanyhat.iamkesava.com/q/pitch-investors/
 
 To pitch investors, say in plain words what you do, the one thing you know that others miss, and your proof. Tell them how you ran into the problem yourself, and leave out anything that hides those points.
 
@@ -1636,11 +1636,11 @@ Do this
 
 Who says so
 - Over 100 investors turned Canva down. Perkins added a slide for each objection, so later listeners had less left to raise.
-  Melanie Perkins, Nov 2025, at 27:53 (https://everyhat.iamkesava.com/l/c0852/)
+  Melanie Perkins, Nov 2025, at 27:53 (https://wearanyhat.iamkesava.com/l/c0852/)
 - Y Combinator disliked the Airbnb idea, says Livingston. Cereal boxes the founders had glued by hand showed how far they’d go, and helped win the place.
-  Jessica Livingston, Jun 2024, at 22:34 (https://everyhat.iamkesava.com/l/c2145/)
+  Jessica Livingston, Jun 2024, at 22:34 (https://wearanyhat.iamkesava.com/l/c2145/)
 - DoorDash was refused by everyone with weeks of money left. Yandell says some of those investors led later rounds, because the company gave numbers it was sure to hit.
-  Keith Yandell, Feb 2023, at 45:44 (https://everyhat.iamkesava.com/l/c3467/)
+  Keith Yandell, Feb 2023, at 45:44 (https://wearanyhat.iamkesava.com/l/c3467/)
 
 Where guests disagree
 Melanie Perkins added a slide for every objection. Mike Maples, Jr. says that hides the point from people who are ready to believe. Maples means very early pitches, so start short and add an answer when the same question keeps coming up.
