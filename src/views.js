@@ -52,7 +52,7 @@ const front = (ground, h1, rest, art) => `<section class="face front" style="--g
 
 export const V = {
   home: ({ meta, start, pick, E, Q = [] }) => ({ title: 'Lessons from Lenny’s Podcast for founders who do every job', on: '', html: `
-<section class="hero"><div class="words"><h1>Wear any hat.</h1>
+<section class="hero"><div class="words"><h1>Which one today?</h1>
 <p class="lede">Straight answers for the founder who does every job, from ${meta.episodes} episodes of Lenny’s Podcast.</p>
 ${box.replace('SEARCH', to('search'))}</div>
 <div class="stage"><canvas id="pile" role="img" aria-label="One person with fifteen hats piled on their head, one for each job a founder does alone"></canvas><a id="tag" hidden></a></div></section>
