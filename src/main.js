@@ -152,7 +152,7 @@ async function findep() {
 
 const near = el => new Promise(ok => { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); ok(); } }, { rootMargin: '600px' }); io.observe(el); });
 /* ---- keeping, copying, one at random ---- */
-/** Hide the proof and leave what to do, on every hat, until asked back. */
+/** Hide the proof and leave what to do, on each job page, until asked back. */
 const shorten = on => { root.toggleAttribute('data-brief', on); $$('[data-short]').forEach(b => b.setAttribute('aria-pressed', !!b.dataset.short === on)); };
 const brief = () => { try { return !!localStorage.getItem("everyhat-short"); } catch { return false; } };
 let kept = []; try { kept = JSON.parse(localStorage.getItem('everyhat-kept') || '[]'); } catch {}
