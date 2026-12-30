@@ -1,8 +1,8 @@
 /* Turns addresses into pages, and puts life into them. */
-import { JOBS, JOB } from './topics.js?v=5ebea583';
-import { ORDER } from './hats.js?v=5ebea583';
-import { Stage, hat, calm } from './stage.js?v=5ebea583';
-import { V, cfg, citing, lesson, any, eplist, menu, month, qlist, icon, day, clock } from './views.js?v=5ebea583';
+import { JOBS, JOB } from './topics.js?v=bccccb89';
+import { ORDER } from './hats.js?v=bccccb89';
+import { Stage, hat, calm } from './stage.js?v=bccccb89';
+import { V, cfg, citing, lesson, any, eplist, menu, month, qlist, icon, day, clock } from './views.js?v=bccccb89';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const page = $('#page'), root = document.documentElement, base = root.dataset.base; // set in the finished site, absent in the preview
@@ -152,7 +152,7 @@ async function findep() {
 
 const near = el => new Promise(ok => { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); ok(); } }, { rootMargin: '600px' }); io.observe(el); });
 /* ---- keeping, copying, one at random ---- */
-/** Hide the proof and leave what to do, on every hat, until asked back. */
+/** Hide the proof and leave what to do, on each job page, until asked back. */
 const shorten = on => { root.toggleAttribute('data-brief', on); $$('[data-short]').forEach(b => b.setAttribute('aria-pressed', !!b.dataset.short === on)); };
 const brief = () => { try { return !!localStorage.getItem("everyhat-short"); } catch { return false; } };
 let kept = []; try { kept = JSON.parse(localStorage.getItem('everyhat-kept') || '[]'); } catch {}
